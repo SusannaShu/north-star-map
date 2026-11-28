@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-11-28T16:58:44.378Z",
+ "generatedAt": "2026-11-28T18:00:54.874Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -1122,10 +1122,12 @@
   {
    "id": "susu-map",
    "label": "SUSU MAP",
-   "status": "working",
+   "status": "idle",
    "why": "Community hyper-local resources -- the free city, mapped for everyone.",
    "statusLine": "planned",
    "caption": "Community hyper-local resources -- the free city, mapped for everyone.",
+   "stage": "plan",
+   "planned": true,
    "embed": "pages/susu-map.html",
    "visibility": "public",
    "goalStory": {
@@ -2132,10 +2134,6 @@
     "tries": [
      {
       "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
       "v": "helped"
      },
      {
@@ -2444,6 +2442,10 @@
      },
      {
       "d": "2026-11-27",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-28",
       "v": "unmeasured"
      },
      {
@@ -6137,7 +6139,7 @@
   {
    "id": "northstar",
    "label": "NORTH STAR MAP",
-   "status": "working",
+   "status": "idle",
    "why": "The map itself: every project and every agent, what moved, and what is next. A visual map of a whole life's work, true daily.",
    "statusLine": "active · used every day",
    "caption": "The map itself:",
@@ -6209,10 +6211,6 @@
      "partial": "2026-11-26"
     },
     "tries": [
-     {
-      "d": "2026-11-17",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-17",
       "v": "helped"
@@ -6528,6 +6526,10 @@
      {
       "d": "2026-11-26",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-28",
+      "v": "helped"
      }
     ],
     "stage": {
@@ -9227,7 +9229,7 @@
         },
         {
          "t": "2026-11-28",
-         "v": 20
+         "v": 19
         }
        ]
       },
@@ -11285,7 +11287,7 @@
   {
    "id": "susu-daily",
    "label": "DAILY FREE LIST",
-   "status": "working",
+   "status": "idle",
    "why": "Every morning my agents pick a few free things to do in the city, pin them on the map and draft a post. Nothing goes out until I approve it.",
    "statusLine": "built · posts wait for accounts",
    "caption": "Every morning my agents pick a few free things to do in the city, pin them on the map and draft a post.",
@@ -13649,7 +13651,7 @@
   {
    "id": "ui-experience",
    "label": "UI EXPERIENCE",
-   "status": "working",
+   "status": "idle",
    "why": "An agent watches how I use each screen and feature and keeps improving them, so I don't have to find the gaps myself. Each finding is filed against the part that draws that screen and checked before and after.",
    "statusLine": "built · self-improving",
    "caption": "An agent watches how I use each screen and feature and keeps improving them, so I don't have to find the gaps myself.",
@@ -13862,7 +13864,7 @@
     {
      "id": "ux-maxer",
      "label": "UX MAXER",
-     "status": "working",
+     "status": "idle",
      "why": "An agent that looks at every screen and every sound the system sends me and asks whether it made sense, led somewhere and was heard. It scores itself on my own complaints, not on code counts.",
      "statusLine": "active · critic flagging weak spots",
      "caption": "An agent that looks at every screen and every sound the system sends me and asks whether it made sense, led somewhere and was heard.",
@@ -14614,7 +14616,7 @@
   {
    "id": "feature-lock-screen",
    "label": "CALENDAR FIRST SCREEN",
-   "status": "working",
+   "status": "idle",
    "why": "The first thing I see on my phone, locked or unlocked, should be my own calendar, plus a route when there is one. It replaces the default widgets.",
    "statusLine": "plan · nothing yet",
    "caption": "The first thing I see on my phone, locked or unlocked, should be my own calendar, plus a route when there is one.",
@@ -15450,7 +15452,7 @@
   {
    "id": "feature-self-evolving-mittens",
    "label": "SELF-EVOLVING ASSISTANT",
-   "status": "idle",
+   "status": "dormant",
    "why": "My assistant should teach itself, plan for itself and improve itself, so it can work for anyone.",
    "statusLine": "vision · idle this week",
    "caption": "My assistant should teach itself, plan for itself and improve itself, so it can work for anyone.",
@@ -15458,7 +15460,7 @@
    "embed": "pages/feature-self-evolving-mittens.html",
    "visibility": "public",
    "parent": "mittens-digital",
-   "parked": false,
+   "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
