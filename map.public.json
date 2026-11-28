@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-11-28T18:00:54.874Z",
+ "generatedAt": "2026-11-28T19:01:50.980Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -2058,7 +2058,7 @@
       },
       {
        "t": "2026-11-23",
-       "v": 19
+       "v": 20
       }
      ],
      "partial": "2026-11-23",
@@ -2100,7 +2100,7 @@
         17,
         40,
         58,
-        10
+        11
        ]
       },
       {
@@ -3626,7 +3626,7 @@
       },
       {
        "t": "2026-11-28",
-       "v": 37
+       "v": 38
       }
      ]
     },
@@ -7319,6 +7319,10 @@
      {
       "d": "2026-11-26",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-28",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -10472,7 +10476,7 @@
       },
       {
        "t": "2026-11-28",
-       "v": 80
+       "v": 79
       }
      ]
     },
@@ -12720,101 +12724,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
-     "id": "rg-because-pdfs-hold-what",
-     "label": "RULE JUDGE GATE",
-     "status": "idle",
-     "why": "Documents the system makes only keep what passes a judge that checks them against my rules. Anything that fails gets fixed or left out.",
-     "statusLine": "met · no misses",
-     "caption": "Documents the system makes only keep what passes a judge that checks them against my rules.",
-     "stage": "active",
-     "embed": "pages/rg-because-pdfs-hold-what.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-25",
-         "v": 1
-        },
-        {
-         "t": "2026-11-25",
-         "v": 0
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-25",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-25",
-        "v": "helped"
-       }
-      ],
-      "stage": null
-     },
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "rg-partly-right-judge-catch",
      "label": "JUDGE CATCHES FAULTS",
      "status": "idle",
@@ -12903,6 +12812,101 @@
        {
         "d": "2026-11-25",
         "v": "no effect"
+       }
+      ],
+      "stage": null
+     },
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "rg-because-pdfs-hold-what",
+     "label": "RULE JUDGE GATE",
+     "status": "idle",
+     "why": "Documents the system makes only keep what passes a judge that checks them against my rules. Anything that fails gets fixed or left out.",
+     "statusLine": "met · no misses",
+     "caption": "Documents the system makes only keep what passes a judge that checks them against my rules.",
+     "stage": "active",
+     "embed": "pages/rg-because-pdfs-hold-what.html",
+     "visibility": "public",
+     "goalStory": {
+      "metric": {
+       "kind": "values",
+       "label": "measured result",
+       "points": [
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-25",
+         "v": 1
+        },
+        {
+         "t": "2026-11-25",
+         "v": 0
+        }
+       ]
+      },
+      "tries": [
+       {
+        "d": "2026-11-24",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-25",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-11-25",
+        "v": "helped"
        }
       ],
       "stage": null
@@ -13733,7 +13737,7 @@
       },
       {
        "t": "2026-11-28",
-       "v": 28
+       "v": 27
       }
      ]
     },
@@ -14886,7 +14890,7 @@
   {
    "id": "rg-still-reacting-t6153-found",
    "label": "RULES TAKE EFFECT",
-   "status": "dormant",
+   "status": "idle",
    "why": "Once a new rule is saved, the agents should follow it right away instead of repeating the old behavior.",
    "statusLine": "noted · being checked",
    "caption": "Once a new rule is saved, the agents should follow it right away instead of repeating the old behavior.",
@@ -15057,7 +15061,7 @@
     "stage": null
    },
    "parent": "rule-goals",
-   "parked": true,
+   "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
