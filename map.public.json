@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-11-28T15:55:49.787Z",
+ "generatedAt": "2026-11-28T16:58:44.378Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -2056,7 +2056,7 @@
       },
       {
        "t": "2026-11-23",
-       "v": 18
+       "v": 19
       }
      ],
      "partial": "2026-11-23",
@@ -2111,7 +2111,7 @@
         20,
         51,
         30,
-        5
+        6
        ]
       },
       {
@@ -2132,10 +2132,6 @@
     "tries": [
      {
       "d": "2026-11-19",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-19",
       "v": "unmeasured"
      },
      {
@@ -2448,6 +2444,10 @@
      },
      {
       "d": "2026-11-27",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-28",
       "v": "unmeasured"
      }
     ],
@@ -6137,7 +6137,7 @@
   {
    "id": "northstar",
    "label": "NORTH STAR MAP",
-   "status": "idle",
+   "status": "working",
    "why": "The map itself: every project and every agent, what moved, and what is next. A visual map of a whole life's work, true daily.",
    "statusLine": "active · used every day",
    "caption": "The map itself:",
@@ -10052,7 +10052,7 @@
       },
       {
        "t": "2026-11-28",
-       "v": 42
+       "v": 41
       }
      ]
     },
@@ -13649,7 +13649,7 @@
   {
    "id": "ui-experience",
    "label": "UI EXPERIENCE",
-   "status": "idle",
+   "status": "working",
    "why": "An agent watches how I use each screen and feature and keeps improving them, so I don't have to find the gaps myself. Each finding is filed against the part that draws that screen and checked before and after.",
    "statusLine": "built · self-improving",
    "caption": "An agent watches how I use each screen and feature and keeps improving them, so I don't have to find the gaps myself.",
@@ -13862,7 +13862,7 @@
     {
      "id": "ux-maxer",
      "label": "UX MAXER",
-     "status": "idle",
+     "status": "working",
      "why": "An agent that looks at every screen and every sound the system sends me and asks whether it made sense, led somewhere and was heard. It scores itself on my own complaints, not on code counts.",
      "statusLine": "active · critic flagging weak spots",
      "caption": "An agent that looks at every screen and every sound the system sends me and asks whether it made sense, led somewhere and was heard.",
@@ -14614,7 +14614,7 @@
   {
    "id": "feature-lock-screen",
    "label": "CALENDAR FIRST SCREEN",
-   "status": "idle",
+   "status": "working",
    "why": "The first thing I see on my phone, locked or unlocked, should be my own calendar, plus a route when there is one. It replaces the default widgets.",
    "statusLine": "plan · nothing yet",
    "caption": "The first thing I see on my phone, locked or unlocked, should be my own calendar, plus a route when there is one.",
@@ -14673,6 +14673,10 @@
      {
       "d": "2026-11-27",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-28",
+      "v": "helped"
      }
     ],
     "stage": null
