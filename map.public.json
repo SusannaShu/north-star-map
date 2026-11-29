@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-11-29T05:04:15.492Z",
+ "generatedAt": "2026-11-29T23:36:01.835Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -302,7 +302,7 @@
         },
         {
          "t": "2026-11-29",
-         "v": 46
+         "v": 50
         }
        ]
       },
@@ -1034,7 +1034,7 @@
       },
       {
        "t": "2026-11-29",
-       "v": 47
+       "v": 46
       }
      ]
     },
@@ -1229,7 +1229,7 @@
       },
       {
        "t": "2026-11-29",
-       "v": 32
+       "v": 30
       }
      ]
     },
@@ -2074,7 +2074,7 @@
       },
       {
        "t": "2026-11-23",
-       "v": 22
+       "v": 23
       }
      ],
      "partial": "2026-11-23",
@@ -2116,7 +2116,7 @@
         17,
         40,
         58,
-        11
+        12
        ]
       },
       {
@@ -2783,7 +2783,7 @@
       },
       {
        "t": "2026-11-29",
-       "v": 36
+       "v": 34
       }
      ]
     },
@@ -3085,7 +3085,7 @@
   {
    "id": "devhub",
    "label": "DEV HUB",
-   "status": "idle",
+   "status": "working",
    "why": "One place where I type once and agents act across every machine -- the hands of North Star, and its manual.",
    "statusLine": "live · in regular use",
    "caption": "One place where I type once and agents act across every machine -- the hands of North Star, and its manual.",
@@ -3228,7 +3228,7 @@
   {
    "id": "manual-map",
    "label": "MANUAL MAP",
-   "status": "idle",
+   "status": "working",
    "why": "Where \"how\" lives: the map says what and why, the manual says how across projects, each repo's DEV.md says how for that repo.",
    "statusLine": "live · organized as a graph",
    "caption": "Where \"how\" lives:",
@@ -3495,7 +3495,7 @@
       },
       {
        "t": "2026-11-29",
-       "v": 45
+       "v": 43
       }
      ]
     },
@@ -3654,7 +3654,7 @@
       },
       {
        "t": "2026-11-29",
-       "v": 38
+       "v": 37
       }
      ]
     },
@@ -4196,7 +4196,7 @@
       },
       {
        "t": "2026-11-29",
-       "v": 49
+       "v": 63
       }
      ]
     },
@@ -5746,7 +5746,7 @@
   {
    "id": "context-graph",
    "label": "CONTEXT GRAPH",
-   "status": "idle",
+   "status": "working",
    "why": "Agents get only the context the situation needs: a graph of topics and memories. Memories decay by kind -- rules a year, people three months, tools five weeks, schedules a week.",
    "statusLine": "phase 3 built",
    "caption": "Agents get only the context the situation needs:",
@@ -5917,7 +5917,7 @@
   {
    "id": "brain-architecture",
    "label": "BRAIN ARCHITECTURE",
-   "status": "idle",
+   "status": "working",
    "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
    "statusLine": "done · cold-start drill passes nightly",
    "caption": "Swap the model and nothing is lost:",
@@ -6111,7 +6111,7 @@
       },
       {
        "t": "2026-11-29",
-       "v": 58
+       "v": 57
       }
      ]
     },
@@ -6999,7 +6999,7 @@
         },
         {
          "t": "2026-11-29",
-         "v": 24
+         "v": 23
         }
        ]
       },
@@ -7187,7 +7187,7 @@
       },
       {
        "t": "2026-11-29",
-       "v": 46
+       "v": 45
       }
      ]
     },
@@ -7565,7 +7565,7 @@
       },
       {
        "t": "2026-11-29",
-       "v": 64
+       "v": 61
       }
      ]
     },
@@ -9285,7 +9285,7 @@
         },
         {
          "t": "2026-11-29",
-         "v": 19
+         "v": 17
         }
        ]
       },
@@ -10114,7 +10114,7 @@
       },
       {
        "t": "2026-11-29",
-       "v": 41
+       "v": 59
       }
      ]
     },
@@ -10536,7 +10536,7 @@
       },
       {
        "t": "2026-11-29",
-       "v": 79
+       "v": 77
       }
      ]
     },
@@ -12173,7 +12173,7 @@
   {
    "id": "brain-context-flow",
    "label": "HOW CONTEXT FLOWS",
-   "status": "done",
+   "status": "working",
    "why": "What each agent is given to work with, and how the newest true fact wins.",
    "statusLine": "done · context design in place",
    "caption": "What each agent is given to work with, and how the newest true fact wins.",
@@ -13809,7 +13809,7 @@
       },
       {
        "t": "2026-11-29",
-       "v": 27
+       "v": 26
       }
      ]
     },
@@ -15554,7 +15554,7 @@
     "sheyou"
    ],
    "parent": "sheyou",
-   "parked": false,
+   "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
