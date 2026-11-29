@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-11-28T23:18:28.006Z",
+ "generatedAt": "2026-11-29T01:20:43.241Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -6213,10 +6213,6 @@
     "tries": [
      {
       "d": "2026-11-17",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-17",
       "v": "unmeasured"
      },
      {
@@ -6530,6 +6526,10 @@
      {
       "d": "2026-11-28",
       "v": "helped"
+     },
+     {
+      "d": "2026-11-29",
+      "v": "confounded"
      }
     ],
     "stage": {
