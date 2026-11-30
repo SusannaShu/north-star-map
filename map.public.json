@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-11-30T01:50:52.279Z",
+ "generatedAt": "2026-11-30T02:58:56.376Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -2032,7 +2032,7 @@
   {
    "id": "mittens",
    "label": "MITTENS",
-   "status": "idle",
+   "status": "working",
    "why": "All my bots, digital and physical: an assistant that talks, wearables that see and hear, and a soft robot that holds.",
    "statusLine": "active · being rebuilt",
    "caption": "All my bots, digital and physical:",
@@ -4346,7 +4346,7 @@
   {
    "id": "mittens-digital",
    "label": "APP & DEVICES",
-   "status": "idle",
+   "status": "working",
    "why": "The digital half of Mittens: the assistant on the phone and Mac, the agents that act, and Talk -- the voice I think out loud to.",
    "statusLine": "active",
    "caption": "The digital half of Mittens:",
@@ -4524,6 +4524,10 @@
      {
       "d": "2026-11-28",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-30",
+      "v": "helped"
      }
     ],
     "stage": {
@@ -13809,7 +13813,7 @@
       },
       {
        "t": "2026-11-29",
-       "v": 26
+       "v": 27
       }
      ]
     },
