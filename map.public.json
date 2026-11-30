@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-11-30T05:11:12.634Z",
+ "generatedAt": "2026-11-30T17:09:07.975Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -306,7 +306,7 @@
         },
         {
          "t": "2026-11-30",
-         "v": 49
+         "v": 33
         }
        ]
       },
@@ -659,7 +659,7 @@
       },
       {
        "t": "2026-11-30",
-       "v": 34
+       "v": 33
       }
      ]
     },
@@ -1046,7 +1046,7 @@
       },
       {
        "t": "2026-11-30",
-       "v": 45
+       "v": 44
       }
      ]
     },
@@ -1245,7 +1245,7 @@
       },
       {
        "t": "2026-11-30",
-       "v": 30
+       "v": 29
       }
      ]
     },
@@ -2048,7 +2048,7 @@
   {
    "id": "mittens",
    "label": "MITTENS",
-   "status": "idle",
+   "status": "working",
    "why": "All my bots, digital and physical: an assistant that talks, wearables that see and hear, and a soft robot that holds.",
    "statusLine": "active · being rebuilt",
    "caption": "All my bots, digital and physical:",
@@ -2091,8 +2091,13 @@
       {
        "t": "2026-11-23",
        "v": 23
+      },
+      {
+       "t": "2026-11-30",
+       "v": 0
       }
      ],
+     "partial": "2026-11-30",
      "note": "Talk counted from 10-09, typed chat from 11-03: earlier weeks undercount",
      "perPoint": [
       {
@@ -2105,7 +2110,8 @@
         4,
         24,
         12,
-        1
+        1,
+        0
        ]
       },
       {
@@ -2118,7 +2124,8 @@
         2,
         17,
         4,
-        1
+        1,
+        0
        ]
       },
       {
@@ -2131,7 +2138,8 @@
         17,
         40,
         58,
-        12
+        12,
+        0
        ]
       },
       {
@@ -2144,7 +2152,8 @@
         20,
         51,
         30,
-        6
+        6,
+        0
        ]
       },
       {
@@ -2157,7 +2166,8 @@
         2,
         14,
         4,
-        3
+        3,
+        0
        ]
       }
      ]
@@ -2802,7 +2812,7 @@
       },
       {
        "t": "2026-11-30",
-       "v": 34
+       "v": 33
       }
      ]
     },
@@ -3104,7 +3114,7 @@
   {
    "id": "devhub",
    "label": "DEV HUB",
-   "status": "idle",
+   "status": "working",
    "why": "One place where I type once and agents act across every machine -- the hands of North Star, and its manual.",
    "statusLine": "live · in regular use",
    "caption": "One place where I type once and agents act across every machine -- the hands of North Star, and its manual.",
@@ -3518,7 +3528,7 @@
       },
       {
        "t": "2026-11-30",
-       "v": 43
+       "v": 42
       }
      ]
     },
@@ -4227,7 +4237,7 @@
       },
       {
        "t": "2026-11-30",
-       "v": 62
+       "v": 61
       }
      ]
     },
@@ -6150,7 +6160,7 @@
       },
       {
        "t": "2026-11-30",
-       "v": 57
+       "v": 26
       }
      ]
     },
@@ -7616,7 +7626,7 @@
       },
       {
        "t": "2026-11-30",
-       "v": 60
+       "v": 59
       }
      ]
     },
@@ -9340,7 +9350,7 @@
         },
         {
          "t": "2026-11-30",
-         "v": 17
+         "v": 16
         }
        ]
       },
@@ -10173,7 +10183,7 @@
       },
       {
        "t": "2026-11-30",
-       "v": 59
+       "v": 58
       }
      ]
     },
@@ -10599,7 +10609,7 @@
       },
       {
        "t": "2026-11-30",
-       "v": 77
+       "v": 76
       }
      ]
     },
@@ -11793,7 +11803,7 @@
       },
       {
        "t": "2026-11-30",
-       "v": 18
+       "v": 22
       }
      ]
     },
@@ -16819,14 +16829,14 @@
   {
    "id": "feature-podcast-cover-art",
    "label": "PODCAST COVER ART",
-   "status": "idle",
+   "status": "dormant",
    "why": "Cover art for the podcast with the assistant character redrawn smaller, cuter and softer.",
    "statusLine": "in progress",
    "caption": "Cover art for the podcast with the assistant character redrawn smaller, cuter and softer.",
    "stage": "active",
    "embed": "pages/feature-podcast-cover-art.html",
    "visibility": "public",
-   "parked": false,
+   "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
@@ -16936,7 +16946,7 @@
   {
    "id": "rg-two-chasing-same-mic",
    "label": "ONE FIX PER FAULT",
-   "status": "idle",
+   "status": "dormant",
    "why": "Two workers were chasing the same fault at once. Now one owns each problem and the others stand down.",
    "statusLine": "noted this week",
    "caption": "Two workers were chasing the same fault at once.",
@@ -17030,7 +17040,7 @@
     "brain-context-flow"
    ],
    "parent": "brain-context-flow",
-   "parked": false,
+   "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },

@@ -788,7 +788,8 @@ function appPane(a) {
     el.classList.toggle("open", !!APP);
     document.body.classList.toggle("app-open", !!APP);
     const fab = document.getElementById("appFab");
-    if (fab) fab.setAttribute("aria-pressed", APP ? "true" : "false");
+    if (fab) fab.setAttribute("aria-pressed", APP && fab._app && APP.href === fab._app.href ? "true" : "false");
+    document.querySelectorAll(".page-fab").forEach(b => b.setAttribute("aria-pressed", APP && b._app && APP.href === b._app.href ? "true" : "false"));
 }
 
 function renderAppFab() {
@@ -797,19 +798,50 @@ function renderAppFab() {
     const a = !STILL && !PUBLIC ? appOf(LEAF || ROOT) : null;
     fab.hidden = !a;
     fab._app = a;
-    if (!a) return;
-    fab.title = "open " + (a.label || "the app");
-    fab.setAttribute("aria-label", fab.title);
     const n = [ "docFab", "codeFab" ].filter(i => {
         const f = document.getElementById(i);
         return f && !f.hidden;
     }).length;
+    renderPageFabs(fab, n + (a ? 1 : 0));
+    if (!a) return;
+    fab.title = "open " + (a.label || "the app");
+    fab.setAttribute("aria-label", fab.title);
     fab.style.setProperty("--fabn", n);
+}
+
+function appsOf(id) {
+    for (let x = id, n = 0; x && n < 14; x = (FULL.e[x] || {}).up, n++) {
+        const l = ((FULL.e[x] || {}).det || {}).apps;
+        if (Array.isArray(l) && l.length) return l.filter(a => a && a.href).slice(0, 4).map(a => ({
+            ...a,
+            href: appHref(a.href),
+            dot: x
+        }));
+    }
+    return [];
+}
+
+function renderPageFabs(appFab, slot) {
+    document.querySelectorAll(".page-fab").forEach(b => b.remove());
+    const list = !STILL && !PUBLIC ? appsOf(LEAF || ROOT) : [];
+    list.forEach((a, i) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "doc-fab app-fab page-fab";
+        b._app = a;
+        b.title = "open " + (a.label || "the page");
+        b.setAttribute("aria-label", b.title);
+        b.setAttribute("aria-pressed", APP && APP.href === a.href ? "true" : "false");
+        b.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="2.5" width="12" height="15" rx="1.5"/><path d="M7 6.5h6M7 9.5h6M7 12.5h3.5"/></svg>';
+        b.style.setProperty("--fabn", slot + i);
+        b.onclick = () => APP && APP.href === a.href ? appPane(null) : appPane(a);
+        appFab.after(b);
+    });
 }
 
 {
     const f = document.getElementById("appFab"), p = document.getElementById("appPane");
-    if (f) f.onclick = () => APP ? appPane(null) : appPane(f._app);
+    if (f) f.onclick = () => APP && f._app && APP.href === f._app.href ? appPane(null) : appPane(f._app);
     if (p) p.querySelector("#appClose").onclick = () => appPane(null);
 }
 
