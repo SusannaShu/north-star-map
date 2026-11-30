@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-11-30T02:58:56.376Z",
+ "generatedAt": "2026-11-30T04:06:56.373Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -3085,7 +3085,7 @@
   {
    "id": "devhub",
    "label": "DEV HUB",
-   "status": "idle",
+   "status": "working",
    "why": "One place where I type once and agents act across every machine -- the hands of North Star, and its manual.",
    "statusLine": "live · in regular use",
    "caption": "One place where I type once and agents act across every machine -- the hands of North Star, and its manual.",
@@ -4346,7 +4346,7 @@
   {
    "id": "mittens-digital",
    "label": "APP & DEVICES",
-   "status": "working",
+   "status": "idle",
    "why": "The digital half of Mittens: the assistant on the phone and Mac, the agents that act, and Talk -- the voice I think out loud to.",
    "statusLine": "active",
    "caption": "The digital half of Mittens:",
@@ -7003,7 +7003,7 @@
         },
         {
          "t": "2026-11-29",
-         "v": 23
+         "v": 22
         }
        ]
       },
@@ -13813,7 +13813,7 @@
       },
       {
        "t": "2026-11-29",
-       "v": 27
+       "v": 28
       }
      ]
     },
