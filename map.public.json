@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-01T13:16:12.919Z",
+ "generatedAt": "2026-12-01T20:12:06.670Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -310,7 +310,7 @@
         },
         {
          "t": "2026-12-01",
-         "v": 32
+         "v": 31
         }
        ]
       },
@@ -1066,7 +1066,7 @@
       },
       {
        "t": "2026-12-01",
-       "v": 43
+       "v": 42
       }
      ]
     },
@@ -1269,7 +1269,7 @@
       },
       {
        "t": "2026-12-01",
-       "v": 28
+       "v": 27
       }
      ]
     },
@@ -2076,7 +2076,7 @@
   {
    "id": "mittens",
    "label": "MITTENS",
-   "status": "idle",
+   "status": "working",
    "why": "All my bots, digital and physical: an assistant that talks, wearables that see and hear, and a soft robot that holds.",
    "statusLine": "active · being rebuilt",
    "caption": "All my bots, digital and physical:",
@@ -2852,7 +2852,7 @@
       },
       {
        "t": "2026-12-01",
-       "v": 32
+       "v": 31
       }
      ]
     },
@@ -3154,7 +3154,7 @@
   {
    "id": "devhub",
    "label": "DEV HUB",
-   "status": "idle",
+   "status": "working",
    "why": "One place where I type once and agents act across every machine -- the hands of North Star, and its manual.",
    "statusLine": "live · in regular use",
    "caption": "One place where I type once and agents act across every machine -- the hands of North Star, and its manual.",
@@ -3580,7 +3580,7 @@
       },
       {
        "t": "2026-12-01",
-       "v": 41
+       "v": 40
       }
      ]
     },
@@ -4297,7 +4297,7 @@
       },
       {
        "t": "2026-12-01",
-       "v": 60
+       "v": 59
       }
      ]
     },
@@ -7136,7 +7136,7 @@
         },
         {
          "t": "2026-12-01",
-         "v": 20
+         "v": 19
         }
        ]
       },
@@ -7718,7 +7718,7 @@
       },
       {
        "t": "2026-12-01",
-       "v": 59
+       "v": 58
       }
      ]
     },
@@ -11927,7 +11927,7 @@
       },
       {
        "t": "2026-12-01",
-       "v": 21
+       "v": 20
       }
      ]
     },
