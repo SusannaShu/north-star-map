@@ -821,6 +821,13 @@ function appsOf(id) {
     return [];
 }
 
+const PAGE_FAB_ICON = {
+    doc: '<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="2.5" width="12" height="15" rx="1.5"/><path d="M7 6.5h6M7 9.5h6M7 12.5h3.5"/></svg>',
+    diagram: '<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3" width="6" height="4.5" rx="1"/><rect x="11.5" y="3" width="6" height="4.5" rx="1"/><rect x="7" y="12.5" width="6" height="4.5" rx="1"/><path d="M5.5 7.5v2.5h9V7.5M10 10v2.5"/></svg>',
+    list: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 5h9M7.5 10h9M7.5 15h9"/><circle cx="4" cy="5" r="1"/><circle cx="4" cy="10" r="1"/><circle cx="4" cy="15" r="1"/></svg>',
+    app: '<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="1.5"/><path d="M2.5 7.5h15M5 5.5h.01M7.5 5.5h.01"/></svg>'
+};
+
 function renderPageFabs(appFab, slot) {
     document.querySelectorAll(".page-fab").forEach(b => b.remove());
     const list = !STILL && !PUBLIC ? appsOf(LEAF || ROOT) : [];
@@ -832,7 +839,7 @@ function renderPageFabs(appFab, slot) {
         b.title = "open " + (a.label || "the page");
         b.setAttribute("aria-label", b.title);
         b.setAttribute("aria-pressed", APP && APP.href === a.href ? "true" : "false");
-        b.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="2.5" width="12" height="15" rx="1.5"/><path d="M7 6.5h6M7 9.5h6M7 12.5h3.5"/></svg>';
+        b.innerHTML = PAGE_FAB_ICON[a.icon] || PAGE_FAB_ICON.doc;
         b.style.setProperty("--fabn", slot + i);
         b.onclick = () => APP && APP.href === a.href ? appPane(null) : appPane(a);
         appFab.after(b);
