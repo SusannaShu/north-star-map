@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-02T17:19:33.606Z",
+ "generatedAt": "2026-12-02T19:42:19.713Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -314,7 +314,7 @@
         },
         {
          "t": "2026-12-02",
-         "v": 30
+         "v": 29
         }
        ]
       },
@@ -1110,7 +1110,7 @@
       },
       {
        "t": "2026-12-02",
-       "v": 11
+       "v": 10
       }
      ]
     },
@@ -1460,7 +1460,7 @@
   {
    "id": "mittens-daily",
    "label": "DAY & CALENDAR",
-   "status": "idle",
+   "status": "working",
    "why": "Mittens as the direct interface: talk to it out loud, it keeps the calendar and acts only on a yes.",
    "statusLine": "active",
    "caption": "Mittens as the direct interface:",
@@ -2287,18 +2287,6 @@
      },
      {
       "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-19",
       "v": "helped"
      },
      {
@@ -2579,6 +2567,18 @@
      },
      {
       "d": "2026-11-28",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
       "v": "unmeasured"
      },
      {
@@ -3927,7 +3927,7 @@
       },
       {
        "t": "2026-12-02",
-       "v": 30
+       "v": 40
       }
      ]
     },
@@ -4481,7 +4481,7 @@
       },
       {
        "t": "2026-12-02",
-       "v": 58
+       "v": 56
       }
      ]
     },
@@ -4557,6 +4557,10 @@
      {
       "d": "2026-11-21",
       "v": "helped"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -4631,7 +4635,7 @@
   {
    "id": "mittens-digital",
    "label": "APP & DEVICES",
-   "status": "idle",
+   "status": "working",
    "why": "The digital half of Mittens: the assistant on the phone and Mac, the agents that act, and Talk -- the voice I think out loud to.",
    "statusLine": "active",
    "caption": "The digital half of Mittens:",
@@ -4894,7 +4898,7 @@
     {
      "id": "mittens-self-improve",
      "label": "SELF-IMPROVING LOOP",
-     "status": "idle",
+     "status": "working",
      "why": "Every night my assistant looks at where it got things wrong and tries one fix. It keeps the fix only if the next day goes better.",
      "statusLine": "live · learns nightly and from my words",
      "caption": "Every night my assistant looks at where it got things wrong and tries one fix.",
@@ -5523,7 +5527,7 @@
   {
    "id": "man-rules",
    "label": "RULES",
-   "status": "idle",
+   "status": "working",
    "why": "How every agent starts, where things go on the map, which models.",
    "caption": "How every agent starts, where things go on the map, which models.",
    "stage": "active",
@@ -5872,6 +5876,51 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "man-browsers",
+   "label": "BROWSERS + MCP",
+   "status": "idle",
+   "why": "Which browser lane for which task, and the tool servers agents use.",
+   "statusLine": "manual written",
+   "caption": "Which browser lane for which task, and the tool servers agents use.",
+   "stage": "active",
+   "embed": "pages/man-browsers.html",
+   "visibility": "public",
+   "parent": "man-g-machines",
+   "parked": false,
+   "children": [
+    {
+     "id": "howto-browsers",
+     "label": "BROWSER LANES",
+     "status": "idle",
+     "why": "One browser profile per task, one at a time, closed after use.",
+     "caption": "One browser profile per task, one at a time, closed after use.",
+     "stage": "active",
+     "embed": "pages/howto-browsers.html",
+     "visibility": "public",
+     "links": [
+      "devhub",
+      "marketing"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-mcp",
+     "label": "MCP SERVERS",
+     "status": "idle",
+     "why": "Every tool server agents can call.",
+     "caption": "Every tool server agents can call.",
+     "stage": "active",
+     "embed": "pages/howto-mcp.html",
+     "visibility": "public",
+     "links": [
+      "devhub"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "man-devices",
    "label": "DEVICES",
    "status": "idle",
@@ -5938,51 +5987,6 @@
      "links": [
       "meeting-notes",
       "glasses-mittens"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "man-browsers",
-   "label": "BROWSERS + MCP",
-   "status": "idle",
-   "why": "Which browser lane for which task, and the tool servers agents use.",
-   "statusLine": "manual written",
-   "caption": "Which browser lane for which task, and the tool servers agents use.",
-   "stage": "active",
-   "embed": "pages/man-browsers.html",
-   "visibility": "public",
-   "parent": "man-g-machines",
-   "parked": false,
-   "children": [
-    {
-     "id": "howto-browsers",
-     "label": "BROWSER LANES",
-     "status": "idle",
-     "why": "One browser profile per task, one at a time, closed after use.",
-     "caption": "One browser profile per task, one at a time, closed after use.",
-     "stage": "active",
-     "embed": "pages/howto-browsers.html",
-     "visibility": "public",
-     "links": [
-      "devhub",
-      "marketing"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-mcp",
-     "label": "MCP SERVERS",
-     "status": "idle",
-     "why": "Every tool server agents can call.",
-     "caption": "Every tool server agents can call.",
-     "stage": "active",
-     "embed": "pages/howto-mcp.html",
-     "visibility": "public",
-     "links": [
-      "devhub"
      ],
      "embedCaption": "what it is · how it works · where it sits"
     }
@@ -6147,7 +6151,7 @@
   {
    "id": "context-graph",
    "label": "CONTEXT GRAPH",
-   "status": "working",
+   "status": "idle",
    "why": "Agents get only the context the situation needs: a graph of topics and memories. Memories decay by kind -- rules a year, people three months, tools five weeks, schedules a week.",
    "statusLine": "phase 3 built",
    "caption": "Agents get only the context the situation needs:",
@@ -6318,7 +6322,7 @@
   {
    "id": "brain-architecture",
    "label": "BRAIN ARCHITECTURE",
-   "status": "working",
+   "status": "idle",
    "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
    "statusLine": "done · cold-start drill passes nightly",
    "caption": "Swap the model and nothing is lost:",
@@ -6340,7 +6344,7 @@
       },
       {
        "t": "2026-12-02",
-       "v": 1
+       "v": 16
       }
      ]
     },
@@ -6579,7 +6583,27 @@
      },
      {
       "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
       "v": "no effect"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
      },
      {
       "d": "2026-12-02",
@@ -6924,26 +6948,6 @@
     },
     "tries": [
      {
-      "d": "2026-11-17",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-18",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-18",
-      "v": "helped"
-     },
-     {
       "d": "2026-11-18",
       "v": "unmeasured"
      },
@@ -7242,6 +7246,26 @@
      {
       "d": "2026-11-29",
       "v": "confounded"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -11606,6 +11630,14 @@
      {
       "d": "2026-11-28",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -12013,7 +12045,7 @@
   {
    "id": "map-upkeep",
    "label": "MAP UPKEEP",
-   "status": "idle",
+   "status": "working",
    "why": "When the map changes (the same step as the work), how stale dots get checked, and how done work fades instead of being deleted.",
    "statusLine": "hourly tidy · placement audit run",
    "caption": "When the map changes (the same step as the work), how stale dots get checked, and how done work fades instead of being deleted.",
@@ -12594,7 +12626,7 @@
       },
       {
        "t": "2026-12-02",
-       "v": 9
+       "v": 8
       }
      ]
     },
@@ -14351,7 +14383,7 @@
   {
    "id": "man-g-agents",
    "label": "HOW AGENTS WORK",
-   "status": "idle",
+   "status": "working",
    "why": "The rules my agents follow and the manual for talking with them.",
    "statusLine": "noted this week",
    "caption": "The rules my agents follow and the manual for talking with them.",
@@ -18424,6 +18456,10 @@
      },
      {
       "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
       "v": "unmeasured"
      }
     ],
