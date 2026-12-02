@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-02T19:42:19.713Z",
+ "generatedAt": "2026-12-02T20:08:20.760Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -1460,7 +1460,7 @@
   {
    "id": "mittens-daily",
    "label": "DAY & CALENDAR",
-   "status": "working",
+   "status": "idle",
    "why": "Mittens as the direct interface: talk to it out loud, it keeps the calendar and acts only on a yes.",
    "statusLine": "active",
    "caption": "Mittens as the direct interface:",
@@ -1506,245 +1506,6 @@
       "mittens-daily",
       "outing-thread"
      ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-reminders-match-her-day",
-     "label": "REMINDERS KNOW WHAT'S DONE",
-     "status": "idle",
-     "why": "A reminder should never tell me to do something I already did. I turned this rule into a goal that counts misfires, and the target is none.",
-     "statusLine": "met · no misses lately",
-     "caption": "A reminder should never tell me to do something I already did.",
-     "stage": "active",
-     "embed": "pages/rg-reminders-match-her-day.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-11-20",
-         "v": 0
-        },
-        {
-         "t": "2026-11-21",
-         "v": 0
-        },
-        {
-         "t": "2026-11-22",
-         "v": 6
-        },
-        {
-         "t": "2026-11-23",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 1
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 1
-        },
-        {
-         "t": "2026-11-24",
-         "v": 2
-        },
-        {
-         "t": "2026-11-24",
-         "v": 5
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-25",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-13",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-13",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-14",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-15",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-16",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-16",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-17",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-18",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-18",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-19",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-11-19",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-11-19",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-20",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-21",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-21",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-21",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-22",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-23",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-25",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       }
-      ],
-      "stage": null
-     },
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
@@ -2275,14 +2036,6 @@
     "tries": [
      {
       "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-19",
       "v": "helped"
      },
      {
@@ -2567,6 +2320,14 @@
      },
      {
       "d": "2026-11-28",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
       "v": "unmeasured"
      },
      {
@@ -2615,256 +2376,7 @@
     }
    ],
    "parked": false,
-   "children": [
-    {
-     "id": "rg-verdict-said-filed-project",
-     "label": "FILED IDEA VERDICTS",
-     "status": "idle",
-     "why": "When I file an idea, the assistant tells me right away whether it thinks the idea is worth doing. The goal is that I never have to ask for that verdict.",
-     "statusLine": "met · no misses",
-     "caption": "When I file an idea, the assistant tells me right away whether it thinks the idea is worth doing.",
-     "stage": "active",
-     "embed": "pages/rg-verdict-said-filed-project.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-11-20",
-         "v": 0
-        },
-        {
-         "t": "2026-11-21",
-         "v": 1
-        },
-        {
-         "t": "2026-11-22",
-         "v": 0
-        },
-        {
-         "t": "2026-11-23",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 1
-        },
-        {
-         "t": "2026-11-24",
-         "v": 2
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 1
-        },
-        {
-         "t": "2026-11-24",
-         "v": 2
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-25",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 1
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-20",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-21",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-22",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-23",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-25",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "helped"
-       }
-      ],
-      "stage": {
-       "at": 0,
-       "round": 1
-      }
-     },
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-desk-today-pane",
-     "label": "DESK TODAY PANE",
-     "status": "idle",
-     "why": "The today pane on my desk screen now follows the desk's own light or dark theme instead of getting stuck on one.",
-     "statusLine": "fixed · verified live",
-     "caption": "The today pane on my desk screen now follows the desk's own light or dark theme instead of getting stuck on one.",
-     "stage": "done",
-     "embed": "pages/feature-desk-today-pane.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-card-yes-skip-buttons",
-     "label": "CARD YES SKIP BUTTONS",
-     "status": "idle",
-     "why": "Yes-or-no cards in chat now have Yes and Skip buttons, so I can answer without opening the thread.",
-     "statusLine": "built · phone check pending",
-     "caption": "Yes-or-no cards in chat now have Yes and Skip buttons, so I can answer without opening the thread.",
-     "stage": "active",
-     "embed": "pages/feature-card-yes-skip-buttons.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-send-proof-screenshot",
-     "label": "SCREENSHOT AS PROOF",
-     "status": "idle",
-     "why": "When an agent finishes an action, it proves it with a screenshot instead of reading the result back to me. That turns a long check into an instant one.",
-     "statusLine": "built · review pending",
-     "caption": "When an agent finishes an action, it proves it with a screenshot instead of reading the result back to me.",
-     "stage": "active",
-     "embed": "pages/feature-send-proof-screenshot.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-mittens-voice",
-     "label": "MITTENS VOICE",
-     "status": "idle",
-     "why": "I want the assistant to have its own real voice, not mine. It should sound genderless and borderless, like an ideal future self.",
-     "statusLine": "in progress",
-     "caption": "I want the assistant to have its own real voice, not mine.",
-     "stage": "active",
-     "embed": "pages/feature-mittens-voice.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-12-02",
-         "v": 12
-        }
-       ]
-      },
-      "tries": [],
-      "stage": null
-     },
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "case study"
   },
   {
@@ -4635,7 +4147,7 @@
   {
    "id": "mittens-digital",
    "label": "APP & DEVICES",
-   "status": "working",
+   "status": "idle",
    "why": "The digital half of Mittens: the assistant on the phone and Mac, the agents that act, and Talk -- the voice I think out loud to.",
    "statusLine": "active",
    "caption": "The digital half of Mittens:",
@@ -4838,33 +4350,6 @@
    "parked": false,
    "children": [
     {
-     "id": "mittens-ota",
-     "label": "UPDATES ANYWHERE",
-     "status": "idle",
-     "why": "App updates reach the phone anywhere, signed and served from the home server -- no waiting for home Wi-Fi.",
-     "statusLine": "live",
-     "caption": "App updates reach the phone anywhere, signed and served from the home server -- no waiting for home Wi-Fi.",
-     "stage": "active",
-     "embed": "pages/mittens-ota.html",
-     "visibility": "public",
-     "links": [
-      "mittens-app"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "mittens-ui-parity",
-     "label": "I CAN DO WHAT MITTENS DOES",
-     "status": "idle",
-     "why": "Anything my agent can do to an item, I should be able to do with one tap. Each item page now has buttons for done, waiting, snooze, do it now and send to another device.",
-     "statusLine": "built · playback controls added",
-     "caption": "Anything my agent can do to an item, I should be able to do with one tap.",
-     "stage": "active",
-     "embed": "pages/mittens-ui-parity.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "mittens-workstation",
      "label": "MITTENS WORKSTATION",
      "status": "done",
@@ -4898,7 +4383,7 @@
     {
      "id": "mittens-self-improve",
      "label": "SELF-IMPROVING LOOP",
-     "status": "working",
+     "status": "idle",
      "why": "Every night my assistant looks at where it got things wrong and tries one fix. It keeps the fix only if the next day goes better.",
      "statusLine": "live · learns nightly and from my words",
      "caption": "Every night my assistant looks at where it got things wrong and tries one fix.",
@@ -4994,10 +4479,6 @@
       },
       "tries": [
        {
-        "d": "2026-11-20",
-        "v": "no effect"
-       },
-       {
         "d": "2026-11-21",
         "v": "helped"
        },
@@ -5312,6 +4793,10 @@
        {
         "d": "2026-11-24",
         "v": "helped"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "unmeasured"
        }
       ],
       "stage": null
@@ -5336,189 +4821,6 @@
       "mittens-self-improve",
       "mittens-chat-threads"
      ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-permission-covers-reply-low",
-     "label": "ONE-TIME PERMISSIONS",
-     "status": "idle",
-     "why": "A permission I give in the moment covers only that one reply. Standing rules stay as they were.",
-     "statusLine": "met · no misses",
-     "caption": "A permission I give in the moment covers only that one reply.",
-     "stage": "active",
-     "embed": "pages/rg-permission-covers-reply-low.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-11-20",
-         "v": 0
-        },
-        {
-         "t": "2026-11-21",
-         "v": 0
-        },
-        {
-         "t": "2026-11-22",
-         "v": 0
-        },
-        {
-         "t": "2026-11-23",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-25",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-20",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-21",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-22",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-23",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-25",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       }
-      ],
-      "stage": null
-     },
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -5695,181 +4997,6 @@
       "triggers",
       "man-rules"
      ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-stopped-duplicate-line-dont",
-     "label": "EVIDENCE OVER WORD",
-     "status": "idle",
-     "why": "Agents trust evidence over what I say, and duplicate rules get folded into the ones that already exist.",
-     "statusLine": "met · no misses",
-     "caption": "Agents trust evidence over what I say, and duplicate rules get folded into the ones that already exist.",
-     "stage": "active",
-     "embed": "pages/rg-stopped-duplicate-line-dont.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-11-21",
-         "v": 0
-        },
-        {
-         "t": "2026-11-22",
-         "v": 0
-        },
-        {
-         "t": "2026-11-23",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 1
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-25",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-21",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-22",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-23",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-25",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       }
-      ],
-      "stage": null
-     },
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -6344,7 +5471,7 @@
       },
       {
        "t": "2026-12-02",
-       "v": 16
+       "v": 18
       }
      ]
     },
@@ -6599,15 +5726,15 @@
      },
      {
       "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
       "v": "no effect"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
      }
     ],
     "stage": null
@@ -6875,7 +6002,7 @@
   {
    "id": "northstar",
    "label": "NORTH STAR MAP",
-   "status": "idle",
+   "status": "working",
    "why": "The map itself: every project and every agent, what moved, and what is next. A visual map of a whole life's work, true daily.",
    "statusLine": "active · used every day",
    "caption": "The map itself:",
@@ -6947,10 +6074,6 @@
      "partial": "2026-12-01"
     },
     "tries": [
-     {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-18",
       "v": "unmeasured"
@@ -7262,6 +6385,10 @@
      {
       "d": "2026-12-02",
       "v": "helped"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
      },
      {
       "d": "2026-12-02",
@@ -8468,18 +7595,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
-     "id": "talk-voice",
-     "label": "TALK VOICE",
-     "status": "idle",
-     "why": "A free local voice for Mittens that sounds human and neutral -- three blends built for a listening test.",
-     "statusLine": "live · new voice samples coming",
-     "caption": "A free local voice for Mittens that sounds human and neutral -- three blends built for a listening test.",
-     "stage": "active",
-     "embed": "pages/talk-voice.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "starting-what-now",
      "label": "TEST THREAD",
      "status": "done",
@@ -8854,19 +7969,6 @@
      "links": [
       "ns-talk"
      ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-auto-record-calls",
-     "label": "AUTO RECORD CALLS",
-     "status": "idle",
-     "why": "When the app notices a video call, it should start recording on its own so nothing gets missed.",
-     "statusLine": "plan",
-     "caption": "When the app notices a video call, it should start recording on its own so nothing gets missed.",
-     "stage": "plan",
-     "planned": true,
-     "embed": "pages/feature-auto-record-calls.html",
-     "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -9849,6 +8951,19 @@
       "talk-phone-calls",
       "nothing-ran-didn-t-hear"
      ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-auto-record-calls",
+     "label": "AUTO RECORD CALLS",
+     "status": "idle",
+     "why": "When the app notices a video call, it should start recording on its own so nothing gets missed.",
+     "statusLine": "plan",
+     "caption": "When the app notices a video call, it should start recording on its own so nothing gets missed.",
+     "stage": "plan",
+     "planned": true,
+     "embed": "pages/feature-auto-record-calls.html",
+     "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -11525,6 +10640,30 @@
      "embed": "pages/feature-me-agent-all-filter.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-card-yes-skip-buttons",
+     "label": "CARD YES SKIP BUTTONS",
+     "status": "idle",
+     "why": "Yes-or-no cards in chat now have Yes and Skip buttons, so I can answer without opening the thread.",
+     "statusLine": "built · phone check pending",
+     "caption": "Yes-or-no cards in chat now have Yes and Skip buttons, so I can answer without opening the thread.",
+     "stage": "active",
+     "embed": "pages/feature-card-yes-skip-buttons.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-send-proof-screenshot",
+     "label": "SCREENSHOT AS PROOF",
+     "status": "idle",
+     "why": "When an agent finishes an action, it proves it with a screenshot instead of reading the result back to me. That turns a long check into an instant one.",
+     "statusLine": "built · review pending",
+     "caption": "When an agent finishes an action, it proves it with a screenshot instead of reading the result back to me.",
+     "stage": "active",
+     "embed": "pages/feature-send-proof-screenshot.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
     }
    ],
    "embedCaption": "what it is · how it works · where it sits"
@@ -11703,6 +10842,33 @@
      "caption": "This is the working thread for the phone app I use to talk with my assistant.",
      "stage": "active",
      "embed": "pages/mittens-app-2.html",
+     "visibility": "public",
+     "links": [
+      "mittens-app"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "mittens-ui-parity",
+     "label": "I CAN DO WHAT MITTENS DOES",
+     "status": "idle",
+     "why": "Anything my agent can do to an item, I should be able to do with one tap. Each item page now has buttons for done, waiting, snooze, do it now and send to another device.",
+     "statusLine": "built · playback controls added",
+     "caption": "Anything my agent can do to an item, I should be able to do with one tap.",
+     "stage": "active",
+     "embed": "pages/mittens-ui-parity.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "mittens-ota",
+     "label": "UPDATES ANYWHERE",
+     "status": "idle",
+     "why": "App updates reach the phone anywhere, signed and served from the home server -- no waiting for home Wi-Fi.",
+     "statusLine": "live",
+     "caption": "App updates reach the phone anywhere, signed and served from the home server -- no waiting for home Wi-Fi.",
+     "stage": "active",
+     "embed": "pages/mittens-ota.html",
      "visibility": "public",
      "links": [
       "mittens-app"
@@ -13300,853 +12466,6 @@
      "stage": "active",
      "embed": "pages/truth-check.html",
      "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-filed-leads-own-episodes",
-     "label": "ASSISTANT LEADS EPISODES",
-     "status": "idle",
-     "why": "The assistant leads its own pieces of work from start to finish instead of waiting on me.",
-     "statusLine": "met · no misses",
-     "caption": "The assistant leads its own pieces of work from start to finish instead of waiting on me.",
-     "stage": "active",
-     "embed": "pages/rg-filed-leads-own-episodes.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-11-20",
-         "v": 0
-        },
-        {
-         "t": "2026-11-21",
-         "v": 0
-        },
-        {
-         "t": "2026-11-22",
-         "v": 0
-        },
-        {
-         "t": "2026-11-23",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-25",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-19",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-20",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-21",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-22",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-23",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-25",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       }
-      ],
-      "stage": null
-     },
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-question-reaches-goal-context",
-     "label": "ASK ONLY WHEN STUCK",
-     "status": "idle",
-     "why": "A question reaches me only when the goal and context can't answer it.",
-     "statusLine": "met · no misses",
-     "caption": "A question reaches me only when the goal and context can't answer it.",
-     "stage": "active",
-     "embed": "pages/rg-question-reaches-goal-context.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-11-22",
-         "v": 0
-        },
-        {
-         "t": "2026-11-23",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 1
-        },
-        {
-         "t": "2026-11-24",
-         "v": 1
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 3
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-25",
-         "v": 1
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-22",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-23",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-25",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       }
-      ],
-      "stage": null
-     },
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-v568-traces-who-wrote",
-     "label": "RULE ORIGIN TRACING",
-     "status": "idle",
-     "why": "The system traces who wrote each rule, when and why, and explains it in plain words.",
-     "statusLine": "met · no misses",
-     "caption": "The system traces who wrote each rule, when and why, and explains it in plain words.",
-     "stage": "active",
-     "embed": "pages/rg-v568-traces-who-wrote.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-11-20",
-         "v": 0
-        },
-        {
-         "t": "2026-11-21",
-         "v": 0
-        },
-        {
-         "t": "2026-11-22",
-         "v": 0
-        },
-        {
-         "t": "2026-11-23",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-25",
-         "v": 1
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-18",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-19",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-20",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-21",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-22",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-23",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-25",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       }
-      ],
-      "stage": null
-     },
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-partly-right-judge-catch",
-     "label": "JUDGE CATCHES FAULTS",
-     "status": "idle",
-     "why": "The judge has to catch every fault before I see it, not just some of them. Each miss teaches it what to look for.",
-     "statusLine": "met · no misses",
-     "caption": "The judge has to catch every fault before I see it, not just some of them.",
-     "stage": "active",
-     "embed": "pages/rg-partly-right-judge-catch.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 1
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-25",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-25",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       }
-      ],
-      "stage": null
-     },
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-because-pdfs-hold-what",
-     "label": "RULE JUDGE GATE",
-     "status": "idle",
-     "why": "Documents the system makes only keep what passes a judge that checks them against my rules. Anything that fails gets fixed or left out.",
-     "statusLine": "met · no misses",
-     "caption": "Documents the system makes only keep what passes a judge that checks them against my rules.",
-     "stage": "active",
-     "embed": "pages/rg-because-pdfs-hold-what.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-25",
-         "v": 1
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-25",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       }
-      ],
-      "stage": null
-     },
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -18032,6 +16351,192 @@
    "parked": false,
    "children": [
     {
+     "id": "rg-verdict-said-filed-project",
+     "label": "FILED IDEA VERDICTS",
+     "status": "idle",
+     "why": "When I file an idea, the assistant tells me right away whether it thinks the idea is worth doing. The goal is that I never have to ask for that verdict.",
+     "statusLine": "met · no misses",
+     "caption": "When I file an idea, the assistant tells me right away whether it thinks the idea is worth doing.",
+     "stage": "active",
+     "embed": "pages/rg-verdict-said-filed-project.html",
+     "visibility": "public",
+     "goalStory": {
+      "metric": {
+       "kind": "values",
+       "label": "measured result",
+       "points": [
+        {
+         "t": "2026-11-20",
+         "v": 0
+        },
+        {
+         "t": "2026-11-21",
+         "v": 1
+        },
+        {
+         "t": "2026-11-22",
+         "v": 0
+        },
+        {
+         "t": "2026-11-23",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 1
+        },
+        {
+         "t": "2026-11-24",
+         "v": 2
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 1
+        },
+        {
+         "t": "2026-11-24",
+         "v": 2
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-25",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 1
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        }
+       ]
+      },
+      "tries": [
+       {
+        "d": "2026-11-20",
+        "v": "helped"
+       },
+       {
+        "d": "2026-11-21",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-11-22",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-23",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "helped"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "helped"
+       },
+       {
+        "d": "2026-11-25",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "helped"
+       }
+      ],
+      "stage": {
+       "at": 0,
+       "round": 1
+      }
+     },
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
      "id": "rg-plain-warm-susanna-voice",
      "label": "PLAIN WARM VOICE",
      "status": "idle",
@@ -18168,6 +16673,181 @@
        {
         "d": "2026-11-24",
         "v": "no effect"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-25",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       }
+      ],
+      "stage": null
+     },
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "rg-stopped-duplicate-line-dont",
+     "label": "EVIDENCE OVER WORD",
+     "status": "idle",
+     "why": "Agents trust evidence over what I say, and duplicate rules get folded into the ones that already exist.",
+     "statusLine": "met · no misses",
+     "caption": "Agents trust evidence over what I say, and duplicate rules get folded into the ones that already exist.",
+     "stage": "active",
+     "embed": "pages/rg-stopped-duplicate-line-dont.html",
+     "visibility": "public",
+     "goalStory": {
+      "metric": {
+       "kind": "values",
+       "label": "measured result",
+       "points": [
+        {
+         "t": "2026-11-21",
+         "v": 0
+        },
+        {
+         "t": "2026-11-22",
+         "v": 0
+        },
+        {
+         "t": "2026-11-23",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 1
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-25",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        }
+       ]
+      },
+      "tries": [
+       {
+        "d": "2026-11-21",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-22",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-23",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "helped"
        },
        {
         "d": "2026-11-24",
@@ -18461,6 +17141,10 @@
      {
       "d": "2026-12-02",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -18479,160 +17163,45 @@
    "embedCaption": "case study"
   },
   {
-   "id": "rg-two-chasing-same-mic",
-   "label": "ONE FIX PER FAULT",
-   "status": "dormant",
-   "why": "Two workers were chasing the same fault at once. Now one owns each problem and the others stand down.",
-   "statusLine": "noted this week",
-   "caption": "Two workers were chasing the same fault at once.",
+   "id": "talk-voice",
+   "label": "TALK VOICE",
+   "status": "idle",
+   "why": "A free local voice for Mittens that sounds human and neutral -- three blends built for a listening test.",
+   "statusLine": "live · new voice samples coming",
+   "caption": "A free local voice for Mittens that sounds human and neutral -- three blends built for a listening test.",
    "stage": "active",
-   "embed": "pages/rg-two-chasing-same-mic.html",
+   "embed": "pages/talk-voice.html",
    "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-11-24",
-       "v": 0
+   "parent": "ns-talk",
+   "parked": false,
+   "children": [
+    {
+     "id": "feature-mittens-voice",
+     "label": "MITTENS VOICE",
+     "status": "idle",
+     "why": "I want the assistant to have its own real voice, not mine. It should sound genderless and borderless, like an ideal future self.",
+     "statusLine": "in progress",
+     "caption": "I want the assistant to have its own real voice, not mine.",
+     "stage": "active",
+     "embed": "pages/feature-mittens-voice.html",
+     "visibility": "public",
+     "goalStory": {
+      "metric": {
+       "kind": "values",
+       "label": "measured result",
+       "points": [
+        {
+         "t": "2026-12-02",
+         "v": 12
+        }
+       ]
       },
-      {
-       "t": "2026-11-24",
-       "v": 0
-      },
-      {
-       "t": "2026-11-24",
-       "v": 0
-      },
-      {
-       "t": "2026-11-24",
-       "v": 0
-      },
-      {
-       "t": "2026-11-24",
-       "v": 0
-      },
-      {
-       "t": "2026-11-24",
-       "v": 1
-      },
-      {
-       "t": "2026-11-24",
-       "v": 0
-      },
-      {
-       "t": "2026-11-25",
-       "v": 0
-      },
-      {
-       "t": "2026-12-02",
-       "v": 0
-      },
-      {
-       "t": "2026-12-02",
-       "v": 0
-      },
-      {
-       "t": "2026-12-02",
-       "v": 0
-      },
-      {
-       "t": "2026-12-02",
-       "v": 0
-      },
-      {
-       "t": "2026-12-02",
-       "v": 0
-      },
-      {
-       "t": "2026-12-02",
-       "v": 0
-      },
-      {
-       "t": "2026-12-02",
-       "v": 0
-      },
-      {
-       "t": "2026-12-02",
-       "v": 0
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-24",
-      "v": "no effect"
+      "tries": [],
+      "stage": null
      },
-     {
-      "d": "2026-11-24",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "hurt"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-25",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "no effect"
-     }
-    ],
-    "stage": null
-   },
-   "links": [
-    "brain-context-flow"
+     "embedCaption": "what it is · how it works · where it sits"
+    }
    ],
-   "parent": "brain-context-flow",
-   "parked": true,
-   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
