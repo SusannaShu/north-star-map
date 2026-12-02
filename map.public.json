@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-02T12:01:50.229Z",
+ "generatedAt": "2026-12-02T17:19:33.606Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -1317,7 +1317,7 @@
       },
       {
        "t": "2026-12-02",
-       "v": 26
+       "v": 25
       }
      ]
     },
@@ -2148,7 +2148,7 @@
   {
    "id": "mittens",
    "label": "MITTENS",
-   "status": "idle",
+   "status": "working",
    "why": "All my bots, digital and physical: an assistant that talks, wearables that see and hear, and a soft robot that holds.",
    "statusLine": "active · being rebuilt",
    "caption": "All my bots, digital and physical:",
@@ -2279,14 +2279,6 @@
      },
      {
       "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
       "v": "helped"
      },
      {
@@ -2587,6 +2579,14 @@
      },
      {
       "d": "2026-11-28",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
       "v": "unmeasured"
      },
      {
@@ -2976,7 +2976,7 @@
       },
       {
        "t": "2026-12-02",
-       "v": 30
+       "v": 29
       }
      ]
     },
@@ -3278,7 +3278,7 @@
   {
    "id": "devhub",
    "label": "DEV HUB",
-   "status": "idle",
+   "status": "working",
    "why": "One place where I type once and agents act across every machine -- the hands of North Star, and its manual.",
    "statusLine": "live · in regular use",
    "caption": "One place where I type once and agents act across every machine -- the hands of North Star, and its manual.",
@@ -3421,7 +3421,7 @@
   {
    "id": "manual-map",
    "label": "MANUAL MAP",
-   "status": "idle",
+   "status": "working",
    "why": "Where \"how\" lives: the map says what and why, the manual says how across projects, each repo's DEV.md says how for that repo.",
    "statusLine": "live · organized as a graph",
    "caption": "Where \"how\" lives:",
@@ -3756,7 +3756,7 @@
       },
       {
        "t": "2026-12-02",
-       "v": 39
+       "v": 38
       }
      ]
     },
@@ -6147,7 +6147,7 @@
   {
    "id": "context-graph",
    "label": "CONTEXT GRAPH",
-   "status": "idle",
+   "status": "working",
    "why": "Agents get only the context the situation needs: a graph of topics and memories. Memories decay by kind -- rules a year, people three months, tools five weeks, schedules a week.",
    "statusLine": "phase 3 built",
    "caption": "Agents get only the context the situation needs:",
@@ -6318,7 +6318,7 @@
   {
    "id": "brain-architecture",
    "label": "BRAIN ARCHITECTURE",
-   "status": "idle",
+   "status": "working",
    "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
    "statusLine": "done · cold-start drill passes nightly",
    "caption": "Swap the model and nothing is lost:",
@@ -6331,8 +6331,16 @@
      "label": "measured result",
      "points": [
       {
+       "t": "2026-11-15",
+       "v": 0
+      },
+      {
+       "t": "2026-11-24",
+       "v": 0
+      },
+      {
        "t": "2026-12-02",
-       "v": 29.2
+       "v": 1
       }
      ]
     },
@@ -6548,6 +6556,30 @@
      {
       "d": "2026-12-02",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "no effect"
      },
      {
       "d": "2026-12-02",
@@ -7855,7 +7887,7 @@
       },
       {
        "t": "2026-12-02",
-       "v": 44
+       "v": 43
       }
      ]
     },
@@ -8245,7 +8277,7 @@
       },
       {
        "t": "2026-12-02",
-       "v": 54
+       "v": 53
       }
      ]
     },
@@ -10029,7 +10061,7 @@
         },
         {
          "t": "2026-12-02",
-         "v": 13
+         "v": 12
         }
        ]
       },
@@ -10926,7 +10958,7 @@
       },
       {
        "t": "2026-12-02",
-       "v": 55
+       "v": 54
       }
      ]
     },
@@ -14925,7 +14957,7 @@
       },
       {
        "t": "2026-12-02",
-       "v": 25
+       "v": 24
       }
      ]
     },

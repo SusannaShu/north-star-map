@@ -3280,6 +3280,13 @@ function nowHtml(v) {
         const any = COLS.some(([k]) => (o[k] || []).length);
         h += card(`Goal${g.stage ? " · " + esc(g.stage) : ""}`, (g.text ? `<p style="margin:0 0 8px">${esc(g.text)}</p>` : "") + (any ? `<div class="goal-cols" style="display:flex;gap:10px">${COLS.map(col).join("")}</div>` : '<p style="color:var(--text-muted);margin:0">no open questions on the goal yet</p>'));
     }
+    if (v.owner) {
+        const o = v.owner, st = o.state === "WAITING" ? `<span style="color:var(--wait)">waiting on ${esc(o.waitsOn || "someone")}</span>` : `<b>${esc((o.state || "no state").toLowerCase())}</b>`;
+        h += card("Owner", `<p style="margin:0">${st} <span style="color:var(--text-muted)">· ${esc(o.folder)} · task ${esc(o.task || "")} ${esc(o.taskStatus || "")}${o.statusAt ? " · written " + dd(o.statusAt) + " " + new Date(o.statusAt).toLocaleTimeString("en-US", {
+            hour: "numeric",
+            minute: "2-digit"
+        }) : ""}</span></p>${o.newest ? `<p style="margin:6px 0 0">${esc(o.newest)}</p>` : ""}${(o.problems || []).length ? `<p style="margin:6px 0 0;color:var(--red)">${esc(o.problems.join("; "))}</p>` : ""}`);
+    }
     h += card(`Working now — ${v.working.length}`, v.working.length ? ul(v.working.map(t => `<li><b>${esc(t.name)}</b>${md(t)}<br><span style="color:var(--text-muted)">running${t.line ? " · " + esc(t.line) : ""}</span></li>`)) : '<p style="color:var(--text-muted)">no agent running on it right now</p>');
     const wt = v.waiting || [];
     if (wt.length) h += card(`Waiting — ${wt.length}`, ul(wt.map(t => `<li><b>${esc(t.name)}</b>${md(t)}<br><span style="color:var(--wait)">${esc(t.kind || "waiting")}${t.resumes ? " · resumes " + esc(t.resumes) : ""}</span> <span style="color:var(--text-muted)">${esc(t.reason || t.line || "")}</span></li>`)));
