@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-03T13:14:31.620Z",
+ "generatedAt": "2026-12-03T15:26:24.517Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -852,7 +852,7 @@
      "label": "PERSONA BROWSER CHECK",
      "status": "idle",
      "why": "Each marketing persona should run in its own separate browser, and I want the system to prove that it does.",
-     "statusLine": "partly fixed · one step blocked",
+     "statusLine": "met · no misses",
      "caption": "Each marketing persona should run in its own separate browser, and I want the system to prove that it does.",
      "stage": "active",
      "embed": "pages/rg-verified-yet-whether-persona.html",
@@ -867,9 +867,10 @@
    "label": "WATCH",
    "status": "idle",
    "why": "Mittens scrolls so I don't: three times a day it reads what is new in tech, robotics and fashion, new podcast episodes and free city events, then sends one message. Free events can become SUSU Map posts.",
-   "statusLine": "running · three digests a day",
+   "statusLine": "plan · hardware design",
    "caption": "Mittens scrolls so I don't:",
-   "stage": "active",
+   "stage": "plan",
+   "planned": true,
    "embed": "pages/mittens-hw.html",
    "visibility": "public",
    "goalStory": {
@@ -1354,7 +1355,7 @@
        "points": [
         {
          "t": "2026-12-03",
-         "v": 204
+         "v": 200
         }
        ]
       },
@@ -1738,9 +1739,9 @@
   {
    "id": "mittens",
    "label": "MITTENS",
-   "status": "working",
+   "status": "idle",
    "why": "All my bots, digital and physical: an assistant that talks, wearables that see and hear, and a soft robot that holds.",
-   "statusLine": "active · being rebuilt",
+   "statusLine": "active · in use",
    "caption": "All my bots, digital and physical:",
    "stage": "active",
    "embed": "pages/mittens.html",
@@ -1863,10 +1864,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-20",
       "v": "unmeasured"
@@ -2178,6 +2175,10 @@
      {
       "d": "2026-12-03",
       "v": "helped"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
      },
      {
       "d": "2026-12-03",
@@ -2704,6 +2705,10 @@
      },
      {
       "d": "2026-11-24",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
       "v": "unmeasured"
      },
      {
@@ -3307,7 +3312,7 @@
    "label": "PORTFOLIO",
    "status": "idle",
    "why": "Where the work shows itself.",
-   "statusLine": "live",
+   "statusLine": "live · updated this week",
    "caption": "Where the work shows itself.",
    "embed": "pages/portfolio.html",
    "visibility": "public",
@@ -4081,6 +4086,18 @@
       "mittens-chat-threads"
      ],
      "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-phone-route-map",
+     "label": "PHONE ROUTE MAP",
+     "status": "idle",
+     "why": "The phone app should draw routes on a map clearly, not just list them.",
+     "statusLine": "active · redesign needed",
+     "caption": "The phone app should draw routes on a map clearly, not just list them.",
+     "stage": "active",
+     "embed": "pages/feature-phone-route-map.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
     }
    ],
    "embedCaption": "what it is · how it works · where it sits"
@@ -4710,9 +4727,9 @@
    "label": "BRAIN ARCHITECTURE",
    "status": "working",
    "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
-   "statusLine": "done · cold-start drill passes nightly",
+   "statusLine": "reopened · being reworked",
    "caption": "Swap the model and nothing is lost:",
-   "stage": "done",
+   "stage": "active",
    "embed": "pages/brain-architecture.html",
    "visibility": "public",
    "goalStory": {
@@ -4735,82 +4752,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-11",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-11",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-11",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-11",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-11",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-14",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-14",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-15",
       "v": "helped"
@@ -5054,6 +4995,82 @@
      {
       "d": "2026-12-03",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
      }
     ],
     "stage": null
@@ -5143,180 +5160,6 @@
      "stage": "active",
      "embed": "pages/feature-ambient-awareness.html",
      "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "aurora",
-   "label": "AURORA",
-   "status": "idle",
-   "why": "A voice layer so an agent stops sounding like AI: a small open model rewrites the agent's draft in my own voice, one voice per context.",
-   "statusLine": "first voice file built · in review",
-   "caption": "A voice layer so an agent stops sounding like AI:",
-   "stage": "active",
-   "embed": "pages/aurora.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "score",
-     "label": "improve-loop score",
-     "points": [
-      {
-       "t": "2026-11-09",
-       "v": 26
-      },
-      {
-       "t": "2026-11-10",
-       "v": 26
-      },
-      {
-       "t": "2026-11-11",
-       "v": 33
-      },
-      {
-       "t": "2026-11-12",
-       "v": 46
-      },
-      {
-       "t": "2026-11-13",
-       "v": 46
-      },
-      {
-       "t": "2026-11-14",
-       "v": 46
-      },
-      {
-       "t": "2026-11-15",
-       "v": 46
-      },
-      {
-       "t": "2026-11-16",
-       "v": 56
-      },
-      {
-       "t": "2026-11-17",
-       "v": 56
-      },
-      {
-       "t": "2026-11-18",
-       "v": 56
-      },
-      {
-       "t": "2026-11-19",
-       "v": 55
-      },
-      {
-       "t": "2026-11-20",
-       "v": 53
-      },
-      {
-       "t": "2026-11-21",
-       "v": 51
-      },
-      {
-       "t": "2026-11-22",
-       "v": 49
-      },
-      {
-       "t": "2026-11-23",
-       "v": 48
-      },
-      {
-       "t": "2026-11-24",
-       "v": 46
-      },
-      {
-       "t": "2026-11-25",
-       "v": 64
-      },
-      {
-       "t": "2026-11-26",
-       "v": 62
-      },
-      {
-       "t": "2026-11-27",
-       "v": 60
-      },
-      {
-       "t": "2026-11-28",
-       "v": 59
-      },
-      {
-       "t": "2026-11-29",
-       "v": 57
-      },
-      {
-       "t": "2026-11-30",
-       "v": 26
-      },
-      {
-       "t": "2026-12-01",
-       "v": 26
-      },
-      {
-       "t": "2026-12-02",
-       "v": 26
-      },
-      {
-       "t": "2026-12-03",
-       "v": 26
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-11",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-11",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-16",
-      "v": "helped"
-     }
-    ],
-    "stage": {
-     "at": 3,
-     "round": 2
-    }
-   },
-   "links": [
-    "ns-talk",
-    "omi",
-    "gospel"
-   ],
-   "parent": "ns-talk",
-   "parked": false,
-   "children": [
-    {
-     "id": "aurora-market",
-     "label": "WHO ELSE DOES THIS",
-     "status": "done",
-     "why": "About twenty products learn to write like you, each keeping the voice inside its own app. The gap: separate voices per context, callable by any agent, passing a blind test.",
-     "statusLine": "research done",
-     "caption": "About twenty products learn to write like you, each keeping the voice inside its own app.",
-     "stage": "done",
-     "embed": "pages/aurora-market.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "nudge-review",
-     "label": "NUDGE REVIEW",
-     "status": "idle",
-     "why": "Every night my agents read back where I had to nudge, correct or repeat myself, group those moments by root cause, and fix them on their own. In the morning I only see the decisions that are really mine.",
-     "statusLine": "live · every night",
-     "caption": "Every night my agents read back where I had to nudge, correct or repeat myself, group those moments by root cause, and fix them on their own.",
-     "stage": "active",
-     "embed": "pages/nudge-review.html",
-     "visibility": "public",
-     "links": [
-      "mittens-self-improve"
-     ],
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -5776,6 +5619,180 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "aurora",
+   "label": "AURORA",
+   "status": "idle",
+   "why": "A voice layer so an agent stops sounding like AI: a small open model rewrites the agent's draft in my own voice, one voice per context.",
+   "statusLine": "plan ready · in review",
+   "caption": "A voice layer so an agent stops sounding like AI:",
+   "stage": "active",
+   "embed": "pages/aurora.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "score",
+     "label": "improve-loop score",
+     "points": [
+      {
+       "t": "2026-11-09",
+       "v": 26
+      },
+      {
+       "t": "2026-11-10",
+       "v": 26
+      },
+      {
+       "t": "2026-11-11",
+       "v": 33
+      },
+      {
+       "t": "2026-11-12",
+       "v": 46
+      },
+      {
+       "t": "2026-11-13",
+       "v": 46
+      },
+      {
+       "t": "2026-11-14",
+       "v": 46
+      },
+      {
+       "t": "2026-11-15",
+       "v": 46
+      },
+      {
+       "t": "2026-11-16",
+       "v": 56
+      },
+      {
+       "t": "2026-11-17",
+       "v": 56
+      },
+      {
+       "t": "2026-11-18",
+       "v": 56
+      },
+      {
+       "t": "2026-11-19",
+       "v": 55
+      },
+      {
+       "t": "2026-11-20",
+       "v": 53
+      },
+      {
+       "t": "2026-11-21",
+       "v": 51
+      },
+      {
+       "t": "2026-11-22",
+       "v": 49
+      },
+      {
+       "t": "2026-11-23",
+       "v": 48
+      },
+      {
+       "t": "2026-11-24",
+       "v": 46
+      },
+      {
+       "t": "2026-11-25",
+       "v": 64
+      },
+      {
+       "t": "2026-11-26",
+       "v": 62
+      },
+      {
+       "t": "2026-11-27",
+       "v": 60
+      },
+      {
+       "t": "2026-11-28",
+       "v": 59
+      },
+      {
+       "t": "2026-11-29",
+       "v": 57
+      },
+      {
+       "t": "2026-11-30",
+       "v": 26
+      },
+      {
+       "t": "2026-12-01",
+       "v": 26
+      },
+      {
+       "t": "2026-12-02",
+       "v": 26
+      },
+      {
+       "t": "2026-12-03",
+       "v": 26
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-11",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-11",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-16",
+      "v": "helped"
+     }
+    ],
+    "stage": {
+     "at": 3,
+     "round": 2
+    }
+   },
+   "links": [
+    "ns-talk",
+    "omi",
+    "gospel"
+   ],
+   "parent": "ns-talk",
+   "parked": false,
+   "children": [
+    {
+     "id": "aurora-market",
+     "label": "WHO ELSE DOES THIS",
+     "status": "done",
+     "why": "About twenty products learn to write like you, each keeping the voice inside its own app. The gap: separate voices per context, callable by any agent, passing a blind test.",
+     "statusLine": "research done",
+     "caption": "About twenty products learn to write like you, each keeping the voice inside its own app.",
+     "stage": "done",
+     "embed": "pages/aurora-market.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "nudge-review",
+     "label": "NUDGE REVIEW",
+     "status": "idle",
+     "why": "Every night my agents read back where I had to nudge, correct or repeat myself, group those moments by root cause, and fix them on their own. In the morning I only see the decisions that are really mine.",
+     "statusLine": "live · every night",
+     "caption": "Every night my agents read back where I had to nudge, correct or repeat myself, group those moments by root cause, and fix them on their own.",
+     "stage": "active",
+     "embed": "pages/nudge-review.html",
+     "visibility": "public",
+     "links": [
+      "mittens-self-improve"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "research-watch",
    "label": "RESEARCH WATCH",
    "status": "idle",
@@ -6058,7 +6075,7 @@
        "points": [
         {
          "t": "2026-12-03",
-         "v": 204
+         "v": 200
         }
        ]
       },
@@ -6165,7 +6182,7 @@
         },
         {
          "t": "2026-12-03",
-         "v": 22
+         "v": 10
         }
        ]
       },
@@ -7204,7 +7221,7 @@
      "label": "SILENT AUDIO GAPS",
      "status": "idle",
      "why": "Mittens could go quiet in the middle of a conversation with no sign of what was happening. The audio is back and I am fixing the gaps.",
-     "statusLine": "fixing redraw side effects",
+     "statusLine": "working toward one all-knowing agent",
      "caption": "Mittens could go quiet in the middle of a conversation with no sign of what was happening.",
      "stage": "active",
      "embed": "pages/is-anyone-seeing-what-s.html",
@@ -7623,7 +7640,7 @@
    "label": "GOSPEL",
    "status": "idle",
    "why": "A project that gathers and shares good news: progress in science, good deeds, repaired places, AI for good, and what the future looks like if things go right.",
-   "statusLine": "idea · working name",
+   "statusLine": "idea · plan written",
    "caption": "A project that gathers and shares good news:",
    "stage": "plan",
    "planned": true,
@@ -8098,6 +8115,21 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
+     "id": "feature-facetime-auto-recording",
+     "label": "CALL AUTO RECORDING",
+     "status": "idle",
+     "why": "My phone recorder now stops by itself when a call ends. Next it should also start by itself when a call begins.",
+     "statusLine": "auto-stop built · auto-start planned",
+     "caption": "My phone recorder now stops by itself when a call ends.",
+     "stage": "active",
+     "embed": "pages/feature-facetime-auto-recording.html",
+     "visibility": "public",
+     "links": [
+      "northstar"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
      "id": "feature-auto-record-calls",
      "label": "AUTO RECORD CALLS",
      "status": "idle",
@@ -8143,6 +8175,18 @@
       "go-anywhere",
       "local-watch"
      ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-date-day-mode",
+     "label": "GUIDED DAY MODE",
+     "status": "idle",
+     "why": "A mode where my agent researches a day out, guides me stop by stop and learns what I enjoy. It shows the same layout on desktop and on glasses.",
+     "statusLine": "layout built",
+     "caption": "A mode where my agent researches a day out, guides me stop by stop and learns what I enjoy.",
+     "stage": "active",
+     "embed": "pages/feature-date-day-mode.html",
+     "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -8381,7 +8425,7 @@
    "label": "MITTENS ARCHITECTURE",
    "status": "idle",
    "why": "Personal data moves off the shared cloud backend onto a small home server: one SQLite database behind a private API, an offline copy on the phone with an outbox, event-driven sync, device tokens instead of bundled secrets, encrypted off-site backup.",
-   "statusLine": "migration underway · first steps live",
+   "statusLine": "migration underway · plan attached",
    "caption": "Personal data moves off the shared cloud backend onto a small home server:",
    "stage": "active",
    "embed": "pages/mittens-architecture.html",
@@ -8631,9 +8675,9 @@
      "label": "OWNERS OWN EVERYTHING",
      "status": "idle",
      "why": "Each part of the system has an agent owner that handles everything for it. I hear about it only when it's done or truly needs me.",
-     "statusLine": "met · no misses",
+     "statusLine": "met · merged into action tree",
      "caption": "Each part of the system has an agent owner that handles everything for it.",
-     "stage": "active",
+     "stage": "done",
      "embed": "pages/rg-clear-owners-own-everything.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
@@ -8978,7 +9022,7 @@
    "label": "THE NEW OPENCLAW",
    "status": "idle",
    "why": "Mittens and North Star as one agent for a whole life and work: Mittens talks, North Star shows.",
-   "statusLine": "live system · 8 pillars mapped",
+   "statusLine": "live system · plan attached",
    "caption": "Mittens and North Star as one agent for a whole life and work:",
    "stage": "active",
    "embed": "pages/mittens-vision.html",
@@ -10032,6 +10076,18 @@
       "mittens-app"
      ],
      "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-chat-notifications",
+     "label": "CHAT NOTIFICATIONS",
+     "status": "idle",
+     "why": "Messages my agent sends me in chat should notify me too, not only automated alerts.",
+     "statusLine": "active · in progress",
+     "caption": "Messages my agent sends me in chat should notify me too, not only automated alerts.",
+     "stage": "active",
+     "embed": "pages/feature-chat-notifications.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
     }
    ],
    "embedCaption": "case study"
@@ -10453,7 +10509,7 @@
      "points": [
       {
        "t": "2026-12-03",
-       "v": 204
+       "v": 200
       }
      ]
     },
@@ -10505,7 +10561,7 @@
    "label": "THREAD ARCHITECTURE",
    "status": "idle",
    "why": "Every input becomes one row in a ledger, gets sorted into a topic thread, and gets a draft only when I need to reply. One panel shows my threads and the agents working on them.",
-   "statusLine": "live · every write double-checked",
+   "statusLine": "live · plan attached",
    "caption": "Every input becomes one row in a ledger, gets sorted into a topic thread, and gets a draft only when I need to reply.",
    "stage": "active",
    "embed": "pages/thread-architecture.html",
@@ -10517,7 +10573,7 @@
      "points": [
       {
        "t": "2026-12-03",
-       "v": 204
+       "v": 200
       }
      ]
     },
@@ -10842,9 +10898,10 @@
    "label": "PENDANT",
    "status": "idle",
    "why": "A pendant that sees and hears, so you log less. Version one is hand-wired on an ESP32-S3: wakes on motion, takes a photo, records push-to-talk audio and sends both to the phone over Bluetooth. Next: my own board and case, in design.",
-   "statusLine": "v1 on the bench · own board in design",
+   "statusLine": "plan · own board in design",
    "caption": "A pendant that sees and hears, so you log less.",
-   "stage": "active",
+   "stage": "plan",
+   "planned": true,
    "images": [
     "img/pendant-workbench.jpg",
     "img/pendant-front.jpg"
@@ -11567,7 +11624,7 @@
      "label": "CONTEXT ARCHITECTURE",
      "status": "idle",
      "why": "A design for how every agent always knows what is actually happening, built from facts, data and experiments.",
-     "statusLine": "first phases live · more planned",
+     "statusLine": "root cause fixed · next steps planned",
      "caption": "A design for how every agent always knows what is actually happening, built from facts, data and experiments.",
      "stage": "active",
      "embed": "pages/context-architecture.html",
@@ -12070,7 +12127,7 @@
    "label": "DECIDING + ROUTING",
    "status": "idle",
    "why": "How each message is sorted and sent to the right place.",
-   "statusLine": "noted this week",
+   "statusLine": "plan attached · routing measured",
    "caption": "How each message is sorted and sent to the right place.",
    "stage": "active",
    "embed": "pages/brain-deciding.html",
@@ -12760,7 +12817,7 @@
   {
    "id": "mittens-2",
    "label": "MITTENS",
-   "status": "working",
+   "status": "done",
    "why": "This is the running conversation where I shape my assistant and how it works.",
    "statusLine": "in progress",
    "caption": "This is the running conversation where I shape my assistant and how it works.",
@@ -13082,7 +13139,7 @@
      "points": [
       {
        "t": "2026-12-03",
-       "v": 204
+       "v": 200
       }
      ]
     },
@@ -13438,7 +13495,23 @@
    "visibility": "public",
    "parent": "rule-goals",
    "parked": false,
-   "children": [],
+   "children": [
+    {
+     "id": "rg-haha-wasn-choosing-turn",
+     "label": "REPLY CHOICE GOAL",
+     "status": "idle",
+     "why": "A rule I turned into a goal with a number, which code checks until there are no misses.",
+     "statusLine": "met · no misses",
+     "caption": "A rule I turned into a goal with a number, which code checks until there are no misses.",
+     "stage": "active",
+     "embed": "pages/rg-haha-wasn-choosing-turn.html",
+     "visibility": "public",
+     "links": [
+      "brain-context-flow"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -13473,7 +13546,7 @@
   {
    "id": "rg-merges-one-already-there",
    "label": "RULES MERGE, NOT PILE",
-   "status": "dormant",
+   "status": "idle",
    "why": "A new rule should fold into the one already there rather than sit beside it as a near copy.",
    "statusLine": "noted · in progress",
    "caption": "A new rule should fold into the one already there rather than sit beside it as a near copy.",
@@ -14136,6 +14209,54 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
+     "id": "rg-checkpoint-try-keep-single",
+     "label": "CHECKPOINT EVERY TRY",
+     "status": "idle",
+     "why": "Agents save a checkpoint after every try and keep each command short. Code checks this as a goal.",
+     "statusLine": "met · no misses",
+     "caption": "Agents save a checkpoint after every try and keep each command short.",
+     "stage": "active",
+     "embed": "pages/rg-checkpoint-try-keep-single.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "rg-fault-p53-judge-vector",
+     "label": "JUDGE EVERY TOOL",
+     "status": "idle",
+     "why": "Every tool step has to pass a judge. Code tracks it as a goal until there are no misses.",
+     "statusLine": "met · no misses",
+     "caption": "Every tool step has to pass a judge.",
+     "stage": "active",
+     "embed": "pages/rg-fault-p53-judge-vector.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "rg-t10180-designer-agent-chooses",
+     "label": "DESIGNER PICKS TOOLS",
+     "status": "idle",
+     "why": "My designer agent picks the right tool for each item instead of using one tool for everything.",
+     "statusLine": "met · no misses",
+     "caption": "My designer agent picks the right tool for each item instead of using one tool for everything.",
+     "stage": "active",
+     "embed": "pages/rg-t10180-designer-agent-chooses.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "rg-verdict-said-filed-patch",
+     "label": "FILED VERDICT PATCHES",
+     "status": "idle",
+     "why": "When my agent decides to do something, it files it as a small patch to existing work, not as a new rule.",
+     "statusLine": "met · no misses",
+     "caption": "When my agent decides to do something, it files it as a small patch to existing work, not as a new rule.",
+     "stage": "active",
+     "embed": "pages/rg-verdict-said-filed-patch.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
      "id": "rg-stopped-duplicate-line-dont",
      "label": "EVIDENCE OVER WORD",
      "status": "idle",
@@ -14410,6 +14531,143 @@
    "parked": false,
    "children": [],
    "embedCaption": "case study"
+  },
+  {
+   "id": "mittens-daily-rule-goals",
+   "label": "RULES AS GOALS",
+   "status": "idle",
+   "why": "A group that held rule goals for this branch. Each goal has moved to the work it serves.",
+   "statusLine": "archived · goals moved",
+   "caption": "A group that held rule goals for this branch.",
+   "stage": "done",
+   "embed": "pages/mittens-daily-rule-goals.html",
+   "visibility": "public",
+   "parent": "mittens-daily",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "mittens-digital-rule-goals",
+   "label": "RULES AS GOALS",
+   "status": "idle",
+   "why": "A group that held rule goals for this branch. Each goal has moved to the work it serves.",
+   "statusLine": "archived · goals moved",
+   "caption": "A group that held rule goals for this branch.",
+   "stage": "done",
+   "embed": "pages/mittens-digital-rule-goals.html",
+   "visibility": "public",
+   "parent": "mittens-digital",
+   "parked": false,
+   "children": [
+    {
+     "id": "rg-permission-covers-reply-low",
+     "label": "ONE-TIME PERMISSIONS",
+     "status": "idle",
+     "why": "A permission I give in the moment covers only that one reply. Standing rules stay as they were.",
+     "statusLine": "met · no misses",
+     "caption": "A permission I give in the moment covers only that one reply.",
+     "stage": "active",
+     "embed": "pages/rg-permission-covers-reply-low.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "brain-context-flow-rule-goals",
+   "label": "RULES AS GOALS",
+   "status": "idle",
+   "why": "A group that held rule goals for this branch. Each goal has moved to the work it serves.",
+   "statusLine": "archived · goals moved",
+   "caption": "A group that held rule goals for this branch.",
+   "stage": "done",
+   "embed": "pages/brain-context-flow-rule-goals.html",
+   "visibility": "public",
+   "parent": "brain-context-flow",
+   "parked": false,
+   "children": [
+    {
+     "id": "rg-because-pdfs-hold-what",
+     "label": "RULE JUDGE GATE",
+     "status": "idle",
+     "why": "Documents the system makes only keep what passes a judge that checks them against my rules. Anything that fails gets fixed or left out.",
+     "statusLine": "met · no misses",
+     "caption": "Documents the system makes only keep what passes a judge that checks them against my rules.",
+     "stage": "active",
+     "embed": "pages/rg-because-pdfs-hold-what.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "rg-filed-leads-own-episodes",
+     "label": "ASSISTANT LEADS EPISODES",
+     "status": "idle",
+     "why": "The assistant leads its own pieces of work from start to finish instead of waiting on me.",
+     "statusLine": "met · no misses",
+     "caption": "The assistant leads its own pieces of work from start to finish instead of waiting on me.",
+     "stage": "active",
+     "embed": "pages/rg-filed-leads-own-episodes.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "rg-partly-right-judge-catch",
+     "label": "JUDGE CATCHES FAULTS",
+     "status": "idle",
+     "why": "The judge has to catch every fault before I see it, not just some of them. Each miss teaches it what to look for.",
+     "statusLine": "met · no misses",
+     "caption": "The judge has to catch every fault before I see it, not just some of them.",
+     "stage": "active",
+     "embed": "pages/rg-partly-right-judge-catch.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "rg-question-reaches-goal-context",
+     "label": "ASK ONLY WHEN STUCK",
+     "status": "idle",
+     "why": "A question reaches me only when the goal and context can't answer it.",
+     "statusLine": "met · no misses",
+     "caption": "A question reaches me only when the goal and context can't answer it.",
+     "stage": "active",
+     "embed": "pages/rg-question-reaches-goal-context.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "rg-v568-traces-who-wrote",
+     "label": "RULE ORIGIN TRACING",
+     "status": "idle",
+     "why": "The system traces who wrote each rule, when and why, and explains it in plain words.",
+     "statusLine": "met · no misses",
+     "caption": "The system traces who wrote each rule, when and why, and explains it in plain words.",
+     "stage": "active",
+     "embed": "pages/rg-v568-traces-who-wrote.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "rg-two-chasing-same-mic",
+   "label": "ONE FIX PER FAULT",
+   "status": "dormant",
+   "why": "Two workers were chasing the same fault at once. Now one owns each problem and the others stand down.",
+   "statusLine": "noted this week",
+   "caption": "Two workers were chasing the same fault at once.",
+   "stage": "active",
+   "embed": "pages/rg-two-chasing-same-mic.html",
+   "visibility": "public",
+   "links": [
+    "brain-context-flow"
+   ],
+   "parent": "brain-context-flow-rule-goals",
+   "parked": true,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
   },
   {
    "id": "mittens-self-improve",
@@ -14838,7 +15096,223 @@
    ],
    "parent": "mittens-digital",
    "parked": false,
-   "children": [],
+   "children": [
+    {
+     "id": "rg-switch-method-when-stalled",
+     "label": "SWITCH WHEN STALLED",
+     "status": "idle",
+     "why": "If a run stops improving for a few rounds, the loop switches method instead of repeating itself.",
+     "statusLine": "built · met lately",
+     "caption": "If a run stops improving for a few rounds, the loop switches method instead of repeating itself.",
+     "stage": "active",
+     "embed": "pages/rg-switch-method-when-stalled.html",
+     "visibility": "public",
+     "goalStory": {
+      "metric": {
+       "kind": "values",
+       "label": "measured result",
+       "points": [
+        {
+         "t": "2026-11-20",
+         "v": 19
+        },
+        {
+         "t": "2026-11-21",
+         "v": 0
+        },
+        {
+         "t": "2026-11-22",
+         "v": 0
+        },
+        {
+         "t": "2026-11-23",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 7
+        },
+        {
+         "t": "2026-11-24",
+         "v": 3
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 4
+        },
+        {
+         "t": "2026-11-24",
+         "v": 0
+        },
+        {
+         "t": "2026-11-24",
+         "v": 6
+        },
+        {
+         "t": "2026-11-24",
+         "v": 7
+        },
+        {
+         "t": "2026-11-25",
+         "v": 2
+        },
+        {
+         "t": "2026-12-02",
+         "v": 0
+        },
+        {
+         "t": "2026-12-03",
+         "v": 1
+        },
+        {
+         "t": "2026-12-03",
+         "v": 0
+        },
+        {
+         "t": "2026-12-03",
+         "v": 0
+        },
+        {
+         "t": "2026-12-03",
+         "v": 0
+        },
+        {
+         "t": "2026-12-03",
+         "v": 0
+        },
+        {
+         "t": "2026-12-03",
+         "v": 0
+        },
+        {
+         "t": "2026-12-03",
+         "v": 0
+        }
+       ]
+      },
+      "tries": [
+       {
+        "d": "2026-11-13",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-14",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-15",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-16",
+        "v": "helped"
+       },
+       {
+        "d": "2026-11-17",
+        "v": "helped"
+       },
+       {
+        "d": "2026-11-18",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-11-19",
+        "v": "helped"
+       },
+       {
+        "d": "2026-11-20",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-11-21",
+        "v": "helped"
+       },
+       {
+        "d": "2026-11-21",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-22",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-11-23",
+        "v": "helped"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "helped"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "helped"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "helped"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-11-24",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-11-25",
+        "v": "helped"
+       },
+       {
+        "d": "2026-12-02",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-03",
+        "v": "hurt"
+       },
+       {
+        "d": "2026-12-03",
+        "v": "helped"
+       },
+       {
+        "d": "2026-12-03",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-03",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-03",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-03",
+        "v": "no effect"
+       },
+       {
+        "d": "2026-12-03",
+        "v": "no effect"
+       }
+      ],
+      "stage": null
+     },
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -14859,7 +15333,7 @@
      "label": "MITTENS VOICE",
      "status": "idle",
      "why": "I want the assistant to have its own real voice, not mine. It should sound genderless and borderless, like an ideal future self.",
-     "statusLine": "in progress",
+     "statusLine": "voices ready for a blind pick",
      "caption": "I want the assistant to have its own real voice, not mine.",
      "stage": "active",
      "embed": "pages/feature-mittens-voice.html",
@@ -14871,7 +15345,7 @@
        "points": [
         {
          "t": "2026-12-03",
-         "v": 204
+         "v": 200
         }
        ]
       },
@@ -14888,7 +15362,7 @@
    "label": "NEED HER ONCE",
    "status": "idle",
    "why": "Anything that needs me needs me once: a permission, a fact or an answer is kept and reused, never asked again.",
-   "statusLine": "live",
+   "statusLine": "live · plan attached",
    "caption": "Anything that needs me needs me once:",
    "stage": "active",
    "embed": "pages/need-her-once.html",
@@ -15146,7 +15620,7 @@
      "points": [
       {
        "t": "2026-12-03",
-       "v": 47
+       "v": 59
       }
      ]
     },
