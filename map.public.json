@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-03T12:57:56.816Z",
+ "generatedAt": "2026-12-03T13:14:31.620Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -1738,7 +1738,7 @@
   {
    "id": "mittens",
    "label": "MITTENS",
-   "status": "idle",
+   "status": "working",
    "why": "All my bots, digital and physical: an assistant that talks, wearables that see and hear, and a soft robot that holds.",
    "statusLine": "active · being rebuilt",
    "caption": "All my bots, digital and physical:",
@@ -1863,10 +1863,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-20",
       "v": "unmeasured"
@@ -2182,6 +2178,10 @@
      {
       "d": "2026-12-03",
       "v": "helped"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -4736,22 +4736,6 @@
     },
     "tries": [
      {
-      "d": "2026-11-10",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-10",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-10",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-10",
-      "v": "helped"
-     },
-     {
       "d": "2026-11-11",
       "v": "unmeasured"
      },
@@ -4997,6 +4981,26 @@
      },
      {
       "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
       "v": "unmeasured"
      },
      {
@@ -12756,7 +12760,7 @@
   {
    "id": "mittens-2",
    "label": "MITTENS",
-   "status": "done",
+   "status": "working",
    "why": "This is the running conversation where I shape my assistant and how it works.",
    "statusLine": "in progress",
    "caption": "This is the running conversation where I shape my assistant and how it works.",
