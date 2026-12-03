@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-03T12:53:47.573Z",
+ "generatedAt": "2026-12-03T12:57:56.816Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -4997,6 +4997,10 @@
      },
      {
       "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
       "v": "unmeasured"
      },
      {
