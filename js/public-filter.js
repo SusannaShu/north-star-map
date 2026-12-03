@@ -162,13 +162,54 @@
         } : null;
     }
     root.nsPublicStory = nsPublicStory;
+    const DATED = /(^|\s)\d{4}-\d{2}-\d{2}( \d{1,2}(:\d{2})?(\s?[ap]m)?)?[:,]/i;
+    function pubWhy(w) {
+        const s = String(w), i = s.search(DATED);
+        return i < 0 ? s : s.slice(0, i).trim();
+    }
+    root.nsPublicWhy = pubWhy;
+    const BASE_FIELDS = [ "why", "goalStory" ];
+    const PRIVATE_RES = [ [ "money", /\$\s?\d|\b\d+\s?(?:usd|dollars?)\b|\b(?:fees?|paid|payments?|invoices?|salary|rent|refunds?|bank|taxes|tax return|price[sd]? at)\b/i ], [ "deadline", /\bdeadlines?\b|\bdue (?:by|on)\b|\bby \d{1,2}\/\d{1,2}\b/i ], [ "booking", /\b(?:booked|bookings?|tickets?|reservations?|rsvp)\b/i ], [ "time of day", /\b\d{1,2}(?::\d\d)?\s?(?:am|pm)\b/i ], [ "application", /\b(?:apply(?:ing)? to|applied to|applications? (?:fee|portal|deadline|to|for)|admissions?|phd|recommenders?|recommendation letters?)\b|mit-cmu|cmu-apply|-apply\b/i ], [ "health", /\b(?:doctors?|therap(?:y|ist)|medications?|diagnos\w*|symptoms?|clinic|prescriptions?|injur(?:y|ies|ed)|hsv|herpes|pregnan\w*|dentist|ob-?gyn)\b/i ], [ "message", /\bher (?:words|ask|location|home|address|phone|mom|dad|mother|father)\b|\b(?:texted|wrote back|whatsapp|imessage)\b|\bD\d{3,}\b/i ], [ "local address", /\blocalhost\b|127\.0\.0\.1|\b100\.(?:6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.\d+\.\d+|\b192\.168\./i ] ];
+    function nsPrivateHit(text) {
+        const x = String(text == null ? "" : text);
+        for (const [k, re] of PRIVATE_RES) if (re.test(x)) return k;
+        return null;
+    }
+    root.nsPrivateHit = nsPrivateHit;
+    function guard(o) {
+        for (const k of [ "why", "caption" ]) if (typeof o[k] === "string" && nsPrivateHit(o[k])) {
+            const keep = o[k].split(/(?<=[.!?])\s+/).filter(x => !nsPrivateHit(x)).join(" ").trim();
+            if (keep) o[k] = keep; else delete o[k];
+        }
+        for (const k of [ "embedCaption", "statusLine" ]) if (typeof o[k] === "string" && nsPrivateHit(o[k])) delete o[k];
+        if (typeof o.embed === "string" && nsPrivateHit(o.embed)) {
+            delete o.embed;
+            delete o.embedCaption;
+        }
+        if (typeof o.image === "string" && nsPrivateHit(o.image)) delete o.image;
+        if (Array.isArray(o.images)) {
+            o.images = o.images.filter(x => !nsPrivateHit(x));
+            if (!o.images.length) delete o.images;
+        }
+        for (const k of [ "docs", "refs", "cases" ]) if (Array.isArray(o[k])) {
+            o[k] = o[k].filter(d => d && !nsPrivateHit(d.label) && !nsPrivateHit(d.title) && !nsPrivateHit(d.href) && !nsPrivateHit(d.image));
+            if (!o[k].length) delete o[k];
+        }
+        if (o.case && (nsPrivateHit(o.case.title) || nsPrivateHit(o.case.href))) delete o.case;
+        if (o.paper && nsPrivateHit(o.paper.title)) delete o.paper;
+        return o;
+    }
+    let ALLOW = {};
+    const allowOf = n => new Set([ ...n.public && Array.isArray(n.public.show) ? n.public.show : [], ...ALLOW && Array.isArray(ALLOW[n.id]) ? ALLOW[n.id] : [] ]);
     function nodeOut(n, extra) {
         const o = {
             id: n.id,
             label: n.label,
             status: n.status === "waiting" && !n.liveWork ? "idle" : pubStatus(n.status)
         };
-        for (const k of PUBLIC_FIELDS) if (n[k] !== undefined) o[k] = clone(n[k]);
+        const allowed = allowOf(n);
+        for (const k of PUBLIC_FIELDS) if (n[k] !== undefined && (BASE_FIELDS.includes(k) || allowed.has(k))) o[k] = clone(n[k]);
+        if (typeof o.why === "string") o.why = pubWhy(o.why);
         const pv = n.public && typeof n.public === "object" ? n.public : {};
         for (const k of OVERRIDABLE) if (k in pv) o[k] = clone(pv[k]);
         if (o.goalStory !== undefined) {
@@ -186,11 +227,12 @@
         const repos = nsPublicRepos(n.codeRepos);
         if (repos) o.codeRepos = repos;
         o.visibility = "public";
-        return sanitize(Object.assign(o, extra || {}));
+        return guard(sanitize(Object.assign(o, extra || {})));
     }
     function nsPublicView(map, opts) {
         opts = opts || {};
         const m = map || {};
+        ALLOW = opts.allow || m.publicAllow || {};
         const P = m.projects || [];
         const byId = {};
         P.forEach(p => byId[p.id] = p);
@@ -319,13 +361,13 @@
         return {
             public: true,
             generatedAt: m.generatedAt || null,
-            hub: sanitize({
+            hub: guard(sanitize({
                 id: hub.id,
                 label: pv.label || hub.label,
-                why: "why" in pv ? pv.why : hub.why,
+                why: "why" in pv ? pv.why : pubWhy(hub.why || ""),
                 yesterday: [],
                 today: []
-            }),
+            })),
             projects: projects,
             activity: {
                 working: workers.length,

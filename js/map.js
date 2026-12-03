@@ -1242,6 +1242,21 @@ function buildGraph(full) {
             cross: true
         });
     }));
+    {
+        const drawn = new Set(links.map(l => [ l.s, l.t ].sort().join("|")));
+        [ ...data.projects || [], ...(data.projects || []).flatMap(p => p.children || []) ].forEach(p => (p.nextDoor || []).forEach(x => {
+            const k = [ p.id, x.to ].sort().join("|");
+            if (x.score < 2 || drawn.has(k) || !byId[p.id] || !byId[x.to]) return;
+            drawn.add(k);
+            links.push({
+                s: p.id,
+                t: x.to,
+                cross: true,
+                faint: true,
+                nextDoor: true
+            });
+        }));
+    }
     nodes.forEach(n => {
         const ch = chainOf(n);
         if (!ch.length) return;
@@ -3113,6 +3128,7 @@ function openPanel(n, tab) {
         if (wg && window.nsWghBlock) html += PMODE === "words" ? window.nsWghBlock(wg) : `<details class="card fold" data-fold="wgh"><summary>Why · goal · how <span class="n">${wg.parts} of 3</span></summary><div class="fold-body">${window.nsWghBlock(wg)}</div></details>`;
     }
     if (!PUBLIC && Array.isArray(d.files) && d.files.length && window.nsFilesBlock) html += window.nsFilesBlock(d.files);
+    if (!PUBLIC && window.nsNextDoorBlock) html += window.nsNextDoorBlock(target.id, d.nextDoor || target.nextDoor);
     const isNow = !!(ROOT && target.id === ROOT && window.nsDotView);
     if (isNow) html += `<div class="now-view" data-dot="${esc(target.id)}">${nowHtml(window.nsDotView.build(DATA, target.id))}</div>`;
     if (d.asks && d.asks.length && !isNow) html += `<div class="card"><h4>Needs you — ${d.asks.length} question${d.asks.length > 1 ? "s" : ""}</h4><ul>${d.asks.map(a => `<li class="hot"><b>${esc(a.title)}</b></li>`).join("")}</ul>\n      <div class="ask" style="cursor:pointer" onclick="openInbox('${target.id}')"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z"/></svg> Answer in the inbox</div></div>`;
