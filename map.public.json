@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-03T01:13:21.697Z",
+ "generatedAt": "2026-12-03T01:56:07.320Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -1338,7 +1338,7 @@
        "points": [
         {
          "t": "2026-12-03",
-         "v": 35
+         "v": 213
         }
        ]
       },
@@ -2603,7 +2603,7 @@
   {
    "id": "devhub",
    "label": "DEV HUB",
-   "status": "working",
+   "status": "idle",
    "why": "One place where I type once and agents act across every machine -- the hands of North Star, and its manual.",
    "statusLine": "live · in regular use",
    "caption": "One place where I type once and agents act across every machine -- the hands of North Star, and its manual.",
@@ -2617,7 +2617,7 @@
      "points": [
       {
        "t": "2026-12-03",
-       "v": 52
+       "v": 45
       }
      ]
     },
@@ -2746,7 +2746,7 @@
   {
    "id": "manual-map",
    "label": "MANUAL MAP",
-   "status": "working",
+   "status": "idle",
    "why": "Where \"how\" lives: the map says what and why, the manual says how across projects, each repo's DEV.md says how for that repo.",
    "statusLine": "live · organized as a graph",
    "caption": "Where \"how\" lives:",
@@ -4501,7 +4501,7 @@
   {
    "id": "context-graph",
    "label": "CONTEXT GRAPH",
-   "status": "working",
+   "status": "idle",
    "why": "Agents get only the context the situation needs: a graph of topics and memories. Memories decay by kind -- rules a year, people three months, tools five weeks, schedules a week.",
    "statusLine": "phase 3 built",
    "caption": "Agents get only the context the situation needs:",
@@ -4672,7 +4672,7 @@
   {
    "id": "brain-architecture",
    "label": "BRAIN ARCHITECTURE",
-   "status": "working",
+   "status": "idle",
    "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
    "statusLine": "done · cold-start drill passes nightly",
    "caption": "Swap the model and nothing is lost:",
@@ -4970,6 +4970,18 @@
      {
       "d": "2026-12-03",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
      }
     ],
     "stage": null
@@ -5250,10 +5262,6 @@
      "label": "repeated complaints and catches, per day",
      "points": [
       {
-       "t": "2026-11-18",
-       "v": 81
-      },
-      {
        "t": "2026-11-19",
        "v": 48
       },
@@ -5299,14 +5307,18 @@
       },
       {
        "t": "2026-11-30",
-       "v": 17
+       "v": 15
       },
       {
        "t": "2026-12-01",
-       "v": 7
+       "v": 38
+      },
+      {
+       "t": "2026-12-02",
+       "v": 97
       }
      ],
-     "partial": "2026-12-01"
+     "partial": "2026-12-02"
     },
     "tries": [
      {
@@ -5970,7 +5982,7 @@
        "points": [
         {
          "t": "2026-12-03",
-         "v": 35
+         "v": 213
         }
        ]
       },
@@ -8467,7 +8479,7 @@
      "points": [
       {
        "t": "2026-12-03",
-       "v": 4
+       "v": 38
       }
      ]
     },
@@ -8978,7 +8990,7 @@
       },
       {
        "t": "2026-12-02",
-       "v": 54
+       "v": 53
       }
      ]
     },
@@ -10341,7 +10353,7 @@
      "points": [
       {
        "t": "2026-12-03",
-       "v": 35
+       "v": 213
       }
      ]
     },
@@ -10405,7 +10417,7 @@
      "points": [
       {
        "t": "2026-12-03",
-       "v": 35
+       "v": 213
       }
      ]
     },
@@ -10603,7 +10615,7 @@
      "points": [
       {
        "t": "2026-12-03",
-       "v": 15
+       "v": 8
       }
      ]
     },
@@ -11966,7 +11978,7 @@
      "points": [
       {
        "t": "2026-12-03",
-       "v": 15
+       "v": 8
       }
      ]
     },
@@ -12014,7 +12026,7 @@
        "points": [
         {
          "t": "2026-12-03",
-         "v": 15
+         "v": 8
         }
        ]
       },
@@ -12461,7 +12473,7 @@
        "points": [
         {
          "t": "2026-12-03",
-         "v": 4
+         "v": 38
         }
        ]
       },
@@ -12625,7 +12637,7 @@
        "points": [
         {
          "t": "2026-12-03",
-         "v": 4
+         "v": 38
         }
        ]
       },
@@ -12962,7 +12974,7 @@
      "points": [
       {
        "t": "2026-12-03",
-       "v": 35
+       "v": 213
       }
      ]
     },
@@ -13026,7 +13038,7 @@
      "points": [
       {
        "t": "2026-12-03",
-       "v": 4
+       "v": 38
       }
      ]
     },
@@ -14751,7 +14763,7 @@
        "points": [
         {
          "t": "2026-12-03",
-         "v": 35
+         "v": 213
         }
        ]
       },
@@ -15026,7 +15038,7 @@
      "points": [
       {
        "t": "2026-12-03",
-       "v": 4
+       "v": 45
       }
      ]
     },
