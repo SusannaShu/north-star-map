@@ -585,7 +585,8 @@
         "uses-code": "code",
         "shared-tool": "same tool",
         "shared-person": "same people",
-        "same-org": "same client",
+        "same-org": "same company",
+        "same-client": "same client",
         "shared-asset": "page / file",
         "shared-meeting": "meetings"
     };
@@ -615,8 +616,8 @@
         let g = "";
         ns.forEach((o, i) => {
             const a = -Math.PI / 2 + i * 2 * Math.PI / ns.length, rx = W / 2 - 70, ry = H / 2 - 30, x = cx + Math.cos(a) * rx, y = cy + Math.sin(a) * ry;
-            const builds = o.types.some(t => t === "builds-on" || t === "uses-code" || t === "shared-asset"), soft = o.types.every(t => /person|org|meeting/.test(t));
-            const dash = builds ? "" : soft ? "1.5 4" : "5 4", shade = o.score >= max * .5 ? "var(--text)" : "var(--text-muted)";
+            const builds = o.types.some(t => t === "builds-on" || t === "uses-code"), solid = builds || o.types.includes("shared-asset"), soft = o.types.every(t => /person|org|client|meeting/.test(t));
+            const dash = solid ? "" : soft ? "1.5 4" : "5 4", shade = o.score >= max * .5 ? "var(--text)" : "var(--text-muted)";
             const into = o.dirs.has("builds-on") && !o.dirs.has("feeds"), out = o.dirs.has("feeds") && !o.dirs.has("builds-on");
             const [x1, y1, x2, y2] = into ? [ x, y, cx, cy ] : [ cx, cy, x, y ], d = Math.hypot(x2 - x1, y2 - y1) || 1, ex = x2 - (x2 - x1) / d * 14, ey = y2 - (y2 - y1) / d * 14;
             const head = builds && (into || out) ? (() => {
@@ -627,7 +628,7 @@
             g += `<g data-jump="${esc(o.to)}" onclick="event.stopPropagation();jumpTo('${esc(o.to)}')" style="cursor:pointer"><line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="${shade}" stroke-width="1.3"${dash ? ` stroke-dasharray="${dash}"` : ""}/>${head}\n      <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" fill="#FFF" stroke="var(--text)" stroke-width="1.5"><title>${esc(words)}</title></circle>\n      <text x="${x.toFixed(1)}" y="${(y + (y < cy ? -11 : 18)).toFixed(1)}" text-anchor="middle" class="vw-l2">${esc(clip(lab(o.to), 24))}</text>\n      <text x="${x.toFixed(1)}" y="${(y + (y < cy ? -22 : 29)).toFixed(1)}" text-anchor="middle" font-size="9" fill="var(--text-muted)" font-family="var(--mono, monospace)">${esc(clip(words, 34))}</text></g>`;
         });
         g += `<circle cx="${cx}" cy="${cy}" r="9" fill="var(--text)"/><text x="${cx}" y="${cy + 24}" text-anchor="middle" class="vw-l2" font-weight="700">${esc(clip(lab(id) || id, 26))}</text>`;
-        return `<div class="vw-block"><div class="vw-cap">next door · ${by.size} linked project${by.size > 1 ? "s" : ""} by evidence · solid arrow = builds on · dotted = same people · dashed = same tool</div>\n    <svg class="vw-graph" viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>\n    <div class="vw-meta" style="font-family:var(--mono, monospace);font-size:10px">evidence: node north-star/loop/project-links.mjs of ${esc(id)}</div></div>`;
+        return `<div class="vw-block"><div class="vw-cap">next door · ${by.size} linked project${by.size > 1 ? "s" : ""} by evidence · arrow = builds on · solid = uses its page · dotted = same people, client or meetings · dashed = same tool</div>\n    <svg class="vw-graph" viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>\n    <div class="vw-meta" style="font-family:var(--mono, monospace);font-size:10px">evidence: node north-star/loop/project-links.mjs of ${esc(id)}</div></div>`;
     }
     window.nsNextDoorBlock = (id, nd) => nextDoorBlock(id, nd);
     let CLUSTER = [];

@@ -169,7 +169,7 @@
     }
     root.nsPublicWhy = pubWhy;
     const BASE_FIELDS = [ "why", "goalStory" ];
-    const PRIVATE_RES = [ [ "money", /\$\s?\d|\b\d+\s?(?:usd|dollars?)\b|\b(?:fees?|paid|payments?|invoices?|salary|rent|refunds?|bank|taxes|tax return|price[sd]? at)\b/i ], [ "deadline", /\bdeadlines?\b|\bdue (?:by|on)\b|\bby \d{1,2}\/\d{1,2}\b/i ], [ "booking", /\b(?:booked|bookings?|tickets?|reservations?|rsvp)\b/i ], [ "time of day", /\b\d{1,2}(?::\d\d)?\s?(?:am|pm)\b/i ], [ "application", /\b(?:apply(?:ing)? to|applied to|applications? (?:fee|portal|deadline|to|for)|admissions?|phd|recommenders?|recommendation letters?)\b|mit-cmu|cmu-apply|-apply\b/i ], [ "health", /\b(?:doctors?|therap(?:y|ist)|medications?|diagnos\w*|symptoms?|clinic|prescriptions?|injur(?:y|ies|ed)|hsv|herpes|pregnan\w*|dentist|ob-?gyn)\b/i ], [ "message", /\bher (?:words|ask|location|home|address|phone|mom|dad|mother|father)\b|\b(?:texted|wrote back|whatsapp|imessage)\b|\bD\d{3,}\b/i ], [ "local address", /\blocalhost\b|127\.0\.0\.1|\b100\.(?:6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.\d+\.\d+|\b192\.168\./i ] ];
+    const PRIVATE_RES = [ [ "money", /\$\s?\d|\b\d+\s?(?:usd|dollars?)\b|\b(?:fees?|paid|payments?|invoices?|salary|rent|refunds?|bank|taxes|tax return|price[sd]? at)\b/i ], [ "deadline", /\bdeadlines?\b|\bdue (?:by|on)\b|\bby \d{1,2}\/\d{1,2}\b/i ], [ "booking", /\b(?:booked|bookings?|tickets?|reservations?|rsvp)\b/i ], [ "time of day", /\b\d{1,2}(?::\d\d)?\s?(?:am|pm)\b/i ], [ "application", /\b(?:apply(?:ing)? to|applied to|applications? (?:fee|portal|deadline|to|for)|admissions?|phd|recommenders?|recommendation letters?|statements? of (?:objectives|purpose)|personal statement|soo)\b|mit-cmu|cmu-apply|-apply\b/i ], [ "health", /\b(?:doctors?|therap(?:y|ist)|medications?|diagnos\w*|symptoms?|clinic|prescriptions?|injur(?:y|ies|ed)|hsv|herpes|pregnan\w*|dentist|ob-?gyn)\b/i ], [ "message", /\bher (?:words|ask|location|home|address|phone|mom|dad|mother|father)\b|\b(?:texted|wrote back|whatsapp|imessage)\b|\bD\d{3,}\b/i ], [ "local address", /\blocalhost\b|127\.0\.0\.1|\b100\.(?:6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.\d+\.\d+|\b192\.168\./i ] ];
     function nsPrivateHit(text) {
         const x = String(text == null ? "" : text);
         for (const [k, re] of PRIVATE_RES) if (re.test(x)) return k;
@@ -200,7 +200,20 @@
         return o;
     }
     let ALLOW = {};
-    const allowOf = n => new Set([ ...n.public && Array.isArray(n.public.show) ? n.public.show : [], ...ALLOW && Array.isArray(ALLOW[n.id]) ? ALLOW[n.id] : [] ]);
+    const LIST_FIELDS = [ "docs", "refs", "cases", "images" ];
+    const rowOf = n => [ ...n.public && Array.isArray(n.public.show) ? n.public.show : [], ...ALLOW && Array.isArray(ALLOW[n.id]) ? ALLOW[n.id] : [] ];
+    const allowOf = n => {
+        const s = new Set;
+        for (const e of rowOf(n)) if (typeof e === "string" && !LIST_FIELDS.includes(e)) s.add(e); else if (e && typeof e === "object") for (const k of Object.keys(e)) if (LIST_FIELDS.includes(k) && Array.isArray(e[k]) && e[k].length) s.add(k);
+        return s;
+    };
+    const itemsOf = (n, k) => {
+        const s = new Set;
+        for (const e of rowOf(n)) if (e && typeof e === "object" && Array.isArray(e[k])) e[k].forEach(x => s.add(x));
+        return s;
+    };
+    const itemKey = x => typeof x === "string" ? x : x && (x.href || x.case && x.case.href || x.image) || "";
+    root.nsPublicItemKey = itemKey;
     function nodeOut(n, extra) {
         const o = {
             id: n.id,
@@ -209,6 +222,11 @@
         };
         const allowed = allowOf(n);
         for (const k of PUBLIC_FIELDS) if (n[k] !== undefined && (BASE_FIELDS.includes(k) || allowed.has(k))) o[k] = clone(n[k]);
+        for (const k of LIST_FIELDS) if (Array.isArray(o[k])) {
+            const ok = itemsOf(n, k);
+            o[k] = o[k].filter(x => ok.has(itemKey(x)));
+            if (!o[k].length) delete o[k];
+        }
         if (typeof o.why === "string") o.why = pubWhy(o.why);
         const pv = n.public && typeof n.public === "object" ? n.public : {};
         for (const k of OVERRIDABLE) if (k in pv) o[k] = clone(pv[k]);

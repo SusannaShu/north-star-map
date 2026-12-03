@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-03T21:23:53.999Z",
+ "generatedAt": "2026-12-03T23:18:59.057Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -374,7 +374,8 @@
      "visibility": "public",
      "links": [
       "robot-skin",
-      "actuation"
+      "actuation",
+      "lab-partnerships"
      ],
      "embedCaption": "what it is · how it works · where it sits"
     },
@@ -3888,6 +3889,23 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "lab-partnerships",
+   "label": "LAB PARTNERSHIPS",
+   "status": "idle",
+   "why": "A university textiles lab whose knitting machines could make the soft robot's body instead of making it by hand.",
+   "statusLine": "exploring",
+   "caption": "A university textiles lab whose knitting machines could make the soft robot's body instead of making it by hand.",
+   "embed": "pages/lab-partnerships.html",
+   "visibility": "public",
+   "links": [
+    "robot-skin"
+   ],
+   "parent": "soft-robot",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "man-rules",
    "label": "RULES",
    "status": "idle",
@@ -4527,7 +4545,7 @@
   {
    "id": "northstar",
    "label": "NORTH STAR MAP",
-   "status": "idle",
+   "status": "working",
    "why": "The map itself: every project and every agent, what moved, and what is next. A visual map of a whole life's work, true daily.",
    "statusLine": "active · used every day",
    "caption": "The map itself:",
@@ -4599,14 +4617,6 @@
      "partial": "2026-12-03"
     },
     "tries": [
-     {
-      "d": "2026-11-19",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-19",
       "v": "unmeasured"
@@ -4918,6 +4928,14 @@
      {
       "d": "2026-12-03",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -5198,6 +5216,7 @@
     "cuddle-bot-paper",
     "cuddle-vision",
     "mittens-speaker",
+    "lab-partnerships",
     "context-graph",
     "mittens-architecture",
     "mittens-vision",
@@ -8539,77 +8558,6 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "portfolio-mittens-scenes",
-   "label": "MITTENS SCENES",
-   "status": "idle",
-   "why": "I want more varied views in the Mittens chapter of my portfolio: hikes, changing seasons and a hopeful future, joined by creative transitions. The landscape shots come first, and the character scenes wait until the characters are locked.",
-   "statusLine": "ideas · transitions made, not on site",
-   "caption": "I want more varied views in the Mittens chapter of my portfolio:",
-   "stage": "plan",
-   "planned": true,
-   "embed": "pages/portfolio-mittens-scenes.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-12-03",
-       "v": 0
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-21",
-      "v": "helped"
-     }
-    ],
-    "stage": null
-   },
-   "parent": "portfolio",
-   "parked": false,
-   "children": [
-    {
-     "id": "mittens-soft-robot-film-dark",
-     "label": "SOFT ROBOT FILM",
-     "status": "done",
-     "why": "I am making a dark version of the short film about my soft robot companion.",
-     "statusLine": "merged into the scenes",
-     "caption": "I am making a dark version of the short film about my soft robot companion.",
-     "stage": "done",
-     "embed": "pages/mittens-soft-robot-film-dark.html",
-     "visibility": "public",
-     "links": [
-      "portfolio-mittens-scenes",
-      "portfolio"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "mittens-scenes",
-     "label": "MITTENS SCENES",
-     "status": "idle",
-     "why": "This is the working thread for the scenes that show Mittens in action.",
-     "statusLine": "in progress",
-     "caption": "This is the working thread for the scenes that show Mittens in action.",
-     "stage": "active",
-     "embed": "pages/mittens-scenes.html",
-     "visibility": "public",
-     "links": [
-      "portfolio-mittens-scenes"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "mittens-proactive",
    "label": "MITTENS SPEAKS FIRST",
    "status": "idle",
@@ -8877,6 +8825,77 @@
       ],
       "stage": null
      },
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "portfolio-mittens-scenes",
+   "label": "MITTENS SCENES",
+   "status": "idle",
+   "why": "I want more varied views in the Mittens chapter of my portfolio: hikes, changing seasons and a hopeful future, joined by creative transitions. The landscape shots come first, and the character scenes wait until the characters are locked.",
+   "statusLine": "ideas · transitions made, not on site",
+   "caption": "I want more varied views in the Mittens chapter of my portfolio:",
+   "stage": "plan",
+   "planned": true,
+   "embed": "pages/portfolio-mittens-scenes.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-12-03",
+       "v": 0
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-13",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-21",
+      "v": "helped"
+     }
+    ],
+    "stage": null
+   },
+   "parent": "portfolio",
+   "parked": false,
+   "children": [
+    {
+     "id": "mittens-soft-robot-film-dark",
+     "label": "SOFT ROBOT FILM",
+     "status": "done",
+     "why": "I am making a dark version of the short film about my soft robot companion.",
+     "statusLine": "merged into the scenes",
+     "caption": "I am making a dark version of the short film about my soft robot companion.",
+     "stage": "done",
+     "embed": "pages/mittens-soft-robot-film-dark.html",
+     "visibility": "public",
+     "links": [
+      "portfolio-mittens-scenes",
+      "portfolio"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "mittens-scenes",
+     "label": "MITTENS SCENES",
+     "status": "idle",
+     "why": "This is the working thread for the scenes that show Mittens in action.",
+     "statusLine": "in progress",
+     "caption": "This is the working thread for the scenes that show Mittens in action.",
+     "stage": "active",
+     "embed": "pages/mittens-scenes.html",
+     "visibility": "public",
+     "links": [
+      "portfolio-mittens-scenes"
+     ],
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -10952,6 +10971,136 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "man-g-agents",
+   "label": "HOW AGENTS WORK",
+   "status": "idle",
+   "why": "The rules my agents follow and the manual for talking with them.",
+   "statusLine": "noted this week",
+   "caption": "The rules my agents follow and the manual for talking with them.",
+   "stage": "active",
+   "embed": "pages/man-g-agents.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-11-13",
+       "v": 6
+      },
+      {
+       "t": "2026-11-13",
+       "v": 61
+      },
+      {
+       "t": "2026-11-15",
+       "v": 68
+      },
+      {
+       "t": "2026-11-15",
+       "v": 7
+      },
+      {
+       "t": "2026-11-15",
+       "v": 3
+      },
+      {
+       "t": "2026-11-16",
+       "v": 0.88
+      },
+      {
+       "t": "2026-11-17",
+       "v": 5
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-10",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-10",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-14",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-14",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-14",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-15",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-15",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-15",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-15",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-15",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-15",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-15",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-16",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-17",
+      "v": "helped"
+     }
+    ],
+    "stage": null
+   },
+   "parent": "manual-map",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "glasses-mittens",
    "label": "GLASSES + MITTENS",
    "status": "idle",
@@ -11142,136 +11291,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "man-g-agents",
-   "label": "HOW AGENTS WORK",
-   "status": "idle",
-   "why": "The rules my agents follow and the manual for talking with them.",
-   "statusLine": "noted this week",
-   "caption": "The rules my agents follow and the manual for talking with them.",
-   "stage": "active",
-   "embed": "pages/man-g-agents.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-11-13",
-       "v": 6
-      },
-      {
-       "t": "2026-11-13",
-       "v": 61
-      },
-      {
-       "t": "2026-11-15",
-       "v": 68
-      },
-      {
-       "t": "2026-11-15",
-       "v": 7
-      },
-      {
-       "t": "2026-11-15",
-       "v": 3
-      },
-      {
-       "t": "2026-11-16",
-       "v": 0.88
-      },
-      {
-       "t": "2026-11-17",
-       "v": 5
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-10",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-10",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-14",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-14",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-14",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-16",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "helped"
-     }
-    ],
-    "stage": null
-   },
-   "parent": "manual-map",
-   "parked": false,
-   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -13378,6 +13397,18 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
+     "id": "rg-plain-warm-susanna-voice",
+     "label": "PLAIN WARM VOICE",
+     "status": "idle",
+     "why": "Everything the system writes to me or for me should be plain and warm and sound like me. No jargon.",
+     "statusLine": "met · no misses",
+     "caption": "Everything the system writes to me or for me should be plain and warm and sound like me.",
+     "stage": "active",
+     "embed": "pages/rg-plain-warm-susanna-voice.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
      "id": "rg-checkpoint-try-keep-single",
      "label": "CHECKPOINT EVERY TRY",
      "status": "idle",
@@ -13398,18 +13429,6 @@
      "caption": "Every tool step has to pass a judge.",
      "stage": "active",
      "embed": "pages/rg-fault-p53-judge-vector.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-plain-warm-susanna-voice",
-     "label": "PLAIN WARM VOICE",
-     "status": "idle",
-     "why": "Everything the system writes to me or for me should be plain and warm and sound like me. No jargon.",
-     "statusLine": "met · no misses",
-     "caption": "Everything the system writes to me or for me should be plain and warm and sound like me.",
-     "stage": "active",
-     "embed": "pages/rg-plain-warm-susanna-voice.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     },
@@ -15022,7 +15041,7 @@
   {
    "id": "brain-architecture",
    "label": "BRAIN ARCHITECTURE",
-   "status": "idle",
+   "status": "working",
    "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
    "statusLine": "reopened · being reworked",
    "caption": "Swap the model and nothing is lost:",
@@ -15127,6 +15146,154 @@
      },
      {
       "d": "2026-12-03",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
       "v": "unmeasured"
      },
      {
@@ -15236,154 +15403,6 @@
      {
       "d": "2026-12-03",
       "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "helped"
      },
      {
       "d": "2026-12-03",
