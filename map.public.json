@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-03T08:56:18.145Z",
+ "generatedAt": "2026-12-03T12:53:47.573Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -683,7 +683,7 @@
       },
       {
        "t": "2026-12-03",
-       "v": 18
+       "v": 17
       }
      ]
     },
@@ -2623,7 +2623,7 @@
   {
    "id": "devhub",
    "label": "DEV HUB",
-   "status": "idle",
+   "status": "working",
    "why": "One place where I type once and agents act across every machine -- the hands of North Star, and its manual.",
    "statusLine": "live · in regular use",
    "caption": "One place where I type once and agents act across every machine -- the hands of North Star, and its manual.",
@@ -2770,7 +2770,7 @@
   {
    "id": "manual-map",
    "label": "MANUAL MAP",
-   "status": "idle",
+   "status": "working",
    "why": "Where \"how\" lives: the map says what and why, the manual says how across projects, each repo's DEV.md says how for that repo.",
    "statusLine": "live · organized as a graph",
    "caption": "Where \"how\" lives:",
@@ -3121,7 +3121,7 @@
       },
       {
        "t": "2026-12-03",
-       "v": 49
+       "v": 48
       }
      ]
     },
@@ -4537,7 +4537,7 @@
   {
    "id": "context-graph",
    "label": "CONTEXT GRAPH",
-   "status": "idle",
+   "status": "working",
    "why": "Agents get only the context the situation needs: a graph of topics and memories. Memories decay by kind -- rules a year, people three months, tools five weeks, schedules a week.",
    "statusLine": "phase 3 built",
    "caption": "Agents get only the context the situation needs:",
@@ -4708,7 +4708,7 @@
   {
    "id": "brain-architecture",
    "label": "BRAIN ARCHITECTURE",
-   "status": "idle",
+   "status": "working",
    "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
    "statusLine": "done · cold-start drill passes nightly",
    "caption": "Swap the model and nothing is lost:",
@@ -4997,6 +4997,18 @@
      },
      {
       "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
       "v": "unmeasured"
      },
      {
@@ -6145,7 +6157,7 @@
         },
         {
          "t": "2026-12-03",
-         "v": 23
+         "v": 22
         }
        ]
       },
@@ -7825,7 +7837,7 @@
      "points": [
       {
        "t": "2026-12-03",
-       "v": 0
+       "v": 3
       }
      ]
     },
@@ -9175,7 +9187,16 @@
    "embed": "pages/portfolio-mittens-scenes.html",
    "visibility": "public",
    "goalStory": {
-    "metric": null,
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-12-03",
+       "v": 0
+      }
+     ]
+    },
     "tries": [
      {
       "d": "2026-11-13",
