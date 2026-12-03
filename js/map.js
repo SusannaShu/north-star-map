@@ -3120,6 +3120,7 @@ function openPanel(n, tab) {
         const whyRest = PUBLIC && (d.goalStory || target.goalStory) ? String(d.why || "").split(/(?<=[.!?])\s/).slice(1).join(" ").trim() : d.why;
         if (whyRest) html += `<div class="card why"><h4>Why</h4><p>${whyRest}</p></div>`;
     }
+    if (!PUBLIC && Array.isArray(d.rows) && d.rows.length) html += `<details class="card fold" data-fold="rows"><summary>${esc(d.rowsTitle || "Rows")} <span class="n">${d.rows.length}</span></summary><div class="fold-body"><ul>${d.rows.map(r => `<li>${r.href ? `<a href="${esc(macUrl ? macUrl(r.href) : r.href)}" target="_blank">${esc(r.name)}</a>` : `<b>${esc(r.name)}</b>`}${r.at ? ` <span class="n">${esc(String(r.at).slice(0, 10))}</span>` : ""}${r.note ? ` -- ${esc(r.note)}` : ""}${(r.links || []).length ? ` <span class="n">${r.links.map(l => esc(FULL.e[l] && FULL.e[l].label || l)).join(" · ")}</span>` : ""}</li>`).join("")}</ul></div></details>`;
     if (d.ideas && d.ideas.length) html += `<div class="card"><h4>From Talk</h4><ul>${d.ideas.map(x => `<li><b>${esc(new Date(x.at).toLocaleDateString("en-US", {
         month: "numeric",
         day: "numeric"
@@ -3297,6 +3298,10 @@ function nowHtml(v) {
     if (v.convo && v.convo.length) h += card("Conversation — your newest words here", ul(v.convo.slice(0, 5).map(c => `<li><b>${esc(dd(c.at))}</b> ${esc(c.text)}${md(c)}</li>`)) + (v.convo.length > 5 ? `<details><summary style="cursor:pointer;color:var(--text-muted)">older · ${v.convo.length - 5}</summary>${ul(v.convo.slice(5).map(c => `<li><b>${esc(dd(c.at))}</b> ${esc(c.text)}${md(c)}</li>`))}</details>` : ""));
     if (v.code) h += codeCard(v.code);
     if (v.progress.length) h += card("Where it stands", ul(v.progress.slice(0, 4).map(l => `<li><b>${esc(l.day.slice(5).replace("-", "/"))}</b> ${esc(l.text)}</li>`)));
+    {
+        const pl = v.placement, ws = (v.parts || []).filter(p => p.why);
+        if (pl || ws.length) h += `<details class="card fold" data-fold="why-here"><summary>Why here${pl && pl.fault ? ' <span style="color:var(--red)">· no reason</span>' : ""}</summary><div class="fold-body">${pl ? `<p style="margin:0 0 6px${pl.fault ? ";color:var(--red)" : ""}">${esc(pl.why || "")}</p>` : ""}${ws.length ? ul(ws.map(p => `<li><b>${esc(p.label || p.id)}</b> <span style="color:${/^no reason/.test(p.why) ? "var(--red)" : "var(--text-muted)"}">${esc(p.why)}</span></li>`)) : ""}</div></details>`;
+    }
     return h;
 }
 

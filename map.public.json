@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-03T15:26:24.517Z",
+ "generatedAt": "2026-12-03T18:16:14.049Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -425,11 +425,11 @@
     },
     {
      "id": "pt:research",
-     "label": "RESEARCH · 6",
+     "label": "RESEARCH · 5",
      "status": "idle",
-     "why": "6 people. Researchers I learn from -- they feed PATH.",
+     "why": "5 people. Researchers I learn from -- they feed PATH.",
      "kind": "ptype",
-     "count": 6,
+     "count": 5,
      "caption": "Researchers I learn from -- they feed PATH.",
      "embed": "pages/pt-research.html",
      "visibility": "public",
@@ -550,24 +550,7 @@
     }
    ],
    "parked": false,
-   "children": [
-    {
-     "id": "fit-data",
-     "label": "FIT DATA FROM BRANDS",
-     "status": "idle",
-     "why": "The fit bottleneck is unknown fabric behaviour. Measure one garment, build the fit demo end to end, then ask direct-to-consumer brands in fitted categories (denim, tailoring, swimwear) for one style's fabric data. The pitch: fewer returns.",
-     "statusLine": "plan · cloth engine picked",
-     "caption": "The fit bottleneck is unknown fabric behaviour.",
-     "stage": "plan",
-     "planned": true,
-     "embed": "pages/fit-data.html",
-     "visibility": "public",
-     "links": [
-      "outreach"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "case study"
   },
   {
@@ -1918,14 +1901,6 @@
      },
      {
       "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
       "v": "helped"
      },
      {
@@ -2175,6 +2150,14 @@
      {
       "d": "2026-12-03",
       "v": "helped"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
      },
      {
       "d": "2026-12-03",
@@ -4292,21 +4275,6 @@
    "parked": false,
    "children": [
     {
-     "id": "howto-browsers",
-     "label": "BROWSER LANES",
-     "status": "idle",
-     "why": "One browser profile per task, one at a time, closed after use.",
-     "caption": "One browser profile per task, one at a time, closed after use.",
-     "stage": "active",
-     "embed": "pages/howto-browsers.html",
-     "visibility": "public",
-     "links": [
-      "devhub",
-      "marketing"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "howto-mcp",
      "label": "MCP SERVERS",
      "status": "idle",
@@ -4668,21 +4636,6 @@
       "action-tree"
      ],
      "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "shared-fetchable-agent-context",
-     "label": "SHARED AGENT CONTEXT",
-     "status": "done",
-     "why": "Any agent can fetch the same shared context, so swapping agents doesn't lose what they know.",
-     "statusLine": "done · filed with the project",
-     "caption": "Any agent can fetch the same shared context, so swapping agents doesn't lose what they know.",
-     "stage": "done",
-     "embed": "pages/shared-fetchable-agent-context.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
     }
    ],
    "embedCaption": "what it is · how it works · where it sits"
@@ -4738,120 +4691,80 @@
      "label": "measured result",
      "points": [
       {
+       "t": "2026-11-10",
+       "v": 79.3
+      },
+      {
+       "t": "2026-11-10",
+       "v": 0
+      },
+      {
+       "t": "2026-11-13",
+       "v": 10
+      },
+      {
        "t": "2026-11-15",
        "v": 0
       },
       {
-       "t": "2026-11-24",
+       "t": "2026-11-15",
+       "v": 50
+      },
+      {
+       "t": "2026-11-15",
        "v": 0
       },
       {
-       "t": "2026-12-02",
-       "v": 27
+       "t": "2026-11-15",
+       "v": 0
+      },
+      {
+       "t": "2026-11-15",
+       "v": 0
+      },
+      {
+       "t": "2026-11-16",
+       "v": 3
+      },
+      {
+       "t": "2026-11-16",
+       "v": 0
+      },
+      {
+       "t": "2026-11-16",
+       "v": 8
+      },
+      {
+       "t": "2026-11-17",
+       "v": 3
+      },
+      {
+       "t": "2026-11-17",
+       "v": 0
+      },
+      {
+       "t": "2026-11-18",
+       "v": 0
+      },
+      {
+       "t": "2026-11-19",
+       "v": 25
+      },
+      {
+       "t": "2026-11-20",
+       "v": 4
+      },
+      {
+       "t": "2026-12-03",
+       "v": 0
+      },
+      {
+       "t": "2026-12-03",
+       "v": 899
       }
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-15",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-16",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-16",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-16",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-16",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-16",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-16",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-16",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-16",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-18",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "helped"
-     },
      {
       "d": "2026-11-22",
       "v": "helped"
@@ -5039,6 +4952,106 @@
      {
       "d": "2026-12-03",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "helped"
      },
      {
       "d": "2026-12-03",
@@ -5848,7 +5861,6 @@
     "neural-band-cursor",
     "aurora",
     "aurora-market",
-    "small-models",
     "ns-talk",
     "mw-call-voice",
     "mittens-barge-in",
@@ -6047,18 +6059,6 @@
    "parked": false,
    "children": [
     {
-     "id": "glasses-launch",
-     "label": "LAUNCH FROM THE GLASSES",
-     "status": "idle",
-     "why": "Open Mittens from the glasses' own app grid, not only from the phone.",
-     "statusLine": "built · first install next",
-     "caption": "Open Mittens from the glasses' own app grid, not only from the phone.",
-     "stage": "active",
-     "embed": "pages/glasses-launch.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "neural-band-cursor",
      "label": "CURSOR CONTROL",
      "status": "idle",
@@ -6091,22 +6091,6 @@
       ],
       "stage": null
      },
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "mini-app-navigation",
-     "label": "GLASSES APP NAVIGATION",
-     "status": "done",
-     "why": "Making it easy to move around the small app on the smart glasses.",
-     "statusLine": "done · filed with the project",
-     "caption": "Making it easy to move around the small app on the smart glasses.",
-     "stage": "done",
-     "embed": "pages/mini-app-navigation.html",
-     "visibility": "public",
-     "links": [
-      "glasses-mittens",
-      "smart-glasses"
-     ],
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
@@ -6386,7 +6370,7 @@
       },
       {
        "t": "2026-12-03",
-       "v": 42
+       "v": 41
       }
      ]
     },
@@ -6582,18 +6566,6 @@
    "parked": false,
    "children": [
     {
-     "id": "mittens-tutor",
-     "label": "MITTENS TEACHES",
-     "status": "idle",
-     "why": "Short daily lessons in chat -- databases, French, linear algebra -- voice for French, one recall question the next day.",
-     "statusLine": "lessons target gaps · testing",
-     "caption": "Short daily lessons in chat -- databases, French, linear algebra -- voice for French, one recall question the next day.",
-     "stage": "active",
-     "embed": "pages/mittens-tutor.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "learn-sop",
      "label": "BRIEF TO EPISODE",
      "status": "idle",
@@ -6780,7 +6752,7 @@
       },
       {
        "t": "2026-12-03",
-       "v": 52
+       "v": 53
       }
      ]
     },
@@ -7805,42 +7777,6 @@
       "gospel"
      ],
      "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "solve-disease",
-     "label": "SOLVE DISEASE",
-     "status": "idle",
-     "why": "I want to help solve disease, one disease at a time, and fund it from my own product revenue. Agents build an evidence map from primary sources of what is known and what is still open.",
-     "statusLine": "active · research underway",
-     "caption": "I want to help solve disease, one disease at a time, and fund it from my own product revenue.",
-     "stage": "active",
-     "embed": "pages/solve-disease.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-12-03",
-         "v": 6
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-12",
-        "v": "unmeasured"
-       }
-      ],
-      "stage": null
-     },
-     "links": [
-      "susu-closet",
-      "fashion",
-      "northstar"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
     }
    ],
    "embedCaption": "what it is · how it works · where it sits"
@@ -8162,22 +8098,6 @@
    "parked": false,
    "children": [
     {
-     "id": "outing-thread",
-     "label": "OUTING THREAD",
-     "status": "done",
-     "why": "One live card per errand -- route, bike docks, status -- updated in place and deleted when the trip ends.",
-     "statusLine": "done",
-     "caption": "One live card per errand -- route, bike docks, status -- updated in place and deleted when the trip ends.",
-     "stage": "done",
-     "embed": "pages/outing-thread.html",
-     "visibility": "public",
-     "links": [
-      "go-anywhere",
-      "local-watch"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "feature-date-day-mode",
      "label": "GUIDED DAY MODE",
      "status": "idle",
@@ -8392,7 +8312,7 @@
         },
         {
          "t": "2026-12-03",
-         "v": 11
+         "v": 10
         }
        ]
       },
@@ -8565,18 +8485,6 @@
      "caption": "The landing scroll ends with a glint off Mittens that opens into the Milky Way, then the camera settles on one bright star that leads into my map.",
      "stage": "active",
      "embed": "pages/portfolio-milkyway.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "portfolio-landing-talk",
-     "label": "LANDING: HOW I WORK",
-     "status": "idle",
-     "why": "The landing shows how I work: I talk while wearing my devices, my words travel to the computer at home and light up a dot on my map. It also explains in my own voice why I build soft robots.",
-     "statusLine": "draft · waiting to ship",
-     "caption": "The landing shows how I work:",
-     "stage": "active",
-     "embed": "pages/portfolio-landing-talk.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     },
@@ -12265,21 +12173,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
-     "id": "parallel-worker-capacity",
-     "label": "PARALLEL WORKER CAPACITY",
-     "status": "done",
-     "why": "I am working out how many agents can run side by side, and why so many processes pile up.",
-     "statusLine": "worked out · filed as a rule",
-     "caption": "I am working out how many agents can run side by side, and why so many processes pile up.",
-     "stage": "done",
-     "embed": "pages/parallel-worker-capacity.html",
-     "visibility": "public",
-     "links": [
-      "ns-public"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "brain-tidy-plan",
      "label": "BRAIN TIDY",
      "status": "idle",
@@ -12531,7 +12424,7 @@
       },
       {
        "t": "2026-12-03",
-       "v": 23
+       "v": 22
       }
      ]
     },
@@ -12657,18 +12550,6 @@
      "links": [
       "action-tree"
      ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "ux-maxer",
-     "label": "UX MAXER",
-     "status": "idle",
-     "why": "An agent that looks at every screen and every sound the system sends me and asks whether it made sense, led somewhere and was heard. It scores itself on my own complaints, not on code counts.",
-     "statusLine": "active · critic flagging weak spots",
-     "caption": "An agent that looks at every screen and every sound the system sends me and asks whether it made sense, led somewhere and was heard.",
-     "stage": "active",
-     "embed": "pages/ux-maxer.html",
-     "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
@@ -13255,7 +13136,7 @@
     ],
     "stage": null
    },
-   "parent": "ui-experience",
+   "parent": "ux-maxer",
    "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -13525,7 +13406,7 @@
    "planned": true,
    "embed": "pages/ux-teaching.html",
    "visibility": "public",
-   "parent": "ui-experience",
+   "parent": "ux-maxer",
    "parked": true,
    "children": [
     {
@@ -13554,7 +13435,7 @@
    "embed": "pages/rg-merges-one-already-there.html",
    "visibility": "public",
    "parent": "rule-goals",
-   "parked": true,
+   "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
@@ -13583,7 +13464,7 @@
    "stage": "active",
    "embed": "pages/feature-portfolio-landing-scroll.html",
    "visibility": "public",
-   "parent": "portfolio-landing",
+   "parent": "portfolio-landing-talk",
    "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -13631,7 +13512,7 @@
    "stage": "active",
    "embed": "pages/feature-human-like-page-browsing.html",
    "visibility": "public",
-   "parent": "man-browsers",
+   "parent": "howto-browsers",
    "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -13664,7 +13545,7 @@
    "stage": "active",
    "embed": "pages/feature-pre-outing-research.html",
    "visibility": "public",
-   "parent": "go-anywhere",
+   "parent": "outing-thread",
    "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -13695,47 +13576,6 @@
    "embed": "pages/rg-marking-urgent-system-work.html",
    "visibility": "public",
    "parent": "rule-goals",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "small-models",
-   "label": "SMALL LOCAL MODELS",
-   "status": "idle",
-   "why": "A 2B-parameter open model on a desktop rewrites a reply in about a second and a half; too big for an older phone, so the phone calls home.",
-   "statusLine": "reopened · tuning toward voice target",
-   "caption": "A 2B-parameter open model on a desktop rewrites a reply in about a second and a half; too big for an older phone, so the phone calls home.",
-   "stage": "active",
-   "embed": "pages/small-models.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-12-03",
-       "v": 0.889
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     }
-    ],
-    "stage": null
-   },
-   "links": [
-    "aurora"
-   ],
-   "parent": "ns-talk",
    "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -13962,7 +13802,7 @@
    "stage": "active",
    "embed": "pages/feature-language-learning-voice.html",
    "visibility": "public",
-   "parent": "learn-with-mittens",
+   "parent": "mittens-tutor",
    "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -13992,7 +13832,7 @@
    "stage": "active",
    "embed": "pages/feature-band-tap-exit-gesture.html",
    "visibility": "public",
-   "parent": "smart-glasses",
+   "parent": "mini-app-navigation",
    "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -14197,18 +14037,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
-     "id": "rg-plain-warm-susanna-voice",
-     "label": "PLAIN WARM VOICE",
-     "status": "idle",
-     "why": "Everything the system writes to me or for me should be plain and warm and sound like me. No jargon.",
-     "statusLine": "met · no misses",
-     "caption": "Everything the system writes to me or for me should be plain and warm and sound like me.",
-     "stage": "active",
-     "embed": "pages/rg-plain-warm-susanna-voice.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "rg-checkpoint-try-keep-single",
      "label": "CHECKPOINT EVERY TRY",
      "status": "idle",
@@ -14229,6 +14057,18 @@
      "caption": "Every tool step has to pass a judge.",
      "stage": "active",
      "embed": "pages/rg-fault-p53-judge-vector.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "rg-plain-warm-susanna-voice",
+     "label": "PLAIN WARM VOICE",
+     "status": "idle",
+     "why": "Everything the system writes to me or for me should be plain and warm and sound like me. No jargon.",
+     "statusLine": "met · no misses",
+     "caption": "Everything the system writes to me or for me should be plain and warm and sound like me.",
+     "stage": "active",
+     "embed": "pages/rg-plain-warm-susanna-voice.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     },
@@ -15639,6 +15479,216 @@
     "robot-skin"
    ],
    "parent": "devhub",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "ux-maxer",
+   "label": "UX MAXER",
+   "status": "idle",
+   "why": "An agent that looks at every screen and every sound the system sends me and asks whether it made sense, led somewhere and was heard. It scores itself on my own complaints, not on code counts.",
+   "statusLine": "active · critic flagging weak spots",
+   "caption": "An agent that looks at every screen and every sound the system sends me and asks whether it made sense, led somewhere and was heard.",
+   "stage": "active",
+   "embed": "pages/ux-maxer.html",
+   "visibility": "public",
+   "parent": "ui-experience",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "parallel-worker-capacity",
+   "label": "PARALLEL WORKER CAPACITY",
+   "status": "done",
+   "why": "I am working out how many agents can run side by side, and why so many processes pile up.",
+   "statusLine": "worked out · filed as a rule",
+   "caption": "I am working out how many agents can run side by side, and why so many processes pile up.",
+   "stage": "done",
+   "embed": "pages/parallel-worker-capacity.html",
+   "visibility": "public",
+   "links": [
+    "ns-public"
+   ],
+   "parent": "brain-running",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "solve-disease",
+   "label": "SOLVE DISEASE",
+   "status": "idle",
+   "why": "I want to help solve disease, one disease at a time, and fund it from my own product revenue. Agents build an evidence map from primary sources of what is known and what is still open.",
+   "statusLine": "active · research underway",
+   "caption": "I want to help solve disease, one disease at a time, and fund it from my own product revenue.",
+   "stage": "active",
+   "embed": "pages/solve-disease.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-12-03",
+       "v": 6
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     }
+    ],
+    "stage": null
+   },
+   "links": [
+    "susu-closet",
+    "fashion",
+    "northstar"
+   ],
+   "parent": "gospel",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "outing-thread",
+   "label": "OUTING THREAD",
+   "status": "done",
+   "why": "One live card per errand -- route, bike docks, status -- updated in place and deleted when the trip ends.",
+   "statusLine": "done",
+   "caption": "One live card per errand -- route, bike docks, status -- updated in place and deleted when the trip ends.",
+   "stage": "done",
+   "embed": "pages/outing-thread.html",
+   "visibility": "public",
+   "links": [
+    "go-anywhere",
+    "local-watch"
+   ],
+   "parent": "go-anywhere",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "portfolio-landing-talk",
+   "label": "LANDING: HOW I WORK",
+   "status": "idle",
+   "why": "The landing shows how I work: I talk while wearing my devices, my words travel to the computer at home and light up a dot on my map. It also explains in my own voice why I build soft robots.",
+   "statusLine": "draft · waiting to ship",
+   "caption": "The landing shows how I work:",
+   "stage": "active",
+   "embed": "pages/portfolio-landing-talk.html",
+   "visibility": "public",
+   "parent": "portfolio-landing",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "howto-browsers",
+   "label": "BROWSER LANES",
+   "status": "idle",
+   "why": "One browser profile per task, one at a time, closed after use.",
+   "caption": "One browser profile per task, one at a time, closed after use.",
+   "stage": "active",
+   "embed": "pages/howto-browsers.html",
+   "visibility": "public",
+   "links": [
+    "devhub",
+    "marketing"
+   ],
+   "parent": "man-browsers",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "fit-data",
+   "label": "FIT DATA FROM BRANDS",
+   "status": "idle",
+   "why": "The fit bottleneck is unknown fabric behaviour. Measure one garment, build the fit demo end to end, then ask direct-to-consumer brands in fitted categories (denim, tailoring, swimwear) for one style's fabric data. The pitch: fewer returns.",
+   "statusLine": "plan · cloth engine picked",
+   "caption": "The fit bottleneck is unknown fabric behaviour.",
+   "stage": "plan",
+   "planned": true,
+   "embed": "pages/fit-data.html",
+   "visibility": "public",
+   "links": [
+    "outreach"
+   ],
+   "parent": "fashion",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "mittens-tutor",
+   "label": "MITTENS TEACHES",
+   "status": "idle",
+   "why": "Short daily lessons in chat -- databases, French, linear algebra -- voice for French, one recall question the next day.",
+   "statusLine": "lessons target gaps · testing",
+   "caption": "Short daily lessons in chat -- databases, French, linear algebra -- voice for French, one recall question the next day.",
+   "stage": "active",
+   "embed": "pages/mittens-tutor.html",
+   "visibility": "public",
+   "parent": "learn-with-mittens",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "mini-app-navigation",
+   "label": "GLASSES APP NAVIGATION",
+   "status": "done",
+   "why": "Making it easy to move around the small app on the smart glasses.",
+   "statusLine": "done · filed with the project",
+   "caption": "Making it easy to move around the small app on the smart glasses.",
+   "stage": "done",
+   "embed": "pages/mini-app-navigation.html",
+   "visibility": "public",
+   "links": [
+    "glasses-mittens",
+    "smart-glasses"
+   ],
+   "parent": "smart-glasses",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "shared-fetchable-agent-context",
+   "label": "SHARED AGENT CONTEXT",
+   "status": "done",
+   "why": "Any agent can fetch the same shared context, so swapping agents doesn't lose what they know.",
+   "statusLine": "done · filed with the project",
+   "caption": "Any agent can fetch the same shared context, so swapping agents doesn't lose what they know.",
+   "stage": "done",
+   "embed": "pages/shared-fetchable-agent-context.html",
+   "visibility": "public",
+   "links": [
+    "ns-talk"
+   ],
+   "parent": "context-graph",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "glasses-launch",
+   "label": "LAUNCH FROM THE GLASSES",
+   "status": "idle",
+   "why": "Open Mittens from the glasses' own app grid, not only from the phone.",
+   "statusLine": "built · first install next",
+   "caption": "Open Mittens from the glasses' own app grid, not only from the phone.",
+   "stage": "active",
+   "embed": "pages/glasses-launch.html",
+   "visibility": "public",
+   "parent": "smart-glasses",
    "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
