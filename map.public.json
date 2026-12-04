@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-04T04:45:42.600Z",
+ "generatedAt": "2026-12-04T05:05:30.287Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -318,6 +318,10 @@
         },
         {
          "t": "2026-12-03",
+         "v": 27
+        },
+        {
+         "t": "2026-12-04",
          "v": 27
         }
        ]
@@ -668,6 +672,10 @@
       {
        "t": "2026-12-03",
        "v": 16
+      },
+      {
+       "t": "2026-12-04",
+       "v": 16
       }
      ]
     },
@@ -964,6 +972,10 @@
       },
       {
        "t": "2026-12-03",
+       "v": 23
+      },
+      {
+       "t": "2026-12-04",
        "v": 23
       }
      ]
@@ -2118,6 +2130,10 @@
       {
        "t": "2026-12-03",
        "v": 27
+      },
+      {
+       "t": "2026-12-04",
+       "v": 27
       }
      ]
     },
@@ -2750,6 +2766,10 @@
       {
        "t": "2026-12-03",
        "v": 36
+      },
+      {
+       "t": "2026-12-04",
+       "v": 36
       }
      ]
     },
@@ -2924,6 +2944,10 @@
       },
       {
        "t": "2026-12-03",
+       "v": 47
+      },
+      {
+       "t": "2026-12-04",
        "v": 47
       }
      ]
@@ -3482,6 +3506,10 @@
       },
       {
        "t": "2026-12-03",
+       "v": 56
+      },
+      {
+       "t": "2026-12-04",
        "v": 56
       }
      ]
@@ -4553,7 +4581,7 @@
   {
    "id": "northstar",
    "label": "NORTH STAR MAP",
-   "status": "working",
+   "status": "idle",
    "why": "The map itself: every project and every agent, what moved, and what is next. A visual map of a whole life's work, true daily.",
    "statusLine": "active · used every day",
    "caption": "The map itself:",
@@ -5135,6 +5163,10 @@
       {
        "t": "2026-12-03",
        "v": 26
+      },
+      {
+       "t": "2026-12-04",
+       "v": 26
       }
      ]
     },
@@ -5602,6 +5634,10 @@
         {
          "t": "2026-12-03",
          "v": 10
+        },
+        {
+         "t": "2026-12-04",
+         "v": 10
         }
        ]
       },
@@ -5805,6 +5841,10 @@
       },
       {
        "t": "2026-12-03",
+       "v": 43
+      },
+      {
+       "t": "2026-12-04",
        "v": 43
       }
      ]
@@ -6077,7 +6117,7 @@
   {
    "id": "ns-talk",
    "label": "TALK & CALLS",
-   "status": "working",
+   "status": "idle",
    "why": "The map keeps itself current. Every channel (texts, email, chats, calls), where I am, the photos I take and each agent's work update the right dot and thread the moment they arrive -- talking to it is one way in, not the only one.",
    "statusLine": "live",
    "caption": "The map keeps itself current.",
@@ -6187,6 +6227,10 @@
       },
       {
        "t": "2026-12-03",
+       "v": 54
+      },
+      {
+       "t": "2026-12-04",
        "v": 54
       }
      ]
@@ -7508,7 +7552,7 @@
   {
    "id": "ns-talk-live-stt",
    "label": "LIVE TRANSCRIPTION",
-   "status": "working",
+   "status": "idle",
    "why": "Showing my words live as I speak in Talk, with a cleaner sense of when I finish talking.",
    "statusLine": "plan · picking a service",
    "caption": "Showing my words live as I speak in Talk, with a cleaner sense of when I finish talking.",
@@ -7762,6 +7806,10 @@
         },
         {
          "t": "2026-12-03",
+         "v": 10
+        },
+        {
+         "t": "2026-12-04",
          "v": 10
         }
        ]
@@ -8473,6 +8521,10 @@
       {
        "t": "2026-12-03",
        "v": 23
+      },
+      {
+       "t": "2026-12-04",
+       "v": 23
       }
      ]
     },
@@ -9075,6 +9127,10 @@
       },
       {
        "t": "2026-12-03",
+       "v": 43
+      },
+      {
+       "t": "2026-12-04",
        "v": 43
       }
      ]
@@ -10283,6 +10339,10 @@
       },
       {
        "t": "2026-12-03",
+       "v": 8
+      },
+      {
+       "t": "2026-12-04",
        "v": 8
       }
      ]
@@ -11792,6 +11852,10 @@
       },
       {
        "t": "2026-12-03",
+       "v": 33
+      },
+      {
+       "t": "2026-12-04",
        "v": 33
       }
      ]
@@ -14977,6 +15041,10 @@
       {
        "t": "2026-12-03",
        "v": 8
+      },
+      {
+       "t": "2026-12-04",
+       "v": 8
       }
      ]
     },
@@ -15064,7 +15132,7 @@
   {
    "id": "brain-architecture",
    "label": "BRAIN ARCHITECTURE",
-   "status": "working",
+   "status": "idle",
    "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
    "statusLine": "reopened · being reworked",
    "caption": "Swap the model and nothing is lost:",
@@ -15161,10 +15229,6 @@
     "tries": [
      {
       "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
       "v": "helped"
      },
      {
@@ -15450,6 +15514,10 @@
      {
       "d": "2026-12-04",
       "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
      },
      {
       "d": "2026-12-04",
