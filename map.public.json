@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-04T10:10:03.705Z",
+ "generatedAt": "2026-12-04T19:15:42.212Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -322,7 +322,7 @@
         },
         {
          "t": "2026-12-04",
-         "v": 27
+         "v": 26
         }
        ]
       },
@@ -675,7 +675,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 16
+       "v": 15
       }
      ]
     },
@@ -1546,7 +1546,7 @@
   {
    "id": "mittens",
    "label": "MITTENS",
-   "status": "working",
+   "status": "idle",
    "why": "All my bots, digital and physical: an assistant that talks, wearables that see and hear, and a soft robot that holds.",
    "statusLine": "active · in use",
    "caption": "All my bots, digital and physical:",
@@ -1685,10 +1685,6 @@
      },
      {
       "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
       "v": "helped"
      },
      {
@@ -1982,6 +1978,10 @@
      {
       "d": "2026-12-04",
       "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
      },
      {
       "d": "2026-12-04",
@@ -3369,6 +3369,18 @@
      {
       "d": "2026-11-27",
       "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -3652,7 +3664,7 @@
   {
    "id": "mittens-digital",
    "label": "APP & DEVICES",
-   "status": "working",
+   "status": "idle",
    "why": "The digital half of Mittens: the assistant on the phone and Mac, the agents that act, and Talk -- the voice I think out loud to.",
    "statusLine": "active",
    "caption": "The digital half of Mittens:",
@@ -3834,6 +3846,22 @@
      {
       "d": "2026-11-30",
       "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
      },
      {
       "d": "2026-12-04",
@@ -4581,7 +4609,7 @@
   {
    "id": "northstar",
    "label": "NORTH STAR MAP",
-   "status": "idle",
+   "status": "working",
    "why": "The map itself: every project and every agent, what moved, and what is next. A visual map of a whole life's work, true daily.",
    "statusLine": "active · used every day",
    "caption": "The map itself:",
@@ -4653,18 +4681,6 @@
      "partial": "2026-12-03"
     },
     "tries": [
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-20",
       "v": "unmeasured"
@@ -4972,6 +4988,18 @@
      {
       "d": "2026-12-03",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -4986,21 +5014,6 @@
    ],
    "parked": false,
    "children": [
-    {
-     "id": "grand-threads",
-     "label": "GRAND THREADS",
-     "status": "idle",
-     "why": "Each dot on my map is now a chat thread. The map gives every task its context, and each task's progress flows back onto its dot so the public map can pick it up.",
-     "statusLine": "built · chat threads tied to dots",
-     "caption": "Each dot on my map is now a chat thread.",
-     "stage": "active",
-     "embed": "pages/grand-threads.html",
-     "visibility": "public",
-     "links": [
-      "work-in-threads"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
     {
      "id": "north-star-map",
      "label": "NORTH STAR MAP",
@@ -5026,24 +5039,6 @@
      "stage": "active",
      "embed": "pages/feature-priority-by-numbers-t8808-page.html",
      "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "map-upkeep",
-     "label": "MAP UPKEEP",
-     "status": "idle",
-     "why": "When the map changes (the same step as the work), how stale dots get checked, and how done work fades instead of being deleted.",
-     "statusLine": "hourly tidy · placement audit run",
-     "caption": "When the map changes (the same step as the work), how stale dots get checked, and how done work fades instead of being deleted.",
-     "stage": "active",
-     "embed": "pages/map-upkeep.html",
-     "visibility": "public",
-     "links": [
-      "context-graph",
-      "proactive-rules",
-      "howto-map-organizing",
-      "northstar"
-     ],
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -5845,7 +5840,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 42
+       "v": 41
       }
      ]
     },
@@ -6231,7 +6226,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 53
+       "v": 63
       }
      ]
     },
@@ -6362,6 +6357,10 @@
      },
      {
       "d": "2026-11-25",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
       "v": "unmeasured"
      }
     ],
@@ -7366,7 +7365,7 @@
     ],
     "stage": null
    },
-   "parent": "northstar",
+   "parent": "brain-running",
    "parked": false,
    "children": [
     {
@@ -7649,7 +7648,7 @@
    "stage": "active",
    "embed": "pages/ns-public.html",
    "visibility": "public",
-   "parent": "northstar",
+   "parent": "ui-experience",
    "parked": false,
    "children": [
     {
@@ -7796,7 +7795,7 @@
         },
         {
          "t": "2026-12-04",
-         "v": 9
+         "v": 8
         }
        ]
       },
@@ -8010,94 +8009,6 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "action-tree",
-   "label": "ACTION TREE",
-   "status": "idle",
-   "why": "The one source of truth for what is open: every agent clocks in on its item, keeps a heartbeat, and closes it with an outcome and evidence.",
-   "statusLine": "live · a few stale items left",
-   "caption": "The one source of truth for what is open:",
-   "stage": "active",
-   "embed": "pages/action-tree.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-12-04",
-       "v": 103
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-16",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "helped"
-     }
-    ],
-    "stage": null
-   },
-   "links": [
-    "context-graph",
-    "housekeeping",
-    "howto-action-tree"
-   ],
-   "parent": "northstar",
-   "parked": false,
-   "children": [
-    {
-     "id": "action-tree-mittens-decides-small",
-     "label": "AGENT DECIDES SMALL CARDS",
-     "status": "idle",
-     "why": "My agent now handles small decisions on its own so only the bigger ones come to me.",
-     "statusLine": "being built",
-     "caption": "My agent now handles small decisions on its own so only the bigger ones come to me.",
-     "stage": "active",
-     "embed": "pages/action-tree-mittens-decides-small.html",
-     "visibility": "public",
-     "links": [
-      "action-tree",
-      "northstar"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-action-tree-panel",
-     "label": "ACTION TREE PANEL",
-     "status": "idle",
-     "why": "I want the action tree to show what matters with clear visuals and much less crammed text.",
-     "statusLine": "redesign in progress",
-     "caption": "I want the action tree to show what matters with clear visuals and much less crammed text.",
-     "stage": "active",
-     "embed": "pages/feature-action-tree-panel.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-clear-owners-own-everything",
-     "label": "OWNERS OWN EVERYTHING",
-     "status": "idle",
-     "why": "Each part of the system has an agent owner that handles everything for it. I hear about it only when it's done or truly needs me.",
-     "statusLine": "met · merged into action tree",
-     "caption": "Each part of the system has an agent owner that handles everything for it.",
-     "stage": "done",
-     "embed": "pages/rg-clear-owners-own-everything.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "learn-episodes",
    "label": "EPISODES",
    "status": "idle",
@@ -8143,6 +8054,94 @@
      "caption": "An episode on who holds attention in short video and why, and what my first cut got wrong.",
      "stage": "done",
      "embed": "pages/learn-ep-content-attention.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "action-tree",
+   "label": "ACTION TREE",
+   "status": "idle",
+   "why": "The one source of truth for what is open: every agent clocks in on its item, keeps a heartbeat, and closes it with an outcome and evidence.",
+   "statusLine": "live · a few stale items left",
+   "caption": "The one source of truth for what is open:",
+   "stage": "active",
+   "embed": "pages/action-tree.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-12-04",
+       "v": 103
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-13",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-16",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "helped"
+     }
+    ],
+    "stage": null
+   },
+   "links": [
+    "context-graph",
+    "housekeeping",
+    "howto-action-tree"
+   ],
+   "parent": "brain-running",
+   "parked": false,
+   "children": [
+    {
+     "id": "action-tree-mittens-decides-small",
+     "label": "AGENT DECIDES SMALL CARDS",
+     "status": "idle",
+     "why": "My agent now handles small decisions on its own so only the bigger ones come to me.",
+     "statusLine": "being built",
+     "caption": "My agent now handles small decisions on its own so only the bigger ones come to me.",
+     "stage": "active",
+     "embed": "pages/action-tree-mittens-decides-small.html",
+     "visibility": "public",
+     "links": [
+      "action-tree",
+      "northstar"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-action-tree-panel",
+     "label": "ACTION TREE PANEL",
+     "status": "idle",
+     "why": "I want the action tree to show what matters with clear visuals and much less crammed text.",
+     "statusLine": "redesign in progress",
+     "caption": "I want the action tree to show what matters with clear visuals and much less crammed text.",
+     "stage": "active",
+     "embed": "pages/feature-action-tree-panel.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "rg-clear-owners-own-everything",
+     "label": "OWNERS OWN EVERYTHING",
+     "status": "idle",
+     "why": "Each part of the system has an agent owner that handles everything for it. I hear about it only when it's done or truly needs me.",
+     "statusLine": "met · merged into action tree",
+     "caption": "Each part of the system has an agent owner that handles everything for it.",
+     "stage": "done",
+     "embed": "pages/rg-clear-owners-own-everything.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     }
@@ -8295,7 +8294,7 @@
    "links": [
     "howto-ui-style"
    ],
-   "parent": "northstar",
+   "parent": "ui-experience",
    "parked": false,
    "children": [
     {
@@ -8769,256 +8768,6 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "mittens-chat-threads",
-   "label": "CHAT THREADS",
-   "status": "idle",
-   "why": "Chat as topic threads instead of one long scroll; answered threads go grey on their own.",
-   "statusLine": "built · more events into threads",
-   "caption": "Chat as topic threads instead of one long scroll; answered threads go grey on their own.",
-   "stage": "active",
-   "embed": "pages/mittens-chat-threads.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "score",
-     "label": "improve-loop score",
-     "points": [
-      {
-       "t": "2026-11-10",
-       "v": 28
-      },
-      {
-       "t": "2026-11-11",
-       "v": 60
-      },
-      {
-       "t": "2026-11-12",
-       "v": 67
-      },
-      {
-       "t": "2026-11-13",
-       "v": 79
-      },
-      {
-       "t": "2026-11-14",
-       "v": 79
-      },
-      {
-       "t": "2026-11-15",
-       "v": 78
-      },
-      {
-       "t": "2026-11-16",
-       "v": 78
-      },
-      {
-       "t": "2026-11-17",
-       "v": 80
-      },
-      {
-       "t": "2026-11-18",
-       "v": 80
-      },
-      {
-       "t": "2026-11-19",
-       "v": 80
-      },
-      {
-       "t": "2026-11-20",
-       "v": 80
-      },
-      {
-       "t": "2026-11-21",
-       "v": 78
-      },
-      {
-       "t": "2026-11-22",
-       "v": 77
-      },
-      {
-       "t": "2026-11-23",
-       "v": 75
-      },
-      {
-       "t": "2026-11-24",
-       "v": 73
-      },
-      {
-       "t": "2026-11-25",
-       "v": 73
-      },
-      {
-       "t": "2026-11-26",
-       "v": 71
-      },
-      {
-       "t": "2026-11-27",
-       "v": 81
-      },
-      {
-       "t": "2026-11-28",
-       "v": 79
-      },
-      {
-       "t": "2026-11-29",
-       "v": 77
-      },
-      {
-       "t": "2026-11-30",
-       "v": 75
-      },
-      {
-       "t": "2026-12-01",
-       "v": 43
-      },
-      {
-       "t": "2026-12-02",
-       "v": 43
-      },
-      {
-       "t": "2026-12-03",
-       "v": 43
-      },
-      {
-       "t": "2026-12-04",
-       "v": 43
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-11",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-11",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-11",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-14",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "helped"
-     }
-    ],
-    "stage": {
-     "at": 5,
-     "round": 1
-    }
-   },
-   "links": [
-    "mittens-app",
-    "thread-architecture"
-   ],
-   "parent": "mittens-digital",
-   "parked": false,
-   "children": [
-    {
-     "id": "chat-cards-close-button-on",
-     "label": "CARD CLOSE BUTTON",
-     "status": "idle",
-     "why": "Every card in my agent's chat now has a close button, so I can clear them fast.",
-     "statusLine": "in progress · tackling stale cards",
-     "caption": "Every card in my agent's chat now has a close button, so I can clear them fast.",
-     "stage": "active",
-     "embed": "pages/chat-cards-close-button-on.html",
-     "visibility": "public",
-     "links": [
-      "mittens-chat-threads",
-      "mittens-digital"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "chat-threads",
-     "label": "CHAT THREADS",
-     "status": "idle",
-     "why": "This is the working thread for how conversations are kept separate and tied to the map.",
-     "statusLine": "in progress",
-     "caption": "This is the working thread for how conversations are kept separate and tied to the map.",
-     "stage": "active",
-     "embed": "pages/chat-threads.html",
-     "visibility": "public",
-     "links": [
-      "mittens-chat-threads"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-me-agent-all-filter",
-     "label": "CHAT THREAD FILTER",
-     "status": "idle",
-     "why": "I want to filter my chat threads to show only me, only the agents, or everyone, and also by planned, done or cared about.",
-     "statusLine": "plan written · awaits approval",
-     "caption": "I want to filter my chat threads to show only me, only the agents, or everyone, and also by planned, done or cared about.",
-     "stage": "plan",
-     "planned": true,
-     "embed": "pages/feature-me-agent-all-filter.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-card-yes-skip-buttons",
-     "label": "CARD YES SKIP BUTTONS",
-     "status": "idle",
-     "why": "Yes-or-no cards in chat now have Yes and Skip buttons, so I can answer without opening the thread.",
-     "statusLine": "built · phone check pending",
-     "caption": "Yes-or-no cards in chat now have Yes and Skip buttons, so I can answer without opening the thread.",
-     "stage": "active",
-     "embed": "pages/feature-card-yes-skip-buttons.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-send-proof-screenshot",
-     "label": "SCREENSHOT AS PROOF",
-     "status": "idle",
-     "why": "When an agent finishes an action, it proves it with a screenshot instead of reading the result back to me. That turns a long check into an instant one.",
-     "statusLine": "built · review pending",
-     "caption": "When an agent finishes an action, it proves it with a screenshot instead of reading the result back to me.",
-     "stage": "active",
-     "embed": "pages/feature-send-proof-screenshot.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "mittens-app",
    "label": "MITTENS APP",
    "status": "idle",
@@ -9239,6 +8988,268 @@
     }
    ],
    "embedCaption": "case study"
+  },
+  {
+   "id": "mittens-chat-threads",
+   "label": "CHAT THREADS",
+   "status": "idle",
+   "why": "Chat as topic threads instead of one long scroll; answered threads go grey on their own.",
+   "statusLine": "built · more events into threads",
+   "caption": "Chat as topic threads instead of one long scroll; answered threads go grey on their own.",
+   "stage": "active",
+   "embed": "pages/mittens-chat-threads.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "score",
+     "label": "improve-loop score",
+     "points": [
+      {
+       "t": "2026-11-10",
+       "v": 28
+      },
+      {
+       "t": "2026-11-11",
+       "v": 60
+      },
+      {
+       "t": "2026-11-12",
+       "v": 67
+      },
+      {
+       "t": "2026-11-13",
+       "v": 79
+      },
+      {
+       "t": "2026-11-14",
+       "v": 79
+      },
+      {
+       "t": "2026-11-15",
+       "v": 78
+      },
+      {
+       "t": "2026-11-16",
+       "v": 78
+      },
+      {
+       "t": "2026-11-17",
+       "v": 80
+      },
+      {
+       "t": "2026-11-18",
+       "v": 80
+      },
+      {
+       "t": "2026-11-19",
+       "v": 80
+      },
+      {
+       "t": "2026-11-20",
+       "v": 80
+      },
+      {
+       "t": "2026-11-21",
+       "v": 78
+      },
+      {
+       "t": "2026-11-22",
+       "v": 77
+      },
+      {
+       "t": "2026-11-23",
+       "v": 75
+      },
+      {
+       "t": "2026-11-24",
+       "v": 73
+      },
+      {
+       "t": "2026-11-25",
+       "v": 73
+      },
+      {
+       "t": "2026-11-26",
+       "v": 71
+      },
+      {
+       "t": "2026-11-27",
+       "v": 81
+      },
+      {
+       "t": "2026-11-28",
+       "v": 79
+      },
+      {
+       "t": "2026-11-29",
+       "v": 77
+      },
+      {
+       "t": "2026-11-30",
+       "v": 75
+      },
+      {
+       "t": "2026-12-01",
+       "v": 43
+      },
+      {
+       "t": "2026-12-02",
+       "v": 43
+      },
+      {
+       "t": "2026-12-03",
+       "v": 43
+      },
+      {
+       "t": "2026-12-04",
+       "v": 63
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-11",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-11",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-11",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-14",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-17",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     }
+    ],
+    "stage": {
+     "at": 5,
+     "round": 1
+    }
+   },
+   "links": [
+    "mittens-app",
+    "thread-architecture"
+   ],
+   "parent": "mittens-digital",
+   "parked": false,
+   "children": [
+    {
+     "id": "chat-cards-close-button-on",
+     "label": "CARD CLOSE BUTTON",
+     "status": "idle",
+     "why": "Every card in my agent's chat now has a close button, so I can clear them fast.",
+     "statusLine": "in progress · tackling stale cards",
+     "caption": "Every card in my agent's chat now has a close button, so I can clear them fast.",
+     "stage": "active",
+     "embed": "pages/chat-cards-close-button-on.html",
+     "visibility": "public",
+     "links": [
+      "mittens-chat-threads",
+      "mittens-digital"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "chat-threads",
+     "label": "CHAT THREADS",
+     "status": "idle",
+     "why": "This is the working thread for how conversations are kept separate and tied to the map.",
+     "statusLine": "in progress",
+     "caption": "This is the working thread for how conversations are kept separate and tied to the map.",
+     "stage": "active",
+     "embed": "pages/chat-threads.html",
+     "visibility": "public",
+     "links": [
+      "mittens-chat-threads"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-me-agent-all-filter",
+     "label": "CHAT THREAD FILTER",
+     "status": "idle",
+     "why": "I want to filter my chat threads to show only me, only the agents, or everyone, and also by planned, done or cared about.",
+     "statusLine": "plan written · awaits approval",
+     "caption": "I want to filter my chat threads to show only me, only the agents, or everyone, and also by planned, done or cared about.",
+     "stage": "plan",
+     "planned": true,
+     "embed": "pages/feature-me-agent-all-filter.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-card-yes-skip-buttons",
+     "label": "CARD YES SKIP BUTTONS",
+     "status": "idle",
+     "why": "Yes-or-no cards in chat now have Yes and Skip buttons, so I can answer without opening the thread.",
+     "statusLine": "built · phone check pending",
+     "caption": "Yes-or-no cards in chat now have Yes and Skip buttons, so I can answer without opening the thread.",
+     "stage": "active",
+     "embed": "pages/feature-card-yes-skip-buttons.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-send-proof-screenshot",
+     "label": "SCREENSHOT AS PROOF",
+     "status": "idle",
+     "why": "When an agent finishes an action, it proves it with a screenshot instead of reading the result back to me. That turns a long check into an instant one.",
+     "statusLine": "built · review pending",
+     "caption": "When an agent finishes an action, it proves it with a screenshot instead of reading the result back to me.",
+     "stage": "active",
+     "embed": "pages/feature-send-proof-screenshot.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
   },
   {
    "id": "wake-report",
@@ -9765,7 +9776,7 @@
     "northstar",
     "action-tree"
    ],
-   "parent": "northstar",
+   "parent": "ui-experience",
    "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -10208,7 +10219,7 @@
     {
      "vis": "public",
      "name": "mittens-open",
-     "url": "https://github.com/SusannaShu/mittens-open/tree/main/mittens_pendant"
+     "url": "https://github.com/SusannaShu/mittens-open"
     },
     {
      "vis": "private"
@@ -10524,241 +10535,6 @@
    "parent": "triage",
    "parked": true,
    "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "brain-context-flow",
-   "label": "HOW CONTEXT FLOWS",
-   "status": "idle",
-   "why": "What each agent is given to work with, and how the newest true fact wins.",
-   "statusLine": "done · context design in place",
-   "caption": "What each agent is given to work with, and how the newest true fact wins.",
-   "stage": "done",
-   "embed": "pages/brain-context-flow.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-11-21",
-       "v": 0
-      },
-      {
-       "t": "2026-11-23",
-       "v": 0
-      },
-      {
-       "t": "2026-11-25",
-       "v": 2
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-09",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-11",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-14",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-14",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-21",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-21",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-22",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-22",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-22",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-23",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-25",
-      "v": "no effect"
-     }
-    ],
-    "stage": null
-   },
-   "parent": "brain-architecture",
-   "parked": false,
-   "children": [
-    {
-     "id": "context-architecture",
-     "label": "CONTEXT ARCHITECTURE",
-     "status": "idle",
-     "why": "A design for how every agent always knows what is actually happening, built from facts, data and experiments.",
-     "statusLine": "root cause fixed · next steps planned",
-     "caption": "A design for how every agent always knows what is actually happening, built from facts, data and experiments.",
-     "stage": "active",
-     "embed": "pages/context-architecture.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "context-ledger",
-     "label": "CONTEXT LEDGER",
-     "status": "idle",
-     "why": "Code can never keep up with change, so every update to my data and every message to me is checked against context first. If the checker is down, nothing goes out unreviewed.",
-     "statusLine": "live · checks every outgoing line",
-     "caption": "Code can never keep up with change, so every update to my data and every message to me is checked against context first.",
-     "stage": "active",
-     "embed": "pages/context-ledger.html",
-     "visibility": "public",
-     "links": [
-      "thread-architecture",
-      "action-tree",
-      "learn-with-mittens"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "context-review",
-     "label": "WHAT MITTENS IS FED",
-     "status": "idle",
-     "why": "I am reviewing what goes into Mittens on every turn and working out how to make it better.",
-     "statusLine": "under review",
-     "caption": "I am reviewing what goes into Mittens on every turn and working out how to make it better.",
-     "stage": "active",
-     "embed": "pages/context-review.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "latest-wins",
-     "label": "LATEST WINS",
-     "status": "idle",
-     "why": "My newest words win over older plans, so a fresh chat session carries what I said most recently. Replies are checked against the question they answer, and unfinished reports get sent back.",
-     "statusLine": "built · more checks planned",
-     "caption": "My newest words win over older plans, so a fresh chat session carries what I said most recently.",
-     "stage": "active",
-     "embed": "pages/latest-wins.html",
-     "visibility": "public",
-     "links": [
-      "context-architecture"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "truth-check",
-     "label": "TRUTH CHECK",
-     "status": "idle",
-     "why": "Before any agent reports it is finished, its claims are checked against the real records, so the system stops telling me things that are not true.",
-     "statusLine": "built · widening to every channel",
-     "caption": "Before any agent reports it is finished, its claims are checked against the real records, so the system stops telling me things that are not true.",
-     "stage": "active",
-     "embed": "pages/truth-check.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -11120,6 +10896,70 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "worker-progress-reports",
+   "label": "WORKER PROGRESS REPORTS",
+   "status": "done",
+   "why": "I can ask what is running right now, and workers report what they finished and what held them up.",
+   "statusLine": "done · in use",
+   "caption": "I can ask what is running right now, and workers report what they finished and what held them up.",
+   "stage": "done",
+   "embed": "pages/worker-progress-reports.html",
+   "visibility": "public",
+   "links": [
+    "wake-report"
+   ],
+   "parent": "wake-report",
+   "parked": false,
+   "children": [
+    {
+     "id": "now-view",
+     "label": "NOW VIEW",
+     "status": "idle",
+     "why": "One place that shows what my agents are working on right now. I can check progress without asking.",
+     "statusLine": "active · being built",
+     "caption": "One place that shows what my agents are working on right now.",
+     "stage": "active",
+     "embed": "pages/now-view.html",
+     "visibility": "public",
+     "links": [
+      "mittens-app"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "man-g-machines",
+   "label": "MACHINES + SYSTEM",
+   "status": "idle",
+   "why": "How my devices and the system itself fit together.",
+   "statusLine": "plans attached · noted this week",
+   "caption": "How my devices and the system itself fit together.",
+   "stage": "active",
+   "embed": "pages/man-g-machines.html",
+   "visibility": "public",
+   "parent": "manual-map",
+   "parked": true,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "man-g-ship",
+   "label": "BUILD + SHIP",
+   "status": "idle",
+   "why": "How things get built, shipped and worked on.",
+   "statusLine": "noted this week",
+   "caption": "How things get built, shipped and worked on.",
+   "stage": "active",
+   "embed": "pages/man-g-ship.html",
+   "visibility": "public",
+   "parent": "manual-map",
+   "parked": true,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "lens-home",
    "label": "MITTENS LENS HOME",
    "status": "idle",
@@ -11157,249 +10997,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "worker-progress-reports",
-   "label": "WORKER PROGRESS REPORTS",
-   "status": "done",
-   "why": "I can ask what is running right now, and workers report what they finished and what held them up.",
-   "statusLine": "done · in use",
-   "caption": "I can ask what is running right now, and workers report what they finished and what held them up.",
-   "stage": "done",
-   "embed": "pages/worker-progress-reports.html",
-   "visibility": "public",
-   "links": [
-    "wake-report"
-   ],
-   "parent": "wake-report",
-   "parked": false,
-   "children": [
-    {
-     "id": "now-view",
-     "label": "NOW VIEW",
-     "status": "idle",
-     "why": "One place that shows what my agents are working on right now. I can check progress without asking.",
-     "statusLine": "active · being built",
-     "caption": "One place that shows what my agents are working on right now.",
-     "stage": "active",
-     "embed": "pages/now-view.html",
-     "visibility": "public",
-     "links": [
-      "mittens-app"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "brain-deciding",
-   "label": "DECIDING + ROUTING",
-   "status": "idle",
-   "why": "How each message is sorted and sent to the right place.",
-   "statusLine": "plan attached · routing measured",
-   "caption": "How each message is sorted and sent to the right place.",
-   "stage": "active",
-   "embed": "pages/brain-deciding.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-12-04",
-       "v": 8
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     }
-    ],
-    "stage": null
-   },
-   "parent": "brain-architecture",
-   "parked": false,
-   "children": [
-    {
-     "id": "mittens-decision-map",
-     "label": "MITTENS DECISION MAP",
-     "status": "idle",
-     "why": "I am drawing one map of how Mittens and North Star decide what to do, and testing it against real use. Build requests are now judged from context instead of fixed phrases.",
-     "statusLine": "plan built · being tested nightly",
-     "caption": "I am drawing one map of how Mittens and North Star decide what to do, and testing it against real use.",
-     "stage": "active",
-     "embed": "pages/mittens-decision-map.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "scenarios",
-     "label": "SCENARIOS",
-     "status": "idle",
-     "why": "Each scenario has its own full logic: which gates it opens, what actions it takes and what it updates. Each one is also a dot on the map, and every code path it points to is checked to make sure it exists.",
-     "statusLine": "built · all code paths checked",
-     "caption": "Each scenario has its own full logic:",
-     "stage": "active",
-     "embed": "pages/scenarios.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-12-04",
-         "v": 8
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-18",
-        "v": "helped"
-       }
-      ],
-      "stage": null
-     },
-     "links": [
-      "triage",
-      "brain-architecture"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "bug-voice-tools-unknown-area",
-     "label": "VOICE ROUTING BUG",
-     "status": "done",
-     "why": "Fixing voice requests that land in the wrong place when the agent can't tell which area they belong to.",
-     "statusLine": "fixed · filed as a rule",
-     "caption": "Fixing voice requests that land in the wrong place when the agent can't tell which area they belong to.",
-     "stage": "done",
-     "embed": "pages/bug-voice-tools-unknown-area.html",
-     "visibility": "public",
-     "links": [
-      "brain-architecture"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "brain-running",
-   "label": "RUNNING THE BRAIN",
-   "status": "idle",
-   "why": "The steady pulse, events, worker capacity and keeping everything tidy.",
-   "statusLine": "noted this week",
-   "caption": "The steady pulse, events, worker capacity and keeping everything tidy.",
-   "stage": "active",
-   "embed": "pages/brain-running.html",
-   "visibility": "public",
-   "parent": "brain-architecture",
-   "parked": false,
-   "children": [
-    {
-     "id": "one-pulse",
-     "label": "ONE PULSE",
-     "status": "idle",
-     "why": "One heartbeat would keep context, screens and messages in sync, notice when something breaks and fix it, without constant polling. It would also let agents act ahead of me.",
-     "statusLine": "built · routines moving over daily",
-     "caption": "One heartbeat would keep context, screens and messages in sync, notice when something breaks and fix it, without constant polling.",
-     "stage": "active",
-     "embed": "pages/one-pulse.html",
-     "visibility": "public",
-     "links": [
-      "context-ledger",
-      "action-tree"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "event-driven-brain",
-     "label": "EVENT-DRIVEN BRAIN",
-     "status": "idle",
-     "why": "I want the brain to stop checking on a timer and run only when something actually happens.",
-     "statusLine": "first steps built · shadow testing",
-     "caption": "I want the brain to stop checking on a timer and run only when something actually happens.",
-     "stage": "active",
-     "embed": "pages/event-driven-brain.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "parallel-worker-capacity",
-     "label": "PARALLEL WORKER CAPACITY",
-     "status": "done",
-     "why": "I am working out how many agents can run side by side, and why so many processes pile up.",
-     "statusLine": "worked out · filed as a rule",
-     "caption": "I am working out how many agents can run side by side, and why so many processes pile up.",
-     "stage": "done",
-     "embed": "pages/parallel-worker-capacity.html",
-     "visibility": "public",
-     "links": [
-      "ns-public"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "brain-tidy-plan",
-     "label": "BRAIN TIDY",
-     "status": "idle",
-     "why": "The system had built up a lot, so I audited what to keep, move or retire. It now checks itself every day and gives itself a score.",
-     "statusLine": "built · last timers to retire",
-     "caption": "The system had built up a lot, so I audited what to keep, move or retire.",
-     "stage": "active",
-     "embed": "pages/brain-tidy-plan.html",
-     "visibility": "public",
-     "links": [
-      "context-graph",
-      "learn-with-mittens",
-      "man-rules",
-      "one-pulse",
-      "thread-architecture"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "man-g-machines",
-   "label": "MACHINES + SYSTEM",
-   "status": "idle",
-   "why": "How my devices and the system itself fit together.",
-   "statusLine": "plans attached · noted this week",
-   "caption": "How my devices and the system itself fit together.",
-   "stage": "active",
-   "embed": "pages/man-g-machines.html",
-   "visibility": "public",
-   "parent": "manual-map",
-   "parked": true,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "man-g-ship",
-   "label": "BUILD + SHIP",
-   "status": "idle",
-   "why": "How things get built, shipped and worked on.",
-   "statusLine": "noted this week",
-   "caption": "How things get built, shipped and worked on.",
-   "stage": "active",
-   "embed": "pages/man-g-ship.html",
-   "visibility": "public",
-   "parent": "manual-map",
-   "parked": true,
-   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -11472,7 +11069,7 @@
    "stage": "active",
    "embed": "pages/briefs-unsorted.html",
    "visibility": "public",
-   "parent": "northstar",
+   "parent": "brain-context-flow",
    "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -11899,7 +11496,7 @@
      "points": [
       {
        "t": "2026-12-04",
-       "v": 33.8
+       "v": 34
       }
      ]
     },
@@ -12677,18 +12274,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
-     "id": "rg-fault-p53-judge-vector",
-     "label": "JUDGE EVERY TOOL",
-     "status": "idle",
-     "why": "Every tool step has to pass a judge. Code tracks it as a goal until there are no misses.",
-     "statusLine": "met · no misses",
-     "caption": "Every tool step has to pass a judge.",
-     "stage": "active",
-     "embed": "pages/rg-fault-p53-judge-vector.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "rg-t10180-designer-agent-chooses",
      "label": "DESIGNER PICKS TOOLS",
      "status": "idle",
@@ -12697,6 +12282,18 @@
      "caption": "My designer agent picks the right tool for each item instead of using one tool for everything.",
      "stage": "active",
      "embed": "pages/rg-t10180-designer-agent-chooses.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "rg-fault-p53-judge-vector",
+     "label": "JUDGE EVERY TOOL",
+     "status": "idle",
+     "why": "Every tool step has to pass a judge. Code tracks it as a goal until there are no misses.",
+     "statusLine": "met · no misses",
+     "caption": "Every tool step has to pass a judge.",
+     "stage": "active",
+     "embed": "pages/rg-fault-p53-judge-vector.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     },
@@ -13538,22 +13135,6 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "one-clean-record",
-   "label": "ONE CLEAN RECORD",
-   "status": "idle",
-   "why": "I want the system to keep one clean, trusted version of every record. Each record gets a type and a tag for where it came from, so a weaker source can't overwrite a stronger one.",
-   "statusLine": "plan · design chosen",
-   "caption": "I want the system to keep one clean, trusted version of every record.",
-   "stage": "plan",
-   "planned": true,
-   "embed": "pages/one-clean-record.html",
-   "visibility": "public",
-   "parent": "brain-architecture",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "brain-architecture-2",
    "label": "BRAIN ARCHITECTURE",
    "status": "done",
@@ -13568,6 +13149,22 @@
    ],
    "parent": "brain-architecture",
    "parked": true,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "one-clean-record",
+   "label": "ONE CLEAN RECORD",
+   "status": "idle",
+   "why": "I want the system to keep one clean, trusted version of every record. Each record gets a type and a tag for where it came from, so a weaker source can't overwrite a stronger one.",
+   "statusLine": "plan · design chosen",
+   "caption": "I want the system to keep one clean, trusted version of every record.",
+   "stage": "plan",
+   "planned": true,
+   "embed": "pages/one-clean-record.html",
+   "visibility": "public",
+   "parent": "brain-context-flow",
+   "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
@@ -13623,7 +13220,7 @@
     "map-upkeep",
     "man-rules"
    ],
-   "parent": "northstar",
+   "parent": "map-upkeep",
    "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -13639,6 +13236,45 @@
    "embed": "pages/feature-band-gesture-talk.html",
    "visibility": "public",
    "parent": "mittens-hw",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "map-upkeep",
+   "label": "MAP UPKEEP",
+   "status": "idle",
+   "why": "When the map changes (the same step as the work), how stale dots get checked, and how done work fades instead of being deleted.",
+   "statusLine": "hourly tidy · placement audit run",
+   "caption": "When the map changes (the same step as the work), how stale dots get checked, and how done work fades instead of being deleted.",
+   "stage": "active",
+   "embed": "pages/map-upkeep.html",
+   "visibility": "public",
+   "links": [
+    "context-graph",
+    "proactive-rules",
+    "howto-map-organizing",
+    "northstar"
+   ],
+   "parent": "brain-context-flow",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "grand-threads",
+   "label": "GRAND THREADS",
+   "status": "idle",
+   "why": "Each dot on my map is now a chat thread. The map gives every task its context, and each task's progress flows back onto its dot so the public map can pick it up.",
+   "statusLine": "built · chat threads tied to dots",
+   "caption": "Each dot on my map is now a chat thread.",
+   "stage": "active",
+   "embed": "pages/grand-threads.html",
+   "visibility": "public",
+   "links": [
+    "work-in-threads"
+   ],
+   "parent": "brain-context-flow",
    "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -13829,6 +13465,846 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "brain-architecture",
+   "label": "BRAIN ARCHITECTURE",
+   "status": "working",
+   "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
+   "statusLine": "reopened · being reworked",
+   "caption": "Swap the model and nothing is lost:",
+   "stage": "active",
+   "embed": "pages/brain-architecture.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-11-10",
+       "v": 0
+      },
+      {
+       "t": "2026-11-13",
+       "v": 10
+      },
+      {
+       "t": "2026-11-15",
+       "v": 0
+      },
+      {
+       "t": "2026-11-15",
+       "v": 50
+      },
+      {
+       "t": "2026-11-15",
+       "v": 0
+      },
+      {
+       "t": "2026-11-15",
+       "v": 0
+      },
+      {
+       "t": "2026-11-15",
+       "v": 0
+      },
+      {
+       "t": "2026-11-16",
+       "v": 3
+      },
+      {
+       "t": "2026-11-16",
+       "v": 0
+      },
+      {
+       "t": "2026-11-16",
+       "v": 8
+      },
+      {
+       "t": "2026-11-17",
+       "v": 3
+      },
+      {
+       "t": "2026-11-17",
+       "v": 0
+      },
+      {
+       "t": "2026-11-18",
+       "v": 0
+      },
+      {
+       "t": "2026-11-19",
+       "v": 25
+      },
+      {
+       "t": "2026-11-20",
+       "v": 4
+      },
+      {
+       "t": "2026-12-03",
+       "v": 0
+      },
+      {
+       "t": "2026-12-03",
+       "v": 899
+      },
+      {
+       "t": "2026-12-03",
+       "v": 0
+      },
+      {
+       "t": "2026-12-03",
+       "v": 0
+      },
+      {
+       "t": "2026-12-04",
+       "v": 35
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     }
+    ],
+    "stage": null
+   },
+   "parent": "northstar",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "brain-context-flow",
+   "label": "HOW CONTEXT FLOWS",
+   "status": "idle",
+   "why": "What each agent is given to work with, and how the newest true fact wins.",
+   "statusLine": "done · context design in place",
+   "caption": "What each agent is given to work with, and how the newest true fact wins.",
+   "stage": "done",
+   "embed": "pages/brain-context-flow.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-11-21",
+       "v": 0
+      },
+      {
+       "t": "2026-11-23",
+       "v": 0
+      },
+      {
+       "t": "2026-11-25",
+       "v": 2
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-09",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-11",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-14",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-14",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-15",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-17",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-17",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-17",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-17",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-11-17",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-19",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-21",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-21",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-22",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-22",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-22",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-23",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-25",
+      "v": "no effect"
+     }
+    ],
+    "stage": null
+   },
+   "parent": "brain-architecture",
+   "parked": false,
+   "children": [
+    {
+     "id": "context-architecture",
+     "label": "CONTEXT ARCHITECTURE",
+     "status": "idle",
+     "why": "A design for how every agent always knows what is actually happening, built from facts, data and experiments.",
+     "statusLine": "root cause fixed · next steps planned",
+     "caption": "A design for how every agent always knows what is actually happening, built from facts, data and experiments.",
+     "stage": "active",
+     "embed": "pages/context-architecture.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "context-ledger",
+     "label": "CONTEXT LEDGER",
+     "status": "idle",
+     "why": "Code can never keep up with change, so every update to my data and every message to me is checked against context first. If the checker is down, nothing goes out unreviewed.",
+     "statusLine": "live · checks every outgoing line",
+     "caption": "Code can never keep up with change, so every update to my data and every message to me is checked against context first.",
+     "stage": "active",
+     "embed": "pages/context-ledger.html",
+     "visibility": "public",
+     "links": [
+      "thread-architecture",
+      "action-tree",
+      "learn-with-mittens"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "context-review",
+     "label": "WHAT MITTENS IS FED",
+     "status": "idle",
+     "why": "I am reviewing what goes into Mittens on every turn and working out how to make it better.",
+     "statusLine": "under review",
+     "caption": "I am reviewing what goes into Mittens on every turn and working out how to make it better.",
+     "stage": "active",
+     "embed": "pages/context-review.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "latest-wins",
+     "label": "LATEST WINS",
+     "status": "idle",
+     "why": "My newest words win over older plans, so a fresh chat session carries what I said most recently. Replies are checked against the question they answer, and unfinished reports get sent back.",
+     "statusLine": "built · more checks planned",
+     "caption": "My newest words win over older plans, so a fresh chat session carries what I said most recently.",
+     "stage": "active",
+     "embed": "pages/latest-wins.html",
+     "visibility": "public",
+     "links": [
+      "context-architecture"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "truth-check",
+     "label": "TRUTH CHECK",
+     "status": "idle",
+     "why": "Before any agent reports it is finished, its claims are checked against the real records, so the system stops telling me things that are not true.",
+     "statusLine": "built · widening to every channel",
+     "caption": "Before any agent reports it is finished, its claims are checked against the real records, so the system stops telling me things that are not true.",
+     "stage": "active",
+     "embed": "pages/truth-check.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "brain-deciding",
+   "label": "DECIDING + ROUTING",
+   "status": "idle",
+   "why": "How each message is sorted and sent to the right place.",
+   "statusLine": "plan attached · routing measured",
+   "caption": "How each message is sorted and sent to the right place.",
+   "stage": "active",
+   "embed": "pages/brain-deciding.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-12-04",
+       "v": 8
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-13",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "helped"
+     }
+    ],
+    "stage": null
+   },
+   "parent": "brain-architecture",
+   "parked": false,
+   "children": [
+    {
+     "id": "mittens-decision-map",
+     "label": "MITTENS DECISION MAP",
+     "status": "idle",
+     "why": "I am drawing one map of how Mittens and North Star decide what to do, and testing it against real use. Build requests are now judged from context instead of fixed phrases.",
+     "statusLine": "plan built · being tested nightly",
+     "caption": "I am drawing one map of how Mittens and North Star decide what to do, and testing it against real use.",
+     "stage": "active",
+     "embed": "pages/mittens-decision-map.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "scenarios",
+     "label": "SCENARIOS",
+     "status": "idle",
+     "why": "Each scenario has its own full logic: which gates it opens, what actions it takes and what it updates. Each one is also a dot on the map, and every code path it points to is checked to make sure it exists.",
+     "statusLine": "built · all code paths checked",
+     "caption": "Each scenario has its own full logic:",
+     "stage": "active",
+     "embed": "pages/scenarios.html",
+     "visibility": "public",
+     "goalStory": {
+      "metric": {
+       "kind": "values",
+       "label": "measured result",
+       "points": [
+        {
+         "t": "2026-12-04",
+         "v": 8
+        }
+       ]
+      },
+      "tries": [
+       {
+        "d": "2026-11-18",
+        "v": "helped"
+       }
+      ],
+      "stage": null
+     },
+     "links": [
+      "triage",
+      "brain-architecture"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "bug-voice-tools-unknown-area",
+     "label": "VOICE ROUTING BUG",
+     "status": "done",
+     "why": "Fixing voice requests that land in the wrong place when the agent can't tell which area they belong to.",
+     "statusLine": "fixed · filed as a rule",
+     "caption": "Fixing voice requests that land in the wrong place when the agent can't tell which area they belong to.",
+     "stage": "done",
+     "embed": "pages/bug-voice-tools-unknown-area.html",
+     "visibility": "public",
+     "links": [
+      "brain-architecture"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "brain-running",
+   "label": "RUNNING THE BRAIN",
+   "status": "working",
+   "why": "The steady pulse, events, worker capacity and keeping everything tidy.",
+   "statusLine": "noted this week",
+   "caption": "The steady pulse, events, worker capacity and keeping everything tidy.",
+   "stage": "active",
+   "embed": "pages/brain-running.html",
+   "visibility": "public",
+   "parent": "brain-architecture",
+   "parked": false,
+   "children": [
+    {
+     "id": "one-pulse",
+     "label": "ONE PULSE",
+     "status": "idle",
+     "why": "One heartbeat would keep context, screens and messages in sync, notice when something breaks and fix it, without constant polling. It would also let agents act ahead of me.",
+     "statusLine": "built · routines moving over daily",
+     "caption": "One heartbeat would keep context, screens and messages in sync, notice when something breaks and fix it, without constant polling.",
+     "stage": "active",
+     "embed": "pages/one-pulse.html",
+     "visibility": "public",
+     "links": [
+      "context-ledger",
+      "action-tree"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "event-driven-brain",
+     "label": "EVENT-DRIVEN BRAIN",
+     "status": "idle",
+     "why": "I want the brain to stop checking on a timer and run only when something actually happens.",
+     "statusLine": "first steps built · shadow testing",
+     "caption": "I want the brain to stop checking on a timer and run only when something actually happens.",
+     "stage": "active",
+     "embed": "pages/event-driven-brain.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "parallel-worker-capacity",
+     "label": "PARALLEL WORKER CAPACITY",
+     "status": "done",
+     "why": "I am working out how many agents can run side by side, and why so many processes pile up.",
+     "statusLine": "worked out · filed as a rule",
+     "caption": "I am working out how many agents can run side by side, and why so many processes pile up.",
+     "stage": "done",
+     "embed": "pages/parallel-worker-capacity.html",
+     "visibility": "public",
+     "links": [
+      "ns-public"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "brain-tidy-plan",
+     "label": "BRAIN TIDY",
+     "status": "idle",
+     "why": "The system had built up a lot, so I audited what to keep, move or retire. It now checks itself every day and gives itself a score.",
+     "statusLine": "built · last timers to retire",
+     "caption": "The system had built up a lot, so I audited what to keep, move or retire.",
+     "stage": "active",
+     "embed": "pages/brain-tidy-plan.html",
+     "visibility": "public",
+     "links": [
+      "context-graph",
+      "learn-with-mittens",
+      "man-rules",
+      "one-pulse",
+      "thread-architecture"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "mittens-hw",
    "label": "WATCH",
    "status": "idle",
@@ -13906,7 +14382,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 8
+       "v": 7
       }
      ]
     },
@@ -13987,432 +14463,6 @@
     "stage": null
    },
    "parent": "mittens",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "brain-architecture",
-   "label": "BRAIN ARCHITECTURE",
-   "status": "idle",
-   "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
-   "statusLine": "reopened · being reworked",
-   "caption": "Swap the model and nothing is lost:",
-   "stage": "active",
-   "embed": "pages/brain-architecture.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-11-10",
-       "v": 79.3
-      },
-      {
-       "t": "2026-11-10",
-       "v": 0
-      },
-      {
-       "t": "2026-11-13",
-       "v": 10
-      },
-      {
-       "t": "2026-11-15",
-       "v": 0
-      },
-      {
-       "t": "2026-11-15",
-       "v": 50
-      },
-      {
-       "t": "2026-11-15",
-       "v": 0
-      },
-      {
-       "t": "2026-11-15",
-       "v": 0
-      },
-      {
-       "t": "2026-11-15",
-       "v": 0
-      },
-      {
-       "t": "2026-11-16",
-       "v": 3
-      },
-      {
-       "t": "2026-11-16",
-       "v": 0
-      },
-      {
-       "t": "2026-11-16",
-       "v": 8
-      },
-      {
-       "t": "2026-11-17",
-       "v": 3
-      },
-      {
-       "t": "2026-11-17",
-       "v": 0
-      },
-      {
-       "t": "2026-11-18",
-       "v": 0
-      },
-      {
-       "t": "2026-11-19",
-       "v": 25
-      },
-      {
-       "t": "2026-11-20",
-       "v": 4
-      },
-      {
-       "t": "2026-12-03",
-       "v": 0
-      },
-      {
-       "t": "2026-12-03",
-       "v": 899
-      },
-      {
-       "t": "2026-12-03",
-       "v": 0
-      },
-      {
-       "t": "2026-12-03",
-       "v": 0
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-12-03",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     }
-    ],
-    "stage": null
-   },
-   "parent": "northstar",
    "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
