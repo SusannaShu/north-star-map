@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-04T04:24:54.484Z",
+ "generatedAt": "2026-12-04T04:45:42.600Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -14462,7 +14462,12 @@
         }
        ]
       },
-      "tries": [],
+      "tries": [
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       }
+      ],
       "stage": null
      },
      "embedCaption": "what it is · how it works · where it sits"
