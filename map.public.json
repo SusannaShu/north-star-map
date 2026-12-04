@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-04T01:42:24.070Z",
+ "generatedAt": "2026-12-04T04:24:54.484Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -667,7 +667,7 @@
       },
       {
        "t": "2026-12-03",
-       "v": 17
+       "v": 16
       }
      ]
     },
@@ -1677,30 +1677,6 @@
      },
      {
       "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
       "v": "helped"
      },
      {
@@ -1970,6 +1946,30 @@
      {
       "d": "2026-12-04",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "helped"
      },
      {
       "d": "2026-12-04",
@@ -2924,7 +2924,7 @@
       },
       {
        "t": "2026-12-03",
-       "v": 48
+       "v": 47
       }
      ]
     },
@@ -3806,6 +3806,14 @@
      {
       "d": "2026-11-30",
       "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -5797,7 +5805,7 @@
       },
       {
        "t": "2026-12-03",
-       "v": 41
+       "v": 43
       }
      ]
     },
@@ -6069,7 +6077,7 @@
   {
    "id": "ns-talk",
    "label": "TALK & CALLS",
-   "status": "idle",
+   "status": "working",
    "why": "The map keeps itself current. Every channel (texts, email, chats, calls), where I am, the photos I take and each agent's work update the right dot and thread the moment they arrive -- talking to it is one way in, not the only one.",
    "statusLine": "live",
    "caption": "The map keeps itself current.",
@@ -7500,7 +7508,7 @@
   {
    "id": "ns-talk-live-stt",
    "label": "LIVE TRANSCRIPTION",
-   "status": "idle",
+   "status": "working",
    "why": "Showing my words live as I speak in Talk, with a cleaner sense of when I finish talking.",
    "statusLine": "plan · picking a service",
    "caption": "Showing my words live as I speak in Talk, with a cleaner sense of when I finish talking.",
@@ -7851,6 +7859,10 @@
      {
       "d": "2026-11-18",
       "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -9564,7 +9576,7 @@
   {
    "id": "mittens-barge-in",
    "label": "BARGE-IN",
-   "status": "dormant",
+   "status": "idle",
    "why": "Talk over Mittens and it stops and listens; while it works it says which step it is on instead of going silent.",
    "statusLine": "live",
    "caption": "Talk over Mittens and it stops and listens; while it works it says which step it is on instead of going silent.",
@@ -9577,7 +9589,7 @@
     "ns-talk"
    ],
    "parent": "ns-talk",
-   "parked": true,
+   "parked": false,
    "children": [
     {
      "id": "barge-in",
@@ -11780,7 +11792,7 @@
       },
       {
        "t": "2026-12-03",
-       "v": 25
+       "v": 33
       }
      ]
     },
@@ -12828,7 +12840,7 @@
   {
    "id": "feature-self-evolving-mittens",
    "label": "SELF-EVOLVING ASSISTANT",
-   "status": "dormant",
+   "status": "idle",
    "why": "My assistant should teach itself, plan for itself and improve itself, so it can work for anyone.",
    "statusLine": "vision · idle this week",
    "caption": "My assistant should teach itself, plan for itself and improve itself, so it can work for anyone.",
@@ -12836,7 +12848,7 @@
    "embed": "pages/feature-self-evolving-mittens.html",
    "visibility": "public",
    "parent": "mittens-self-improve",
-   "parked": true,
+   "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
@@ -14688,7 +14700,7 @@
   {
    "id": "feature-band-gesture-talk",
    "label": "BAND GESTURE TALK",
-   "status": "dormant",
+   "status": "idle",
    "why": "I want simple wrist gestures that reach my assistant when I can't talk out loud or reach my phone.",
    "statusLine": "designing gestures",
    "caption": "I want simple wrist gestures that reach my assistant when I can't talk out loud or reach my phone.",
@@ -14696,7 +14708,7 @@
    "embed": "pages/feature-band-gesture-talk.html",
    "visibility": "public",
    "parent": "mittens-hw",
-   "parked": true,
+   "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
@@ -15148,78 +15160,6 @@
      },
      {
       "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
       "v": "helped"
      },
      {
@@ -15433,6 +15373,78 @@
      {
       "d": "2026-12-04",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "helped"
      },
      {
       "d": "2026-12-04",

@@ -116,6 +116,8 @@ if (WALL) document.documentElement.classList.add("wall");
 
 window.NS_PUBLIC = PUBLIC;
 
+const foldHidden = d => d && window.nsFoldHidden ? window.nsFoldHidden(d) : d;
+
 async function fetchMapData() {
     if (!PUBLIC) {
         const r = await api("/api/map", {
@@ -228,7 +230,9 @@ const DONE_FOLD_MS = 7 * 864e5;
 
 const DONE_C = "#8C8C8C";
 
-const RING = d => d <= 0 ? 0 : 190 + (d - 1) * 120;
+let RS = 1;
+
+const RING = d => d <= 0 ? 0 : RS * (190 + (d - 1) * 120);
 
 const MINOR_W = .5, MINOR_STAGGER = 44;
 
@@ -1204,7 +1208,8 @@ function buildGraph(full) {
             subs: [],
             layout: p.layout || null,
             stepNo: up && byId[up] && byId[up].layout === "chain" ? stepNoOf(p) : null,
-            future: futureOf(p)
+            future: futureOf(p),
+            retired: !!(p.archived || p.mergedInto || p.kind === "holding")
         });
         links.push({
             s: up,
@@ -1314,54 +1319,149 @@ const weightOf = n => n.minor ? MINOR_W : n.type === "project" ? n._w : 1;
 
 const SPAN = n => n.minor ? 16 : n.type === "project" ? n.depth === 1 ? 64 : 58 : n.owned ? 40 : 32;
 
+const NAME_FLOOR = 10;
+
+let CROWD = new Set, CROWD_SUBS = new Set;
+
+const redIn = n => n.status === "needs-you" || (n.kids || []).some(k => k.status === "needs-you") || (n.subs || []).some(redIn);
+
+const openKids = n => (n.kids || []).filter(k => !k.minor).length, openSubs = n => (n.subs || []).filter(q => !q.minor).length;
+
+function nameFloorPx(k) {
+    let m = Infinity;
+    for (const n of nodes) if (!isOverlay(n) && !n.minor && n.type !== "hub") m = Math.min(m, fontPx(n));
+    return isFinite(m) ? m * k : Infinity;
+}
+
 function layoutHomes() {
+    CROWD = new Set;
+    CROWD_SUBS = new Set;
+    layoutOnce();
+    if (MINI || !nodes.length) return;
+    for (let i = 0; i < 120; i++) {
+        if (nameFloorPx(fitCam().k) >= NAME_FLOOR - .05) break;
+        const pick = (cnt, done) => {
+            let best = null, bn = 1;
+            for (const n of nodes) {
+                if (n.type !== "project" || n.minor || done.has(n.id) || isOverlay(n)) continue;
+                const c = cnt(n);
+                if (c > bn || c === bn && best && (n.depth || 0) > (best.depth || 0)) {
+                    best = n;
+                    bn = c;
+                }
+            }
+            return best;
+        };
+        const g = pick(openKids, CROWD);
+        if (g) {
+            CROWD.add(g.id);
+            layoutOnce();
+            continue;
+        }
+        const a = pick(openSubs, CROWD_SUBS);
+        if (!a) break;
+        CROWD_SUBS.add(a.id);
+        layoutOnce();
+    }
+}
+
+window.nsCrowd = () => ({
+    leaves: [ ...CROWD ],
+    subs: [ ...CROWD_SUBS ]
+});
+
+function layoutOnce() {
     const hub = nodes[0];
     if (!hub) return;
     const A = avail(), asp = A.h / Math.max(1, A.w);
     const compact = STILL || isMobile() && !ROOT;
     nodes.forEach(n => {
         if (n.type !== "child") return;
-        n.minor = n.fold || compact && !n.loud;
+        n.minor = n.fold || compact && !n.loud || CROWD.has(n.up) && n.status !== "needs-you";
         n.r = n.minor ? SZ.minor : n.owned ? SZ.owned : SZ.child;
     });
     const keep = n => {
         const subs = n.subs.map(keep).some(Boolean);
         const k = subs || n.kids.some(c => !c.minor) || !n.done && [ "needs-you", "working", "waiting" ].includes(n.status);
-        n.minor = compact && n.sub && !k;
-        return k || !n.sub;
+        const live = subs || n.kids.some(c => !c.minor);
+        n.minor = compact && n.sub && !k || !!n.retired && n.sub && !live || n.sub && CROWD_SUBS.has(n.up) && !redIn(n);
+        return n.minor ? false : k || !n.sub;
     };
     TREE_TOP.forEach(keep);
     const W8 = n => n._w = Math.max(1, n.subs.reduce((s, q) => s + (W8(q), weightOf(q)), 0) + n.kids.reduce((s, k) => s + (k.minor ? MINOR_W : 1), 0));
     const TOP = [ ...HUBKIDS.filter(k => !k.minor), ...HUBKIDS.filter(k => k.minor), ...TREE_TOP ];
     TREE_TOP.forEach(W8);
     const itemsOf = n => n.type === "project" ? [ ...n.kids.filter(k => !k.minor), ...n.kids.filter(k => k.minor), ...n.subs ] : [];
+    let dotsOnly = false;
+    const ownArc = n => {
+        const R = RING(n.depth);
+        if (!R) return 0;
+        if (n.minor || n.ang == null) return SPAN(n) / R;
+        const named = !dotsOnly && tierOf(n, true) <= 3;
+        const h = fontPx(n) * 1.18 + 3, lw = (n.lw || 0) + 10, d = 2 * n.r + 5, side = sidesOf(n, Math.cos(n.ang), Math.sin(n.ang))[0];
+        let bw = !named ? d : side === "L" || side === "R" ? d + lw : Math.max(d, lw), bh = !named ? d : side === "L" || side === "R" ? Math.max(d, h) : d + h + 4;
+        n._stag = named && n.depth >= 2 && (side === "a" || side === "b") ? bh : 0;
+        if (n._stag) bw = Math.max(d, bw / 2);
+        const sx = R * EX * Math.abs(Math.sin(n.ang)), sy = R * EY * Math.abs(Math.cos(n.ang));
+        const arc = Math.min(sx > 1e-6 ? bw / sx : Infinity, sy > 1e-6 ? bh / sy : Infinity);
+        return isFinite(arc) ? arc : SPAN(n) / R;
+    };
     const NEED = n => {
-        const own = SPAN(n) / RING(n.depth);
+        const own = ownArc(n);
         if (n.minor && n.type === "project") {
             itemsOf(n).forEach(NEED);
             return n._need = own;
         }
-        const kids = itemsOf(n).reduce((s, q) => s + NEED(q), 0);
-        return n._need = Math.max(own, kids);
+        let open = 0;
+        itemsOf(n).forEach(q => {
+            const k = NEED(q);
+            if (!(q.minor && q.type !== "project")) open += k; else q._need = 0;
+        });
+        return n._need = Math.max(own, open);
     };
-    TOP.forEach(NEED);
     const split = (items, span) => {
         const N = items.reduce((s, q) => s + q._need, 0) || 1, Wt = items.reduce((s, q) => s + weightOf(q), 0) || 1;
         return span >= N ? items.map(q => q._need + (span - N) * weightOf(q) / Wt) : items.map(q => q._need * span / N);
     };
-    const share = split(TOP, Math.PI * 2), tot = Math.PI * 2;
-    const big = share.indexOf(Math.max(...share));
-    let before = 0;
-    for (let i = 0; i < big; i++) before += share[i];
-    const centre = 0;
-    let a = centre - (before + share[big] / 2) / tot * Math.PI * 2;
+    const tot = Math.PI * 2;
+    let share = [], a = 0, a00 = 0;
+    const RSMAX = Math.max(1, Math.min(3, Math.min(A.w, A.h) / (2 * RING(2) / RS * 1.25 * .85)));
+    const plan = () => {
+        RS = 1;
+        for (let i = 0; i < 10; i++) {
+            TOP.forEach(NEED);
+            const N = TOP.reduce((s, q) => s + q._need, 0);
+            if (N <= tot * .98 || RS >= RSMAX) break;
+            RS = Math.min(RSMAX, RS * N / (tot * .96));
+        }
+        dotsOnly = false;
+        if (TOP.reduce((s, q) => s + q._need, 0) > tot * .98) {
+            dotsOnly = true;
+            for (let i = 0; i < 10; i++) {
+                TOP.forEach(NEED);
+                const N = TOP.reduce((s, q) => s + q._need, 0);
+                if (N <= tot * .98 || RS >= 3) break;
+                RS = Math.min(3, Math.max(RS, RS * N / (tot * .96)));
+            }
+        }
+        share = split(TOP, tot);
+        const big = share.indexOf(Math.max(...share));
+        let before = 0;
+        for (let i = 0; i < big; i++) before += share[i];
+        a00 = a = 0 - (before + share[big] / 2) / tot * Math.PI * 2;
+    };
     const put = (n, ang, R) => {
         n.ang = ang;
         n.hx = Math.cos(ang) * R * EX;
         n.hy = Math.sin(ang) * R * EY;
     };
     let narrowRun = 0;
+    let stagN = {};
     const place = (n, a0, a1, dr = 0) => {
+        if (n._stag && n.layout !== "chain" && !(byId[n.up] && byId[n.up].layout === "chain")) {
+            const c = stagN[n.depth] = (stagN[n.depth] || 0) + 1;
+            if (!(c % 2)) dr += n._stag;
+        } else if (n.depth >= 2) stagN[n.depth] = 0;
         let R = RING(n.depth) + dr;
         if (n.depth === 1 && !dr) {
             if (a1 - a0 < .42) {
@@ -1401,10 +1501,10 @@ function layoutHomes() {
             put(q, (b0 + b1) / 2, RING(n.depth + 1) + dr + (q.minor && mi++ % 2 ? MINOR_STAGGER : 0));
         });
     };
-    const a00 = a;
     const all = () => {
         a = a00;
         narrowRun = 0;
+        stagN = {};
         if (chainOf(hub).length) return layItems(hub, TOP, -Math.PI * .8, Math.PI * 1.2, 0);
         TOP.forEach((n, i) => {
             const span = share[i] / tot * Math.PI * 2;
@@ -1413,8 +1513,13 @@ function layoutHomes() {
         });
     };
     EX = EY = 1;
+    RS = 1;
+    nodes.forEach(n => {
+        if (!isOverlay(n)) delete n.ang;
+    });
+    plan();
     all();
-    for (let pass = 0; pass < 4; pass++) {
+    for (let pass = 0; pass < 6; pass++) {
         let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
         nodes.forEach(n => {
             if (isOverlay(n) || n.minor || n.hx == null) return;
@@ -1427,6 +1532,7 @@ function layoutHomes() {
         const want = A.w / A.h / Math.max(.2, (x1 - x0) / Math.max(1, y1 - y0));
         EX = Math.min(1.6, Math.max(.4, EX * Math.sqrt(want)));
         EY = 1 / EX;
+        plan();
         all();
     }
     nodes.forEach(n => {
@@ -1449,7 +1555,7 @@ function unfolded() {
         hoverGroup = groupOf(hoverNode);
         hoverGroupT = now;
     }
-    if (hoverGroup && now - hoverGroupT < 700) E.add(hoverGroup);
+    if (hoverGroup && now - hoverGroupT < 700 && !CROWD.has(hoverGroup) && !CROWD_SUBS.has(hoverGroup)) E.add(hoverGroup);
     if (panelNode && byId[panelNode.id] === panelNode) E.add(groupOf(panelNode));
     if (LEAFMAP && byId[LEAF]) E.add(groupOf(byId[LEAF]));
     SEARCH.hits.forEach(n => {
@@ -1460,32 +1566,7 @@ function unfolded() {
 
 const showLabel = n => isOverlay(n) || !!n.lab;
 
-const LABEL_MAX = 30;
-
-const RUN_CODE = /(^|\s)(?:[TRVQH]\d{3,6}|P\d{1,2}|[A-Z])(?=\s|$)/g;
-
-function shortLabel(s) {
-    s = String(s || "").trim();
-    if (!s) return s;
-    let t = s;
-    const parts = s.replace(/\b(\d{1,2})\/(\d{1,2})(?:\/(\d{2,4}))?\b/g, "$1∕$2" + "$3").replace(/\s\/\s/g, " ∕ ").split("/").map(x => x.trim().replace(/\u2215/g, "/")).filter(Boolean);
-    if (parts.length >= 3) {
-        const step = (/^(\d+(?:\.\d+)?)\s/.exec(s) || [])[1];
-        const said = x => x.replace(/^\d+[\s.)-]*/, "").replace(RUN_CODE, " ").replace(/\s+/g, " ").trim();
-        let last = "";
-        for (let i = parts.length - 1; i >= 0 && !last; i--) {
-            const c = said(parts[i]);
-            if (c && !/^\d*$/.test(c) && !/^(BEFORE|AFTER|RUNS?|TRIES|TRY|OUT|OUTPUTS?)$/i.test(c)) last = c;
-        }
-        t = (step != null ? step + " " : "") + (last || parts[parts.length - 1]);
-    }
-    if (t.length > LABEL_MAX) {
-        const cut = t.slice(0, LABEL_MAX + 1);
-        const sp = cut.lastIndexOf(" ");
-        t = (sp > 12 ? cut.slice(0, sp) : t.slice(0, LABEL_MAX)).replace(/[\s,:;+·/-]+$/, "") + "…";
-    }
-    return t;
-}
+const shortLabel = s => window.nsShortLabel(s);
 
 let tipNode = null, tipAt = 0;
 
@@ -1501,8 +1582,6 @@ function txtOf(n) {
     }
     return fullShown(n) ? L : n.short;
 }
-
-window.nsShortLabel = shortLabel;
 
 let measureCtx = null;
 
@@ -1547,6 +1626,24 @@ function labRect(n, pos, x, y) {
             tx: x
         };
     }
+    if (pos === "a>" || pos === "b>" || pos === "a<" || pos === "b<") {
+        const B = labRect(n, pos[0], x, y), right = pos[1] === ">";
+        return right ? {
+            ...B,
+            pos: pos,
+            al: "left",
+            l: x - n.r,
+            r: x - n.r + w,
+            tx: x - n.r
+        } : {
+            ...B,
+            pos: pos,
+            al: "right",
+            l: x + n.r - w,
+            r: x + n.r,
+            tx: x + n.r
+        };
+    }
     if (pos === "R") return {
         pos: pos,
         al: "left",
@@ -1570,23 +1667,21 @@ function labRect(n, pos, x, y) {
 const hit = (a, b) => a.l < b.r && b.l < a.r && a.t < b.b && b.t < a.b;
 
 function sidesOf(n, x, y) {
-    if (n.type === "hub" || n.type === "project") return [ "b", "a", x >= 0 ? "R" : "L", x >= 0 ? "L" : "R" ];
+    const sideSub = n.type === "project" && n.sub && n.ang != null && Math.abs(Math.cos(n.ang)) > .42;
+    if (n.type === "hub" || n.type === "project" && !sideSub) return [ "b", "a", x >= 0 ? "R" : "L", x >= 0 ? "L" : "R" ];
     const c = Math.cos(n.ang || 0), s = Math.sin(n.ang || 0), out = c >= 0 ? "R" : "L", inn = c >= 0 ? "L" : "R";
     if (Math.abs(c) > .42) return [ out, s >= 0 ? "b" : "a", s >= 0 ? "a" : "b", inn ];
     return s >= 0 ? [ "b", out, inn, "a" ] : [ "a", out, inn, "b" ];
 }
 
 function capWidth(n) {
-    const on = agentsAt()[n.id] || [], a = on[0];
     let w = 0;
-    if (a && !PUBLIC) w = Math.min(CAPMAX, `${a.label}${a.now ? " · " + a.now : ""}`.length + (on.length > 1 ? 4 : 0)) * 6.1;
     if (n.live && DATA.location && DATA.location.place) w = Math.max(w, (16 + DATA.location.place.split(",")[0].length) * 5.2);
     return w;
 }
 
 function capLines(n) {
     let k = 0;
-    if (!PUBLIC && (agentsAt()[n.id] || []).length && !(STILL && n.type === "child")) k++;
     if (n.live && DATA.location && DATA.location.fresh && !STILL) k++;
     return k;
 }
@@ -1608,6 +1703,13 @@ function placeLabels(forced, home) {
         if (!home && n.sat) obst.push({
             ...n.sat,
             id: n.id
+        });
+        if (!home && herOn(n.id) && !(STILL && n.type === "child")) obst.push({
+            l: x - 32,
+            r: x + 32,
+            t: y - n.r - 30,
+            b: y - n.r - 12,
+            id: "her"
         });
     });
     if (!home) nodes.forEach(n => {
@@ -1635,7 +1737,7 @@ function placeLabels(forced, home) {
         const rect = side => {
             const R = labRect(n, side, x, y);
             if (!caps) return R;
-            if (side === "b") {
+            if (side[0] === "b") {
                 R.cap = {
                     l: Math.min(R.l, x - cw / 2),
                     r: Math.max(R.r, x + cw / 2),
@@ -1651,6 +1753,7 @@ function placeLabels(forced, home) {
             return R;
         };
         const sides = sidesOf(n, x, y);
+        for (const v of [ "a", "b" ]) if (sides.includes(v)) sides.push(v + ">", v + "<");
         if (caps) sides.sort((a, b) => (a === "b" ? -1 : 0) - (b === "b" ? -1 : 0));
         let best = null, bestA = 1e12;
         for (const side of sides) {
@@ -1662,7 +1765,7 @@ function placeLabels(forced, home) {
             }
             if (!A) break;
         }
-        if (bestA > 0 && !(t <= 3)) best = null;
+        if (bestA > 3 && !(t === -2 || tierOf(n, home) <= 1 || n.status === "needs-you")) best = null;
         if (best) {
             placed.push(best);
             if (best.cap) placed.push(best.cap);
@@ -1676,7 +1779,7 @@ async function loadData() {
     if (CLOUD) await Promise.race([ macKnown, new Promise(r => setTimeout(r, 3e3)) ]);
     try {
         const d = await (CLOUD ? fetchLive() : fetchMapData());
-        if (d) DATA = d;
+        if (d) DATA = foldHidden(d);
     } catch {}
     await Promise.race([ fetchHere(), new Promise(r => setTimeout(r, 1500)) ]);
     if (!PUBLIC) {
@@ -1898,12 +2001,22 @@ function step() {
 
 function fitAll() {
     if (!nodes.length) return;
+    const c = fitCam();
+    cam.k = c.k;
+    fitK = cam.k;
+    cam.x = c.x;
+    cam.y = c.y;
+}
+
+function fitCam() {
     let minX = 1e9, maxX = -1e9, minY = 1e9, maxY = -1e9;
+    const boxes = [];
     const grow = (l, r, t, b) => {
         minX = Math.min(minX, l);
         maxX = Math.max(maxX, r);
         minY = Math.min(minY, t);
         maxY = Math.max(maxY, b);
+        boxes.push([ l, r, t, b ]);
     };
     nodes.forEach(n => {
         if (isOverlay(n) || n.minor) return;
@@ -1916,12 +2029,48 @@ function fitAll() {
         const w = Math.max(n.r, txtOf(n).length * 3.1);
         grow(n.x - w, n.x + w, n.y - n.r, n.y + n.r + 16);
     });
-    const A = avail();
-    const kx = A.w / (maxX - minX), ky = A.h / (maxY - minY);
-    cam.k = Math.min(kx, ky, ROOT ? 1.5 : 2.4);
-    fitK = cam.k;
-    cam.x = -(minX + maxX) / 2 * cam.k - (A.rx || 0) / 2;
-    cam.y = -(minY + maxY) / 2 * cam.k + (A.top - A.bot) / 2;
+    const A = avail(), cap = ROOT ? 1.5 : 2.4;
+    const fit = (l, t, w, h) => {
+        const k = Math.min(w / (maxX - minX), h / (maxY - minY), cap);
+        return {
+            k: k,
+            x: l + w / 2 - W / 2 - (minX + maxX) / 2 * k,
+            y: t + h / 2 - H / 2 - (minY + maxY) / 2 * k
+        };
+    };
+    let c = fit(A.side, A.top, A.w, A.h);
+    const lg = document.querySelector(".legend"), cv = canvas.getBoundingClientRect();
+    const lr = lg && !saver && !STILL && !MINI && getComputedStyle(lg).display !== "none" ? lg.getBoundingClientRect() : null;
+    if (lr && lr.width > 0 && lr.height > 0) {
+        const L = {
+            l: lr.left - cv.left - 6,
+            r: lr.right - cv.left + 6,
+            t: lr.top - cv.top - 6,
+            b: lr.bottom - cv.top + 6
+        };
+        const under = q => boxes.some(([l, r, t, b]) => {
+            const sl = W / 2 + q.x + l * q.k, sr = W / 2 + q.x + r * q.k, st = H / 2 + q.y + t * q.k, sb = H / 2 + q.y + b * q.k;
+            return sl < L.r && sr > L.l && st < L.b && sb > L.t;
+        });
+        if (under(c)) {
+            const mx = (minX + maxX) / 2, my = (minY + maxY) / 2, cx0 = c.x + mx * c.k, cy0 = c.y + my * c.k, x1 = W - A.side - (A.rx || 0);
+            let best = null;
+            for (let sc = .98; sc >= .6 && !best; sc -= .02) {
+                const k = c.k * sc, l0 = W / 2 + cx0 + (minX - mx) * k, r0 = W / 2 + cx0 + (maxX - mx) * k, t0 = H / 2 + cy0 + (minY - my) * k;
+                const dxMax = x1 - r0, dyMax = t0 - A.top;
+                for (let dx = 0; dx <= dxMax && !best; dx += 6) for (let dy = 0; dy <= dyMax && !best; dy += 6) {
+                    const q = {
+                        k: k,
+                        x: cx0 - mx * k + dx,
+                        y: cy0 - my * k - dy
+                    };
+                    if (l0 + dx >= A.side - 1 && !under(q)) best = q;
+                }
+            }
+            if (best) c = best;
+        }
+    }
+    return c;
 }
 
 const STILL = new URLSearchParams(location.search).get("still") === "1";
@@ -2147,8 +2296,76 @@ function satellites(n) {
         return;
     }
     const folded = all.filter(k => !k.doneOld), old = STILL || isMobile() && !ROOT ? 0 : all.length - folded.length;
-    const side = (n.hx || 0) >= 0 ? 1 : -1, c0 = side > 0 ? .3 : Math.PI - .3, R = n.r + 5.5, shown = Math.min(folded.length, 6);
-    const tx = n.x + side * (R + 5), ty = n.y + Math.sin(.3) * R;
+    const R = n.r + 5.5, shown = Math.min(folded.length, 6), out = (n.hx || 0) >= 0 ? 1 : -1, w0 = old ? 64 : 14, two = old && folded.length ? 12 : 0;
+    const spot = (side, up, far) => {
+        const tx = far ? n.x + side * 6 : n.x + side * (R + 5), ty = far ? up ? n.y - R - 10 - two : n.y + R + 10 : up ? n.y - Math.sin(.3) * R - two : n.y + Math.sin(.3) * R;
+        return {
+            side: side,
+            up: up,
+            far: !!far,
+            tx: tx,
+            ty: ty,
+            box: {
+                l: side > 0 ? tx : tx - w0,
+                r: side > 0 ? tx + w0 : tx,
+                t: ty - 6,
+                b: ty + two + 6
+            }
+        };
+    };
+    const ov = (a, b) => Math.max(0, Math.min(a.r, b.r) - Math.max(a.l, b.l)) * Math.max(0, Math.min(a.b, b.b) - Math.max(a.t, b.t));
+    const cost = (S, tight) => {
+        let A = 0;
+        const mD = tight ? 3 : 16, mS = tight ? 2 : 10;
+        for (const q of nodes) {
+            if (isOverlay(q) || vaOf(q) < .5) continue;
+            if (q !== n) {
+                const m = q.r + mD;
+                A += ov(S.box, {
+                    l: q.x - m,
+                    r: q.x + m,
+                    t: q.y - m,
+                    b: q.y + m
+                });
+                if (q.sat && !q.satMute) A += 2 * ov(S.box, {
+                    l: q.sat.l - mS,
+                    r: q.sat.r + mS,
+                    t: q.sat.t - mS,
+                    b: q.sat.b + mS
+                });
+            }
+            const L = q.lab;
+            if (L && q.lw) {
+                const X = q.x + L.dx, l = L.al === "left" ? X : L.al === "right" ? X - q.lw : X - q.lw / 2, h = fontPx(q) * 1.18;
+                A += 2 * ov(S.box, {
+                    l: l,
+                    r: l + q.lw,
+                    t: q.y + L.dy,
+                    b: q.y + L.dy + h
+                });
+            }
+        }
+        return A;
+    };
+    const cands = [ spot(out, false), spot(out, true), spot(-out, false), spot(-out, true), spot(out, false, true), spot(out, true, true) ];
+    let pick = cands[0], pc = cost(pick);
+    for (const c of cands.slice(1)) {
+        const k = cost(c);
+        if (k < pc - .5) {
+            pick = c;
+            pc = k;
+        }
+    }
+    const prev = n.satAt && cands.find(c => c.side === n.satAt.side && c.up === n.satAt.up && c.far === n.satAt.far);
+    if (prev && prev !== pick && cost(prev) <= pc + 4) pick = prev;
+    n.satAt = {
+        side: pick.side,
+        up: pick.up,
+        far: pick.far
+    };
+    const mute = cost(pick, true) > .5 && !(hoverNode && groupOf(hoverNode) === n.id);
+    n.satMute = mute;
+    const side = pick.side, c0 = side > 0 ? pick.up ? -.3 : .3 : Math.PI + (pick.up ? .3 : -.3), tx = pick.tx, ty = pick.ty;
     ctx.font = "500 9px JetBrains Mono, monospace";
     ctx.textBaseline = "middle";
     ctx.textAlign = side > 0 ? "left" : "right";
@@ -2162,9 +2379,9 @@ function satellites(n) {
             ctx.fill();
         }
         ctx.fillStyle = "#8C8C8C";
-        ctx.fillText(String(folded.length), tx, ty);
+        if (!mute) ctx.fillText(String(folded.length), tx, ty);
     }
-    if (old) {
+    if (old && !mute) {
         const dy = folded.length ? ty + 12 : ty, cx = tx + side * 3.5;
         ctx.save();
         ctx.strokeStyle = DONE_C;
@@ -2180,12 +2397,10 @@ function satellites(n) {
         ctx.fillStyle = DONE_C;
         ctx.fillText(`${all.every(k => !k.doneOld || k.merged) ? "merged" : "done"} · ${old}`, tx + side * 10, dy);
     }
-    const w = old ? 64 : 14;
     n.sat = {
-        l: side > 0 ? n.x + n.r : tx - w,
-        r: side > 0 ? tx + w : n.x - n.r,
-        t: n.y - 4,
-        b: n.y + R + 4 + (old && folded.length ? 12 : 0)
+        ...pick.box,
+        l: Math.min(pick.box.l, side > 0 ? n.x + n.r : pick.box.l),
+        r: Math.max(pick.box.r, side > 0 ? pick.box.r : n.x - n.r)
     };
 }
 
@@ -2458,7 +2673,7 @@ function draw() {
     });
 }
 
-const underY = n => n.lab && n.lab.pos === "b" ? n.y + n.lab.dy + fontPx(n) * 1.18 + 1 : n.y + n.r + 6;
+const underY = n => n.lab && n.lab.pos[0] === "b" ? n.y + n.lab.dy + fontPx(n) * 1.18 + 1 : n.y + n.r + 6;
 
 let AT = {}, atSig = "", atT = 0;
 
@@ -2511,8 +2726,6 @@ setInterval(() => {
 
 window.agentsOn = id => agentsAt()[id] || [];
 
-const CAPMAX = 44;
-
 const herOn = id => PUBLIC ? !!(DATA.activity && DATA.activity.her || {})[id] : (DATA.herAt || []).includes(id);
 
 window.herOn = herOn;
@@ -2557,22 +2770,28 @@ function agentCaption(n, t) {
     ctx.beginPath();
     ctx.arc(n.x, n.y, R, 0, 7);
     ctx.stroke();
-    if (PUBLIC) {
-        ctx.restore();
-        return;
+    for (let i = 1; i < Math.min(on.length, 4); i++) {
+        const a0 = t * 2.2 + 1.4 + i * .5;
+        ctx.lineWidth = 2.4;
+        ctx.strokeStyle = "#000";
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, R, a0, a0 + .18);
+        ctx.stroke();
     }
-    const a = on[0], txt = `${a.label}${a.now ? " · " + a.now : ""}${on.length > 1 ? `  +${on.length - 1}` : ""}`;
-    const cut = txt.length > CAPMAX ? txt.slice(0, CAPMAX - 1) + "…" : txt;
-    ctx.font = "500 10px JetBrains Mono, monospace";
-    ctx.textAlign = "center";
-    ctx.textBaseline = "top";
-    const y = underY(n);
-    ctx.strokeStyle = "rgba(255,255,255,0.92)";
-    ctx.lineWidth = 3;
-    ctx.lineJoin = "round";
-    ctx.strokeText(cut, n.x, y);
-    ctx.fillStyle = "#000";
-    ctx.fillText(cut, n.x, y);
+    if (n === hoverNode && !PUBLIC) {
+        const a = on[0], txt = `${a.label}${a.now ? " · " + a.now : ""}${on.length > 1 ? `  +${on.length - 1}` : ""}`;
+        const cut = txt.length > 44 ? txt.slice(0, 43) + "…" : txt;
+        ctx.font = "500 10px JetBrains Mono, monospace";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "top";
+        const y = underY(n);
+        ctx.strokeStyle = "rgba(255,255,255,0.92)";
+        ctx.lineWidth = 3;
+        ctx.lineJoin = "round";
+        ctx.strokeText(cut, n.x, y);
+        ctx.fillStyle = "#000";
+        ctx.fillText(cut, n.x, y);
+    }
     ctx.restore();
 }
 
@@ -4296,6 +4515,7 @@ async function fetchLive() {
 }
 
 function applyMap(d, hinted) {
+    d = foldHidden(d);
     const before = DATA === FALLBACK ? null : dotSigs(DATA), after = dotSigs(d);
     const pos = {};
     nodes.forEach(n => pos[n.id] = {

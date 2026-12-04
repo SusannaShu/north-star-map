@@ -2,10 +2,10 @@
     const PUBLIC_FIELDS = [ "why", "caption", "image", "images", "case", "cases", "embed", "embedCaption", "docs", "refs", "paper", "goalStory" ];
     const OVERRIDABLE = [ "label", "statusLine", ...PUBLIC_FIELDS ];
     const BAD_HREF = /^(?:mailto:|file:|https?:\/\/(?:localhost|127\.|0\.0\.0\.0|10\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.|100\.(?:6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.|[^/]*\.ts\.net|[^/]*\.local\b|mail\.google\.|docs\.google\.|drive\.google\.|calendar\.google\.))/i;
-    const okHref = h => typeof h === "string" && h.length > 0 && !BAD_HREF.test(h) && !/^javascript:/i.test(h) && (!/^\/(?!\/)/.test(h) || okAsset(h));
+    const okHref = h => typeof h === "string" && h.length > 0 && !BAD_HREF.test(h) && (/^\/(?!\/)/.test(h) ? okAsset(h) : /^https?:\/\/[^/]/i.test(h));
     const okAsset = s => typeof s === "string" && /^\/(img|js)\/[\w.\-\/]+$|^\/[\w.\-]+\.(html|pdf|jpg|png|svg)(\?[\w=&.\-]*)?$/.test(s);
     const strip = x => String(x == null ? "" : x).replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
-    const isPub = n => !!n && n.visibility === "public";
+    const isPub = n => !!n && n.visibility === "public" && !n.hide;
     const REPO_URL = /^https:\/\/github\.com\/[\w.-]+\/([\w.-]+)(\/[^\s"<>]*)?$/;
     function nsPublicRepos(list, now) {
         if (!Array.isArray(list) || !list.length) return undefined;
@@ -169,7 +169,7 @@
     }
     root.nsPublicWhy = pubWhy;
     const BASE_FIELDS = [ "why", "goalStory" ];
-    const PRIVATE_RES = [ [ "money", /\$\s?\d|\b\d+\s?(?:usd|dollars?)\b|\b(?:fees?|paid|payments?|invoices?|salary|rent|refunds?|bank|taxes|tax return|price[sd]? at)\b/i ], [ "deadline", /\bdeadlines?\b|\bdue (?:by|on)\b|\bby \d{1,2}\/\d{1,2}\b/i ], [ "booking", /\b(?:booked|bookings?|tickets?|reservations?|rsvp)\b/i ], [ "time of day", /\b\d{1,2}(?::\d\d)?\s?(?:am|pm)\b/i ], [ "application", /\b(?:apply(?:ing)? to|applied to|applications? (?:fee|portal|deadline|to|for)|admissions?|phd|recommenders?|recommendation letters?|statements? of (?:objectives|purpose)|personal statement|soo)\b|mit-cmu|cmu-apply|-apply\b/i ], [ "health", /\b(?:doctors?|therap(?:y|ist)|medications?|diagnos\w*|symptoms?|clinic|prescriptions?|injur(?:y|ies|ed)|hsv|herpes|pregnan\w*|dentist|ob-?gyn|menstrua\w*|luteal|follicular|ovulat\w*|fertil\w*|flow days|her (?:period|cycle)|period (?:prediction|tracking|days?)|apple health|sleep scores?|hrv|resting heart rate)\b/i ], [ "message", /\bher (?:words|ask|asks|decision|rule|location|home|address|phone|mom|dad|mother|father)\b|\b(?:texted|wrote back|whatsapp|imessage)\b|\bD\d{3,}\b/i ], [ "local address", /\blocalhost\b|127\.0\.0\.1|\b100\.(?:6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.\d+\.\d+|\b192\.168\./i ] ];
+    const PRIVATE_RES = [ [ "money", /\$\s?\d|\b\d+\s?(?:usd|dollars?)\b|\b(?:fees?|paid|payments?|invoices?|salary|rent|refunds?|bank|taxes|tax return|price[sd]? at)\b/i ], [ "deadline", /\bdeadlines?\b|\bdue (?:by|on)\b|\bby \d{1,2}\/\d{1,2}\b/i ], [ "booking", /\b(?:booked|bookings?|tickets?|reservations?|rsvp)\b/i ], [ "time of day", /\b\d{1,2}(?::\d\d)?\s?(?:am|pm)\b/i ], [ "application", /\b(?:apply(?:ing)? to|applied to|applications? (?:fee|portal|deadline|to|for)|admissions?|phd|recommenders?|recommendation letters?|statements? of (?:objectives|purpose)|personal statement|soo)\b|mit-cmu|cmu-apply|-apply\b/i ], [ "health", /\b(?:doctors?|therap(?:y|ist)|medications?|diagnos\w*|symptoms?|clinic|prescriptions?|injur(?:y|ies|ed)|hsv|herpes|pregnan\w*|dentist|ob-?gyn|menstrua\w*|luteal|follicular|ovulat\w*|fertil\w*|flow days|her (?:period|cycle)|period (?:prediction|tracking|days?|cramps?|pain)|pms|cramps|spotting|bleeding (?:expected|days?|heavy|light)|cycle days?|apple health|sleep scores?|hrv|resting heart rate)\b/i ], [ "message", /\bher (?:words|ask|asks|decision|rule|location|home|address|phone|mom|dad|mother|father)\b|\b(?:texted|wrote back|whatsapp|imessage)\b|\bD\d{3,}\b/i ], [ "local address", /\blocalhost\b|127\.0\.0\.1|\b100\.(?:6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.\d+\.\d+|\b192\.168\./i ] ];
     function nsPrivateHit(text) {
         const x = String(text == null ? "" : text);
         for (const [k, re] of PRIVATE_RES) if (re.test(x)) return k;
