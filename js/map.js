@@ -3755,7 +3755,7 @@ function renderPublicChrome() {
     if (lg) lg.hidden = true;
 }
 
-let AGENT_ROWS = null, AGENT_ROWS_AT = 0;
+let AGENT_ROWS = null, AGENT_ROWS_AT = 0, FLEET = null;
 
 async function loadAgentRows() {
     if (AGENT_ROWS && Date.now() - AGENT_ROWS_AT < 8e3) return AGENT_ROWS;
@@ -3766,6 +3766,7 @@ async function loadAgentRows() {
         if (r.ok) {
             const j = await r.json();
             const g = (j.board?.groups || []).find(x => x.key === "working");
+            FLEET = j.fleet || null;
             if (g) {
                 AGENT_ROWS = herWorkingRows(g.rows);
                 AGENT_ROWS_AT = Date.now();
@@ -3812,7 +3813,8 @@ function openAgentsPanel() {
         pStatus.classList.remove("on-demand");
         document.getElementById("pStatus").innerHTML = `<span class="dot"></span><span>${n ? `${n} working` : "none working"}${B.sessions.length ? ` · ${B.tasks.length} task${B.tasks.length === 1 ? "" : "s"}, ${B.sessions.length} session${B.sessions.length === 1 ? "" : "s"}` : ""}</span>`;
         const row = (x, k) => `<div class="agent-row" style="cursor:pointer" onclick="jumpToWorker('${esc(x.id)}')">\n      <div class="agent-top"><b>${esc(x.title || x.id || "agent")}</b><span class="agent-kind">${esc(k)}${x.machine ? " · " + esc(x.machine) : ""}${x.state && x.state !== "working" ? " · " + esc(x.state) : ""}${x.elapsedSeconds != null ? ` · ${mins(x.elapsedSeconds)}` : ""}</span></div>\n      <div class="agent-now">${esc(x.line || "working")}</div></div>`;
-        document.getElementById("pBody").innerHTML = n ? B.tasks.map(x => row(x, "task")).join("") + (B.sessions.length ? `<div class="ud-sec"><div class="ud-h">CLAUDE SESSIONS NO TASK OWNS</div><div class="agent-now">Your own Claude Code chats and owner sessions; counted in the number, not started by Mittens.</div>${B.sessions.map(x => row(x, "session")).join("")}</div>` : "") : '<div class="agent-empty">Nothing is running right now.</div>';
+        const fl = window.NSFleet ? NSFleet.html(FLEET) : "";
+        document.getElementById("pBody").innerHTML = fl + (n ? B.tasks.map(x => row(x, "task")).join("") + (B.sessions.length ? `<div class="ud-sec"><div class="ud-h">CLAUDE SESSIONS NO TASK OWNS</div><div class="agent-now">Your own Claude Code chats and owner sessions; counted in the number, not started by Mittens.</div>${B.sessions.map(x => row(x, "session")).join("")}</div>` : "") : '<div class="agent-empty">Nothing is running right now.</div>');
     } else {
         pStatus.classList.remove("on-demand");
         document.getElementById("pStatus").innerHTML = `<span class="dot"></span><span>${w.length ? w.length + " running" : "none running"}</span>`;
@@ -3825,6 +3827,8 @@ function openAgentsPanel() {
 }
 
 window.openAgentsPanel = openAgentsPanel;
+
+let PUB_FLEET = null;
 
 function openPublicAgentsPanel() {
     const a = DATA.activity || {}, w = a.workers || [];
@@ -3895,7 +3899,28 @@ function openPublicAgentsPanel() {
             renderPublicChrome();
         } catch {}
     };
-    document.getElementById("pBody").innerHTML = (talk ? `<div class="agent-row agent-talk"><div class="agent-top"><b>${esc(talk)}</b></div></div>` : "") + (order.length ? order.map(row).join("") + '<div class="agent-empty" style="margin-top:14px">Tap a project to see it on the map. Kinds of work only; private projects stay private.</div>' : '<div class="agent-empty">Nothing is running right now.</div>');
+    const pf = a.fleet || (PUB_FLEET && Date.now() - PUB_FLEET.t < 12e4 ? PUB_FLEET.f : null);
+    if (!a.fleet && /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && (!PUB_FLEET || Date.now() - PUB_FLEET.t > 6e4)) {
+        PUB_FLEET = {
+            t: Date.now(),
+            f: pf
+        };
+        fetch(`http://${location.hostname}:4432/activity?m=${Math.floor(Date.now() / 6e4)}`, {
+            cache: "no-store"
+        }).then(r => r.ok ? r.json() : null).then(j => {
+            if (j && j.fleet && j.at && Date.now() - Date.parse(j.at) < 6e5) {
+                PUB_FLEET = {
+                    t: Date.now(),
+                    f: j.fleet
+                };
+                if (panelNode && panelNode.id === "__agents" && panel.classList.contains("open")) openPublicAgentsPanel();
+            }
+        }).catch(() => {});
+    }
+    const fl = window.NSFleet && pf ? NSFleet.html(pf, {
+        public: true
+    }) : "";
+    document.getElementById("pBody").innerHTML = fl + (talk ? `<div class="agent-row agent-talk"><div class="agent-top"><b>${esc(talk)}</b></div></div>` : "") + (order.length ? order.map(row).join("") + '<div class="agent-empty" style="margin-top:14px">Tap a project to see it on the map. Kinds of work only; private projects stay private.</div>' : '<div class="agent-empty">Nothing is running right now.</div>');
 }
 
 window.jumpToWorker = wid => {

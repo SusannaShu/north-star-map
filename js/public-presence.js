@@ -43,7 +43,8 @@
             devices: Array.isArray(j.devices) ? [ ...new Set(j.devices.filter(d => d in TYPES)) ].slice(0, 12) : talk === "on" && j.device === "glasses" ? [ "glasses" ] : [],
             seen: talk === "off" && SEEN.includes(j.seen) ? j.seen : null,
             working: n99(j.working),
-            waiting: n99(j.waiting)
+            waiting: n99(j.waiting),
+            stale: j.stale === true
         };
     };
     const ICON = {
@@ -84,7 +85,12 @@
         if (old) old.remove();
         const live = p && (p.at == null || Date.now() - p.at < FRESH);
         let t = null;
-        if (live) {
+        if (p && (!live || p.stale)) t = {
+            on: false,
+            short: "Unknown",
+            title: "Mittens status unknown: no fresh update from the home Mac",
+            icons: ""
+        }; else if (live) {
             const on = p.talk === "on";
             const here = !on && p.devices.length ? "Susanna is on her " + both(p.devices.map(d => TYPES[d])) : "";
             const words = here || (on ? "Susanna is with Mittens" : "Mittens idle");

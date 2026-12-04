@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-04T00:11:45.492Z",
+ "generatedAt": "2026-12-04T01:42:24.070Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -1534,7 +1534,7 @@
   {
    "id": "mittens",
    "label": "MITTENS",
-   "status": "idle",
+   "status": "working",
    "why": "All my bots, digital and physical: an assistant that talks, wearables that see and hear, and a soft robot that holds.",
    "statusLine": "active · in use",
    "caption": "All my bots, digital and physical:",
@@ -1580,7 +1580,7 @@
       },
       {
        "t": "2026-11-30",
-       "v": 2
+       "v": 4
       }
      ],
      "partial": "2026-11-30",
@@ -1611,7 +1611,7 @@
         17,
         4,
         1,
-        0
+        1
        ]
       },
       {
@@ -1653,7 +1653,7 @@
         14,
         4,
         3,
-        0
+        1
        ]
       }
      ]
@@ -1701,18 +1701,6 @@
      },
      {
       "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
       "v": "helped"
      },
      {
@@ -1977,6 +1965,18 @@
      },
      {
       "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
       "v": "unmeasured"
      }
     ],
@@ -3624,7 +3624,7 @@
   {
    "id": "mittens-digital",
    "label": "APP & DEVICES",
-   "status": "idle",
+   "status": "working",
    "why": "The digital half of Mittens: the assistant on the phone and Mac, the agents that act, and Talk -- the voice I think out loud to.",
    "statusLine": "active",
    "caption": "The digital half of Mittens:",
@@ -7498,6 +7498,53 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "ns-talk-live-stt",
+   "label": "LIVE TRANSCRIPTION",
+   "status": "idle",
+   "why": "Showing my words live as I speak in Talk, with a cleaner sense of when I finish talking.",
+   "statusLine": "plan · picking a service",
+   "caption": "Showing my words live as I speak in Talk, with a cleaner sense of when I finish talking.",
+   "stage": "plan",
+   "planned": true,
+   "embed": "pages/ns-talk-live-stt.html",
+   "visibility": "public",
+   "parent": "ns-talk",
+   "parked": false,
+   "children": [
+    {
+     "id": "sichuanese-dialect-transcription",
+     "label": "DIALECT TRANSCRIPTION",
+     "status": "done",
+     "why": "I am working on live transcription that can follow a regional dialect, not only the standard language.",
+     "statusLine": "in progress",
+     "caption": "I am working on live transcription that can follow a regional dialect, not only the standard language.",
+     "stage": "active",
+     "embed": "pages/sichuanese-dialect-transcription.html",
+     "visibility": "public",
+     "links": [
+      "ns-talk-live-stt"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "live-transcription",
+     "label": "LIVE TRANSCRIPTION",
+     "status": "idle",
+     "why": "This is the working thread for turning speech into text as it happens.",
+     "statusLine": "in progress",
+     "caption": "This is the working thread for turning speech into text as it happens.",
+     "stage": "active",
+     "embed": "pages/live-transcription.html",
+     "visibility": "public",
+     "links": [
+      "ns-talk-live-stt"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "go-anywhere",
    "label": "GO ANYWHERE",
    "status": "idle",
@@ -7549,53 +7596,6 @@
      "stage": "active",
      "embed": "pages/feature-date-day-mode.html",
      "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "ns-talk-live-stt",
-   "label": "LIVE TRANSCRIPTION",
-   "status": "idle",
-   "why": "Showing my words live as I speak in Talk, with a cleaner sense of when I finish talking.",
-   "statusLine": "plan · picking a service",
-   "caption": "Showing my words live as I speak in Talk, with a cleaner sense of when I finish talking.",
-   "stage": "plan",
-   "planned": true,
-   "embed": "pages/ns-talk-live-stt.html",
-   "visibility": "public",
-   "parent": "ns-talk",
-   "parked": false,
-   "children": [
-    {
-     "id": "sichuanese-dialect-transcription",
-     "label": "DIALECT TRANSCRIPTION",
-     "status": "done",
-     "why": "I am working on live transcription that can follow a regional dialect, not only the standard language.",
-     "statusLine": "in progress",
-     "caption": "I am working on live transcription that can follow a regional dialect, not only the standard language.",
-     "stage": "active",
-     "embed": "pages/sichuanese-dialect-transcription.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk-live-stt"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "live-transcription",
-     "label": "LIVE TRANSCRIPTION",
-     "status": "idle",
-     "why": "This is the working thread for turning speech into text as it happens.",
-     "statusLine": "in progress",
-     "caption": "This is the working thread for turning speech into text as it happens.",
-     "stage": "active",
-     "embed": "pages/live-transcription.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk-live-stt"
-     ],
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -10609,6 +10609,10 @@
      {
       "d": "2026-11-17",
       "v": "no effect"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
      }
     ],
     "stage": null
@@ -14682,6 +14686,21 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "feature-band-gesture-talk",
+   "label": "BAND GESTURE TALK",
+   "status": "dormant",
+   "why": "I want simple wrist gestures that reach my assistant when I can't talk out loud or reach my phone.",
+   "statusLine": "designing gestures",
+   "caption": "I want simple wrist gestures that reach my assistant when I can't talk out loud or reach my phone.",
+   "stage": "active",
+   "embed": "pages/feature-band-gesture-talk.html",
+   "visibility": "public",
+   "parent": "mittens-hw",
+   "parked": true,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "susu-closet",
    "label": "SUSU CLOSET",
    "status": "idle",
@@ -15022,20 +15041,7 @@
    },
    "parent": "mittens",
    "parked": false,
-   "children": [
-    {
-     "id": "feature-band-gesture-talk",
-     "label": "BAND GESTURE TALK",
-     "status": "idle",
-     "why": "I want simple wrist gestures that reach my assistant when I can't talk out loud or reach my phone.",
-     "statusLine": "designing gestures",
-     "caption": "I want simple wrist gestures that reach my assistant when I can't talk out loud or reach my phone.",
-     "stage": "active",
-     "embed": "pages/feature-band-gesture-talk.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -15206,94 +15212,6 @@
      },
      {
       "d": "2026-12-03",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
       "v": "unmeasured"
      },
      {
@@ -15430,6 +15348,94 @@
      },
      {
       "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
       "v": "unmeasured"
      },
      {

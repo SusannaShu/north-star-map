@@ -18,6 +18,10 @@
   // the only titles a worker row may carry (same list as loop/public-snapshot/worker-titles.mjs)
   const TITLES = ['Building a feature', 'Fixing a bug', 'Research', 'Planning', 'Design', 'Writing', 'Admin', 'Maintenance', 'Testing', 'Routine check', 'Working on a task'];
   const STATUSES = ['working', 'waiting', 'queued'];
+  const MAC = /^(Home Mac|Laptop|Mac [2-9])$/, TYPES = ['iphone', 'ipad', 'phone', 'glasses', 'pendant', 'ring', 'device', 'laptop', 'mac-mini'];
+  const DSTATES = ['in use', 'worn', 'on', 'idle', 'locked', 'off', 'away', 'not connected', 'no live signal yet', 'unknown'];
+  const fleetClean = f => !f || typeof f !== 'object' ? null : { machines: (Array.isArray(f.machines) ? f.machines : []).filter(m => m && MAC.test(m.label)).slice(0, 9).map(m => ({ label: m.label, agents: n99(m.agents) || 0, up: m.up === true ? true : m.up === false ? false : null })),
+    devices: (Array.isArray(f.devices) ? f.devices : []).filter(d => d && TYPES.includes(d.type) && DSTATES.includes(d.state)).slice(0, 12).map(d => ({ type: d.type, state: d.state, inUse: d.inUse === true })) };
   let last = null, lastAt = 0;
   async function activity() {
     if (Date.now() - lastAt < 60000) return last;
@@ -34,7 +38,9 @@
         workers: (Array.isArray(j.workers) ? j.workers : []).filter(w => w && TITLES.includes(w.title) && STATUSES.includes(w.status)
           && typeof w.area === 'string' && /^[A-Za-z0-9 &+]{1,32}$/.test(w.area)).slice(0, 30).map(w => ({ title: w.title, area: w.area, status: w.status })),
         // OUT OF USAGE (T590): a flag and the reset time in words, nothing else
-        paused: j.paused && typeof j.paused === 'object' ? { until: typeof j.paused.until === 'string' && /^[A-Za-z0-9 :]{1,32}$/.test(j.paused.until) ? j.paused.until : null } : null }; } } catch {}
+        paused: j.paused && typeof j.paused === 'object' ? { until: typeof j.paused.until === 'string' && /^[A-Za-z0-9 :]{1,32}$/.test(j.paused.until) ? j.paused.until : null } : null,
+        // THE FLEET (surfacing round 2): agents per Mac under generic labels, device types with fixed state words (loop/fleet.mjs publicClean)
+        fleet: fleetClean(j.fleet) }; } } catch {}
     return last;
   }
   window.nsLive = async function (map) {
@@ -53,7 +59,7 @@
     const n = Object.keys(at).length;
     // QUEUED (2026-10-15 9:19 pm, her yes): the same "N working · M queued" as her private map, plus the
     // public area labels the relay lets out ("Mittens", "Robot Skin") -- counts and labels only.
-    map.activity = { working: fresh && a.count != null ? Math.max(a.count, n) : n, queued: fresh ? a.queued || 0 : 0, waiting: fresh ? (a.waiting ?? a.asleep) || 0 : 0, asleep: fresh ? a.asleep || 0 : 0, workers: fresh ? a.workers : [],
+    map.activity = { working: fresh && a.count != null ? Math.max(a.count, n) : n, queued: fresh ? a.queued || 0 : 0, waiting: fresh ? (a.waiting ?? a.asleep) || 0 : 0, asleep: fresh ? a.asleep || 0 : 0, workers: fresh ? a.workers : [], fleet: fresh ? a.fleet || null : null,
       labels: fresh ? a.labels || [] : [], paused: fresh ? a.paused || null : null, at, her };
     return map;
   };
