@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-05T05:00:18.491Z",
+ "generatedAt": "2026-12-05T05:18:55.911Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -322,6 +322,10 @@
         },
         {
          "t": "2026-12-04",
+         "v": 43
+        },
+        {
+         "t": "2026-12-05",
          "v": 43
         }
        ]
@@ -676,6 +680,10 @@
       {
        "t": "2026-12-04",
        "v": 30
+      },
+      {
+       "t": "2026-12-05",
+       "v": 30
       }
      ]
     },
@@ -976,6 +984,10 @@
       },
       {
        "t": "2026-12-04",
+       "v": 37
+      },
+      {
+       "t": "2026-12-05",
        "v": 37
       }
      ]
@@ -1681,10 +1693,6 @@
      },
      {
       "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
       "v": "helped"
      },
      {
@@ -1989,6 +1997,10 @@
      },
      {
       "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
       "v": "unmeasured"
      }
     ],
@@ -2133,6 +2145,10 @@
       },
       {
        "t": "2026-12-04",
+       "v": 25
+      },
+      {
+       "t": "2026-12-05",
        "v": 25
       }
      ]
@@ -2770,6 +2786,10 @@
       {
        "t": "2026-12-04",
        "v": 50
+      },
+      {
+       "t": "2026-12-05",
+       "v": 50
       }
      ]
     },
@@ -2948,6 +2968,10 @@
       },
       {
        "t": "2026-12-04",
+       "v": 37
+      },
+      {
+       "t": "2026-12-05",
        "v": 37
       }
      ]
@@ -3526,6 +3550,10 @@
       },
       {
        "t": "2026-12-04",
+       "v": 56
+      },
+      {
+       "t": "2026-12-05",
        "v": 56
       }
      ]
@@ -4702,10 +4730,6 @@
     "tries": [
      {
       "d": "2026-11-20",
-      "v": "hurt"
-     },
-     {
-      "d": "2026-11-20",
       "v": "helped"
      },
      {
@@ -5019,6 +5043,10 @@
      {
       "d": "2026-12-05",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -5063,7 +5091,7 @@
     {
      "id": "brain-architecture",
      "label": "BRAIN ARCHITECTURE",
-     "status": "working",
+     "status": "idle",
      "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
      "statusLine": "reopened · being reworked",
      "caption": "Swap the model and nothing is lost:",
@@ -5204,10 +5232,6 @@
        },
        {
         "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
         "v": "helped"
        },
        {
@@ -5468,6 +5492,10 @@
        },
        {
         "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-05",
         "v": "unmeasured"
        },
        {
@@ -5603,6 +5631,10 @@
       },
       {
        "t": "2026-12-04",
+       "v": 46
+      },
+      {
+       "t": "2026-12-05",
        "v": 46
       }
      ]
@@ -6075,6 +6107,10 @@
         {
          "t": "2026-12-04",
          "v": 28
+        },
+        {
+         "t": "2026-12-05",
+         "v": 28
         }
        ]
       },
@@ -6282,6 +6318,10 @@
       },
       {
        "t": "2026-12-04",
+       "v": 44
+      },
+      {
+       "t": "2026-12-05",
        "v": 44
       }
      ]
@@ -6672,6 +6712,10 @@
       },
       {
        "t": "2026-12-04",
+       "v": 63
+      },
+      {
+       "t": "2026-12-05",
        "v": 63
       }
      ]
@@ -8256,6 +8300,10 @@
         {
          "t": "2026-12-04",
          "v": 8
+        },
+        {
+         "t": "2026-12-05",
+         "v": 8
         }
        ]
       },
@@ -8970,6 +9018,10 @@
       {
        "t": "2026-12-04",
        "v": 41
+      },
+      {
+       "t": "2026-12-05",
+       "v": 41
       }
      ]
     },
@@ -9571,6 +9623,10 @@
       },
       {
        "t": "2026-12-04",
+       "v": 61
+      },
+      {
+       "t": "2026-12-05",
        "v": 61
       }
      ]
@@ -10574,6 +10630,10 @@
       {
        "t": "2026-12-04",
        "v": 8
+      },
+      {
+       "t": "2026-12-05",
+       "v": 8
       }
      ]
     },
@@ -10994,7 +11054,7 @@
   {
    "id": "brain-context-flow",
    "label": "HOW CONTEXT FLOWS",
-   "status": "working",
+   "status": "idle",
    "why": "What each agent is given to work with, and how the newest true fact wins.",
    "statusLine": "done · context design in place",
    "caption": "What each agent is given to work with, and how the newest true fact wins.",
@@ -12138,6 +12198,10 @@
       },
       {
        "t": "2026-12-04",
+       "v": 48
+      },
+      {
+       "t": "2026-12-05",
        "v": 48
       }
      ]
@@ -14090,7 +14154,7 @@
   {
    "id": "one-clean-record",
    "label": "ONE CLEAN RECORD",
-   "status": "working",
+   "status": "idle",
    "why": "I want the system to keep one clean, trusted version of every record. Each record gets a type and a tag for where it came from, so a weaker source can't overwrite a stronger one.",
    "statusLine": "plan · design chosen",
    "caption": "I want the system to keep one clean, trusted version of every record.",
@@ -14477,6 +14541,10 @@
       },
       {
        "t": "2026-12-04",
+       "v": 6
+      },
+      {
+       "t": "2026-12-05",
        "v": 6
       }
      ]
