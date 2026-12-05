@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-05T01:31:14.763Z",
+ "generatedAt": "2026-12-05T05:00:18.491Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -322,7 +322,7 @@
         },
         {
          "t": "2026-12-04",
-         "v": 25
+         "v": 43
         }
        ]
       },
@@ -675,7 +675,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 15
+       "v": 30
       }
      ]
     },
@@ -820,7 +820,7 @@
        "label": "measured result",
        "points": [
         {
-         "t": "2026-12-04",
+         "t": "2026-12-05",
          "v": 0.068
         }
        ]
@@ -976,7 +976,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 21
+       "v": 37
       }
      ]
     },
@@ -1592,7 +1592,7 @@
       },
       {
        "t": "2026-11-30",
-       "v": 4
+       "v": 5
       }
      ],
      "partial": "2026-11-30",
@@ -1637,7 +1637,7 @@
         40,
         58,
         12,
-        2
+        3
        ]
       },
       {
@@ -2451,8 +2451,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
-       "v": 45
+       "t": "2026-12-05",
+       "v": 103
       }
      ]
     },
@@ -2602,8 +2602,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
-       "v": 39
+       "t": "2026-12-05",
+       "v": 37
       }
      ]
     },
@@ -2769,7 +2769,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 34
+       "v": 50
       }
      ]
     },
@@ -2948,7 +2948,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 17
+       "v": 37
       }
      ]
     },
@@ -3380,6 +3380,10 @@
      },
      {
       "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
       "v": "unmeasured"
      }
     ],
@@ -3984,7 +3988,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
+       "t": "2026-12-05",
        "v": 136
       }
      ]
@@ -4624,7 +4628,7 @@
   {
    "id": "northstar",
    "label": "NORTH STAR MAP",
-   "status": "idle",
+   "status": "working",
    "why": "The map itself: every project and every agent, what moved, and what is next. A visual map of a whole life's work, true daily.",
    "statusLine": "active · used every day",
    "caption": "The map itself:",
@@ -4696,10 +4700,6 @@
      "partial": "2026-12-03"
     },
     "tries": [
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-20",
       "v": "hurt"
@@ -5015,6 +5015,10 @@
      {
       "d": "2026-12-04",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -5059,7 +5063,7 @@
     {
      "id": "brain-architecture",
      "label": "BRAIN ARCHITECTURE",
-     "status": "idle",
+     "status": "working",
      "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
      "statusLine": "reopened · being reworked",
      "caption": "Swap the model and nothing is lost:",
@@ -5204,14 +5208,6 @@
        },
        {
         "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
         "v": "helped"
        },
        {
@@ -5472,6 +5468,14 @@
        },
        {
         "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-05",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-05",
         "v": "unmeasured"
        }
       ],
@@ -5599,7 +5603,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 26
+       "v": 46
       }
      ]
     },
@@ -5778,7 +5782,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
+       "t": "2026-12-05",
        "v": 0
       }
      ]
@@ -5946,8 +5950,8 @@
        "label": "measured result",
        "points": [
         {
-         "t": "2026-12-04",
-         "v": 183
+         "t": "2026-12-05",
+         "v": 100
         }
        ]
       },
@@ -6070,7 +6074,7 @@
         },
         {
          "t": "2026-12-04",
-         "v": 10
+         "v": 28
         }
        ]
       },
@@ -6278,7 +6282,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 46
+       "v": 44
       }
      ]
     },
@@ -7646,7 +7650,7 @@
        "label": "measured result",
        "points": [
         {
-         "t": "2026-12-04",
+         "t": "2026-12-05",
          "v": 0
         }
        ]
@@ -7706,8 +7710,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
-       "v": 0
+       "t": "2026-12-05",
+       "v": 10
       }
      ]
     },
@@ -7926,6 +7930,20 @@
      "stage": "active",
      "embed": "pages/mw-blind.html",
      "visibility": "public",
+     "goalStory": {
+      "metric": {
+       "kind": "values",
+       "label": "measured result",
+       "points": [
+        {
+         "t": "2026-12-05",
+         "v": 12
+        }
+       ]
+      },
+      "tries": [],
+      "stage": null
+     },
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
@@ -8518,8 +8536,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
-       "v": 103
+       "t": "2026-12-05",
+       "v": 4
       }
      ]
     },
@@ -8712,8 +8730,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
-       "v": 56
+       "t": "2026-12-05",
+       "v": 55
       }
      ]
     },
@@ -8951,7 +8969,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 23
+       "v": 41
       }
      ]
     },
@@ -9106,7 +9124,16 @@
    "embed": "pages/portfolio-mittens-scenes.html",
    "visibility": "public",
    "goalStory": {
-    "metric": null,
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-12-05",
+       "v": 0
+      }
+     ]
+    },
     "tries": [
      {
       "d": "2026-11-13",
@@ -9544,7 +9571,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 63
+       "v": 61
       }
      ]
     },
@@ -10026,8 +10053,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
-       "v": 183
+       "t": "2026-12-05",
+       "v": 100
       }
      ]
     },
@@ -10091,8 +10118,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
-       "v": 183
+       "t": "2026-12-05",
+       "v": 100
       }
      ]
     },
@@ -10271,7 +10298,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
+       "t": "2026-12-05",
        "v": 8
       }
      ]
@@ -10343,7 +10370,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
+       "t": "2026-12-05",
        "v": 1
       }
      ]
@@ -10795,7 +10822,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
+       "t": "2026-12-05",
        "v": 2.9
       }
      ]
@@ -10965,24 +10992,9 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "flaggers-haiku-only-flags-mittens",
-   "label": "TRIAGE FLAGGERS",
-   "status": "done",
-   "why": "A small fast model only raises flags, and Mittens decides what actually runs.",
-   "statusLine": "merged into triage",
-   "caption": "A small fast model only raises flags, and Mittens decides what actually runs.",
-   "stage": "done",
-   "embed": "pages/flaggers-haiku-only-flags-mittens.html",
-   "visibility": "public",
-   "parent": "triage",
-   "parked": true,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "brain-context-flow",
    "label": "HOW CONTEXT FLOWS",
-   "status": "idle",
+   "status": "working",
    "why": "What each agent is given to work with, and how the newest true fact wins.",
    "statusLine": "done · context design in place",
    "caption": "What each agent is given to work with, and how the newest true fact wins.",
@@ -11144,6 +11156,26 @@
      {
       "d": "2026-12-05",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
      }
     ],
     "stage": null
@@ -11220,6 +11252,21 @@
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "flaggers-haiku-only-flags-mittens",
+   "label": "TRIAGE FLAGGERS",
+   "status": "done",
+   "why": "A small fast model only raises flags, and Mittens decides what actually runs.",
+   "statusLine": "merged into triage",
+   "caption": "A small fast model only raises flags, and Mittens decides what actually runs.",
+   "stage": "done",
+   "embed": "pages/flaggers-haiku-only-flags-mittens.html",
+   "visibility": "public",
+   "parent": "triage",
+   "parked": true,
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -11581,145 +11628,6 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "worker-progress-reports",
-   "label": "WORKER PROGRESS REPORTS",
-   "status": "done",
-   "why": "I can ask what is running right now, and workers report what they finished and what held them up.",
-   "statusLine": "done · in use",
-   "caption": "I can ask what is running right now, and workers report what they finished and what held them up.",
-   "stage": "done",
-   "embed": "pages/worker-progress-reports.html",
-   "visibility": "public",
-   "links": [
-    "wake-report"
-   ],
-   "parent": "wake-report",
-   "parked": false,
-   "children": [
-    {
-     "id": "now-view",
-     "label": "NOW VIEW",
-     "status": "idle",
-     "why": "One place that shows what my agents are working on right now. I can check progress without asking.",
-     "statusLine": "active · being built",
-     "caption": "One place that shows what my agents are working on right now.",
-     "stage": "active",
-     "embed": "pages/now-view.html",
-     "visibility": "public",
-     "links": [
-      "mittens-app"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "brain-deciding",
-   "label": "DECIDING + ROUTING",
-   "status": "idle",
-   "why": "How each message is sorted and sent to the right place.",
-   "statusLine": "plan attached · routing measured",
-   "caption": "How each message is sorted and sent to the right place.",
-   "stage": "active",
-   "embed": "pages/brain-deciding.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-12-04",
-       "v": 8
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-05",
-      "v": "helped"
-     }
-    ],
-    "stage": null
-   },
-   "parent": "brain-context-flow",
-   "parked": false,
-   "children": [
-    {
-     "id": "mittens-decision-map",
-     "label": "MITTENS DECISION MAP",
-     "status": "idle",
-     "why": "I am drawing one map of how Mittens and North Star decide what to do, and testing it against real use. Build requests are now judged from context instead of fixed phrases.",
-     "statusLine": "plan built · being tested nightly",
-     "caption": "I am drawing one map of how Mittens and North Star decide what to do, and testing it against real use.",
-     "stage": "active",
-     "embed": "pages/mittens-decision-map.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "scenarios",
-     "label": "SCENARIOS",
-     "status": "idle",
-     "why": "Each scenario has its own full logic: which gates it opens, what actions it takes and what it updates. Each one is also a dot on the map, and every code path it points to is checked to make sure it exists.",
-     "statusLine": "built · all code paths checked",
-     "caption": "Each scenario has its own full logic:",
-     "stage": "active",
-     "embed": "pages/scenarios.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-12-04",
-         "v": 8
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-18",
-        "v": "helped"
-       }
-      ],
-      "stage": null
-     },
-     "links": [
-      "triage",
-      "brain-architecture"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "bug-voice-tools-unknown-area",
-     "label": "VOICE ROUTING BUG",
-     "status": "done",
-     "why": "Fixing voice requests that land in the wrong place when the agent can't tell which area they belong to.",
-     "statusLine": "fixed · filed as a rule",
-     "caption": "Fixing voice requests that land in the wrong place when the agent can't tell which area they belong to.",
-     "stage": "done",
-     "embed": "pages/bug-voice-tools-unknown-area.html",
-     "visibility": "public",
-     "links": [
-      "brain-architecture"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "brain-running",
    "label": "RUNNING THE BRAIN",
    "status": "idle",
@@ -11791,6 +11699,165 @@
       "man-rules",
       "one-pulse",
       "thread-architecture"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "worker-progress-reports",
+   "label": "WORKER PROGRESS REPORTS",
+   "status": "done",
+   "why": "I can ask what is running right now, and workers report what they finished and what held them up.",
+   "statusLine": "done · in use",
+   "caption": "I can ask what is running right now, and workers report what they finished and what held them up.",
+   "stage": "done",
+   "embed": "pages/worker-progress-reports.html",
+   "visibility": "public",
+   "links": [
+    "wake-report"
+   ],
+   "parent": "wake-report",
+   "parked": false,
+   "children": [
+    {
+     "id": "now-view",
+     "label": "NOW VIEW",
+     "status": "idle",
+     "why": "One place that shows what my agents are working on right now. I can check progress without asking.",
+     "statusLine": "active · being built",
+     "caption": "One place that shows what my agents are working on right now.",
+     "stage": "active",
+     "embed": "pages/now-view.html",
+     "visibility": "public",
+     "links": [
+      "mittens-app"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "brain-deciding",
+   "label": "DECIDING + ROUTING",
+   "status": "idle",
+   "why": "How each message is sorted and sent to the right place.",
+   "statusLine": "plan attached · routing measured",
+   "caption": "How each message is sorted and sent to the right place.",
+   "stage": "active",
+   "embed": "pages/brain-deciding.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-12-05",
+       "v": 8
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-13",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     }
+    ],
+    "stage": null
+   },
+   "parent": "brain-context-flow",
+   "parked": false,
+   "children": [
+    {
+     "id": "mittens-decision-map",
+     "label": "MITTENS DECISION MAP",
+     "status": "idle",
+     "why": "I am drawing one map of how Mittens and North Star decide what to do, and testing it against real use. Build requests are now judged from context instead of fixed phrases.",
+     "statusLine": "plan built · being tested nightly",
+     "caption": "I am drawing one map of how Mittens and North Star decide what to do, and testing it against real use.",
+     "stage": "active",
+     "embed": "pages/mittens-decision-map.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "scenarios",
+     "label": "SCENARIOS",
+     "status": "idle",
+     "why": "Each scenario has its own full logic: which gates it opens, what actions it takes and what it updates. Each one is also a dot on the map, and every code path it points to is checked to make sure it exists.",
+     "statusLine": "built · all code paths checked",
+     "caption": "Each scenario has its own full logic:",
+     "stage": "active",
+     "embed": "pages/scenarios.html",
+     "visibility": "public",
+     "goalStory": {
+      "metric": {
+       "kind": "values",
+       "label": "measured result",
+       "points": [
+        {
+         "t": "2026-12-05",
+         "v": 8
+        }
+       ]
+      },
+      "tries": [
+       {
+        "d": "2026-11-18",
+        "v": "helped"
+       }
+      ],
+      "stage": null
+     },
+     "links": [
+      "triage",
+      "brain-architecture"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "bug-voice-tools-unknown-area",
+     "label": "VOICE ROUTING BUG",
+     "status": "done",
+     "why": "Fixing voice requests that land in the wrong place when the agent can't tell which area they belong to.",
+     "statusLine": "fixed · filed as a rule",
+     "caption": "Fixing voice requests that land in the wrong place when the agent can't tell which area they belong to.",
+     "stage": "done",
+     "embed": "pages/bug-voice-tools-unknown-area.html",
+     "visibility": "public",
+     "links": [
+      "brain-architecture"
      ],
      "embedCaption": "what it is · how it works · where it sits"
     }
@@ -12071,7 +12138,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 31
+       "v": 48
       }
      ]
     },
@@ -12177,8 +12244,8 @@
        "label": "measured result",
        "points": [
         {
-         "t": "2026-12-04",
-         "v": 103
+         "t": "2026-12-05",
+         "v": 4
         }
        ]
       },
@@ -12363,7 +12430,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
+       "t": "2026-12-05",
        "v": 34
       }
      ]
@@ -12565,8 +12632,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
-       "v": 103
+       "t": "2026-12-05",
+       "v": 4
       }
      ]
     },
@@ -13907,8 +13974,8 @@
        "label": "measured result",
        "points": [
         {
-         "t": "2026-12-04",
-         "v": 183
+         "t": "2026-12-05",
+         "v": 100
         }
        ]
       },
@@ -14023,7 +14090,7 @@
   {
    "id": "one-clean-record",
    "label": "ONE CLEAN RECORD",
-   "status": "idle",
+   "status": "working",
    "why": "I want the system to keep one clean, trusted version of every record. Each record gets a type and a tag for where it came from, so a weaker source can't overwrite a stronger one.",
    "statusLine": "plan · design chosen",
    "caption": "I want the system to keep one clean, trusted version of every record.",
@@ -14308,8 +14375,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
-       "v": 74
+       "t": "2026-12-05",
+       "v": 103
       }
      ]
     },
@@ -14526,7 +14593,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
+       "t": "2026-12-05",
        "v": 6
       }
      ]
