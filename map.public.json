@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-05T01:20:22.678Z",
+ "generatedAt": "2026-12-05T01:31:14.763Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -4624,7 +4624,7 @@
   {
    "id": "northstar",
    "label": "NORTH STAR MAP",
-   "status": "working",
+   "status": "idle",
    "why": "The map itself: every project and every agent, what moved, and what is next. A visual map of a whole life's work, true daily.",
    "statusLine": "active · used every day",
    "caption": "The map itself:",
@@ -11140,6 +11140,10 @@
      {
       "d": "2026-12-04",
       "v": "helped"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
      }
     ],
     "stage": null
@@ -11718,7 +11722,7 @@
   {
    "id": "brain-running",
    "label": "RUNNING THE BRAIN",
-   "status": "working",
+   "status": "idle",
    "why": "The steady pulse, events, worker capacity and keeping everything tidy.",
    "statusLine": "noted this week",
    "caption": "The steady pulse, events, worker capacity and keeping everything tidy.",
