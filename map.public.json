@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-05T05:18:55.911Z",
+ "generatedAt": "2026-12-05T17:54:04.816Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -1604,7 +1604,7 @@
       },
       {
        "t": "2026-11-30",
-       "v": 5
+       "v": 6
       }
      ],
      "partial": "2026-11-30",
@@ -1663,7 +1663,7 @@
         51,
         30,
         6,
-        0
+        1
        ]
       },
       {
@@ -1683,10 +1683,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-20",
       "v": "unmeasured"
@@ -2002,6 +1998,10 @@
      {
       "d": "2026-12-05",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -2149,7 +2149,7 @@
       },
       {
        "t": "2026-12-05",
-       "v": 25
+       "v": 24
       }
      ]
     },
@@ -2619,7 +2619,7 @@
      "points": [
       {
        "t": "2026-12-05",
-       "v": 37
+       "v": 39
       }
      ]
     },
@@ -3554,7 +3554,7 @@
       },
       {
        "t": "2026-12-05",
-       "v": 56
+       "v": 41
       }
      ]
     },
@@ -4017,7 +4017,7 @@
      "points": [
       {
        "t": "2026-12-05",
-       "v": 136
+       "v": 137
       }
      ]
     },
@@ -4730,18 +4730,6 @@
     "tries": [
      {
       "d": "2026-11-20",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
       "v": "unmeasured"
      },
      {
@@ -5047,6 +5035,18 @@
      {
       "d": "2026-12-05",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -5200,38 +5200,6 @@
        },
        {
         "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
         "v": "helped"
        },
        {
@@ -5491,7 +5459,39 @@
         "v": "unmeasured"
        },
        {
-        "d": "2026-12-04",
+        "d": "2026-12-05",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-05",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-05",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-05",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-05",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-05",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-05",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-05",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-05",
         "v": "unmeasured"
        },
        {
@@ -6716,7 +6716,7 @@
       },
       {
        "t": "2026-12-05",
-       "v": 63
+       "v": 57
       }
      ]
     },
@@ -8303,7 +8303,7 @@
         },
         {
          "t": "2026-12-05",
-         "v": 8
+         "v": 7
         }
        ]
       },
@@ -8585,7 +8585,7 @@
      "points": [
       {
        "t": "2026-12-05",
-       "v": 4
+       "v": 7
       }
      ]
     },
@@ -9176,16 +9176,7 @@
    "embed": "pages/portfolio-mittens-scenes.html",
    "visibility": "public",
    "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-12-05",
-       "v": 0
-      }
-     ]
-    },
+    "metric": null,
     "tries": [
      {
       "d": "2026-11-13",
@@ -11690,7 +11681,7 @@
   {
    "id": "brain-running",
    "label": "RUNNING THE BRAIN",
-   "status": "idle",
+   "status": "working",
    "why": "The steady pulse, events, worker capacity and keeping everything tidy.",
    "statusLine": "noted this week",
    "caption": "The steady pulse, events, worker capacity and keeping everything tidy.",
@@ -11703,7 +11694,7 @@
     {
      "id": "one-pulse",
      "label": "ONE PULSE",
-     "status": "idle",
+     "status": "done",
      "why": "One heartbeat would keep context, screens and messages in sync, notice when something breaks and fix it, without constant polling. It would also let agents act ahead of me.",
      "statusLine": "built · routines moving over daily",
      "caption": "One heartbeat would keep context, screens and messages in sync, notice when something breaks and fix it, without constant polling.",
@@ -11719,7 +11710,7 @@
     {
      "id": "event-driven-brain",
      "label": "EVENT-DRIVEN BRAIN",
-     "status": "idle",
+     "status": "done",
      "why": "I want the brain to stop checking on a timer and run only when something actually happens.",
      "statusLine": "first steps built · shadow testing",
      "caption": "I want the brain to stop checking on a timer and run only when something actually happens.",
@@ -11746,7 +11737,7 @@
     {
      "id": "brain-tidy-plan",
      "label": "BRAIN TIDY",
-     "status": "idle",
+     "status": "done",
      "why": "The system had built up a lot, so I audited what to keep, move or retire. It now checks itself every day and gives itself a score.",
      "statusLine": "built · last timers to retire",
      "caption": "The system had built up a lot, so I audited what to keep, move or retire.",
@@ -11840,6 +11831,34 @@
      {
       "d": "2026-12-05",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "helped"
      },
      {
       "d": "2026-12-05",
@@ -12202,7 +12221,7 @@
       },
       {
        "t": "2026-12-05",
-       "v": 48
+       "v": 28
       }
      ]
     },
@@ -12309,7 +12328,7 @@
        "points": [
         {
          "t": "2026-12-05",
-         "v": 4
+         "v": 7
         }
        ]
       },
@@ -12584,28 +12603,32 @@
        "v": 25
       },
       {
-       "t": "2026-12-04",
-       "v": 25
+       "t": "2026-12-05",
+       "v": 23
       },
       {
-       "t": "2026-12-04",
-       "v": 25
+       "t": "2026-12-05",
+       "v": 23
       },
       {
-       "t": "2026-12-04",
-       "v": 25
+       "t": "2026-12-05",
+       "v": 23
       },
       {
-       "t": "2026-12-04",
-       "v": 25
+       "t": "2026-12-05",
+       "v": 23
       },
       {
-       "t": "2026-12-04",
-       "v": 25
+       "t": "2026-12-05",
+       "v": 23
       },
       {
-       "t": "2026-12-04",
-       "v": 25
+       "t": "2026-12-05",
+       "v": 23
+      },
+      {
+       "t": "2026-12-05",
+       "v": 23
       }
      ]
     },
@@ -12616,30 +12639,34 @@
      },
      {
       "d": "2026-12-04",
-      "v": "hurt"
-     },
-     {
-      "d": "2026-12-04",
       "v": "no effect"
      },
      {
-      "d": "2026-12-04",
+      "d": "2026-12-05",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-05",
       "v": "no effect"
      },
      {
-      "d": "2026-12-04",
+      "d": "2026-12-05",
       "v": "no effect"
      },
      {
-      "d": "2026-12-04",
+      "d": "2026-12-05",
       "v": "no effect"
      },
      {
-      "d": "2026-12-04",
+      "d": "2026-12-05",
       "v": "no effect"
      },
      {
-      "d": "2026-12-04",
+      "d": "2026-12-05",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-05",
       "v": "no effect"
      }
     ],
@@ -12697,7 +12724,7 @@
      "points": [
       {
        "t": "2026-12-05",
-       "v": 4
+       "v": 7
       }
      ]
     },
@@ -13634,36 +13661,36 @@
        "v": 0
       },
       {
-       "t": "2026-12-04",
+       "t": "2026-12-05",
+       "v": 0
+      },
+      {
+       "t": "2026-12-05",
+       "v": 0
+      },
+      {
+       "t": "2026-12-05",
        "v": 1
       },
       {
-       "t": "2026-12-04",
+       "t": "2026-12-05",
        "v": 0
       },
       {
-       "t": "2026-12-04",
+       "t": "2026-12-05",
        "v": 0
       },
       {
-       "t": "2026-12-04",
+       "t": "2026-12-05",
        "v": 0
       },
       {
-       "t": "2026-12-04",
-       "v": 0
-      },
-      {
-       "t": "2026-12-04",
+       "t": "2026-12-05",
        "v": 0
       }
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-21",
-      "v": "helped"
-     },
      {
       "d": "2026-11-21",
       "v": "helped"
@@ -13957,27 +13984,31 @@
       "v": "no effect"
      },
      {
-      "d": "2026-12-04",
+      "d": "2026-12-05",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-05",
       "v": "hurt"
      },
      {
-      "d": "2026-12-04",
+      "d": "2026-12-05",
       "v": "helped"
      },
      {
-      "d": "2026-12-04",
+      "d": "2026-12-05",
       "v": "no effect"
      },
      {
-      "d": "2026-12-04",
+      "d": "2026-12-05",
       "v": "no effect"
      },
      {
-      "d": "2026-12-04",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-04",
+      "d": "2026-12-05",
       "v": "no effect"
      }
     ],
@@ -14440,7 +14471,7 @@
      "points": [
       {
        "t": "2026-12-05",
-       "v": 103
+       "v": 116
       }
      ]
     },
@@ -14545,7 +14576,7 @@
       },
       {
        "t": "2026-12-05",
-       "v": 6
+       "v": 5
       }
      ]
     },
