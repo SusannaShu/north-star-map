@@ -752,7 +752,22 @@ function renderCodeFab() {
     }
 }
 
-const appHref = h => window.coLocal(h);
+let APP_DOORS = [];
+
+if (location.protocol === "https:" && !PUBLIC) api("/api/app-doors", {
+    cache: "no-store"
+}).then(r => r.ok ? r.json() : null).then(j => {
+    APP_DOORS = j && j.doors || [];
+}).catch(() => {});
+
+window.nsAppDoor = (h, doors = APP_DOORS, loc = location) => {
+    const m = /^http:\/\/([^/:]+):(\d+)(\/.*)?$/.exec(String(h || ""));
+    if (!m || loc.protocol !== "https:") return h;
+    const d = doors.find(x => x.ip === m[1] && Number(x.port) === Number(m[2]));
+    return d ? `https://${loc.hostname}:${d.port}${m[3] || "/"}` : h;
+};
+
+const appHref = h => window.nsAppDoor(window.coLocal(h));
 
 function appOf(id) {
     for (let x = id, n = 0; x && n < 14; x = (FULL.e[x] || {}).up, n++) {
@@ -773,7 +788,7 @@ function appPane(a) {
     if (!el) return;
     APP = a && a.href ? a : null;
     if (APP) {
-        const fr = el.querySelector("iframe"), src = macUrl(APP.href);
+        const fr = el.querySelector("iframe"), src = window.nsAppDoor(macUrl(APP.href));
         if (el.dataset.src !== src) {
             el.dataset.src = src;
             fr.src = src;

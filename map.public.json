@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-04T19:27:03.274Z",
+ "generatedAt": "2026-12-05T01:20:22.678Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -322,7 +322,7 @@
         },
         {
          "t": "2026-12-04",
-         "v": 26
+         "v": 25
         }
        ]
       },
@@ -976,7 +976,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 22
+       "v": 21
       }
      ]
     },
@@ -2133,7 +2133,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 26
+       "v": 25
       }
      ]
     },
@@ -2769,7 +2769,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 35
+       "v": 34
       }
      ]
     },
@@ -4159,6 +4159,21 @@
    "parked": false,
    "children": [
     {
+     "id": "howto-browsers",
+     "label": "BROWSER LANES",
+     "status": "idle",
+     "why": "One browser profile per task, one at a time, closed after use.",
+     "caption": "One browser profile per task, one at a time, closed after use.",
+     "stage": "active",
+     "embed": "pages/howto-browsers.html",
+     "visibility": "public",
+     "links": [
+      "devhub",
+      "marketing"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
      "id": "howto-mcp",
      "label": "MCP SERVERS",
      "status": "idle",
@@ -5040,6 +5055,429 @@
      "embed": "pages/feature-priority-by-numbers-t8808-page.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "brain-architecture",
+     "label": "BRAIN ARCHITECTURE",
+     "status": "idle",
+     "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
+     "statusLine": "reopened · being reworked",
+     "caption": "Swap the model and nothing is lost:",
+     "stage": "active",
+     "embed": "pages/brain-architecture.html",
+     "visibility": "public",
+     "goalStory": {
+      "metric": {
+       "kind": "values",
+       "label": "measured result",
+       "points": [
+        {
+         "t": "2026-11-10",
+         "v": 0
+        },
+        {
+         "t": "2026-11-13",
+         "v": 10
+        },
+        {
+         "t": "2026-11-15",
+         "v": 0
+        },
+        {
+         "t": "2026-11-15",
+         "v": 50
+        },
+        {
+         "t": "2026-11-15",
+         "v": 0
+        },
+        {
+         "t": "2026-11-15",
+         "v": 0
+        },
+        {
+         "t": "2026-11-15",
+         "v": 0
+        },
+        {
+         "t": "2026-11-16",
+         "v": 3
+        },
+        {
+         "t": "2026-11-16",
+         "v": 0
+        },
+        {
+         "t": "2026-11-16",
+         "v": 8
+        },
+        {
+         "t": "2026-11-17",
+         "v": 3
+        },
+        {
+         "t": "2026-11-17",
+         "v": 0
+        },
+        {
+         "t": "2026-11-18",
+         "v": 0
+        },
+        {
+         "t": "2026-11-19",
+         "v": 25
+        },
+        {
+         "t": "2026-11-20",
+         "v": 4
+        },
+        {
+         "t": "2026-12-03",
+         "v": 0
+        },
+        {
+         "t": "2026-12-03",
+         "v": 899
+        },
+        {
+         "t": "2026-12-03",
+         "v": 0
+        },
+        {
+         "t": "2026-12-03",
+         "v": 0
+        },
+        {
+         "t": "2026-12-04",
+         "v": 35
+        }
+       ]
+      },
+      "tries": [
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "helped"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "helped"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "helped"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-04",
+        "v": "unmeasured"
+       }
+      ],
+      "stage": null
+     },
+     "embedCaption": "what it is · how it works · where it sits"
     }
    ],
    "embedCaption": "what it is · how it works · where it sits"
@@ -5840,7 +6278,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 41
+       "v": 46
       }
      ]
     },
@@ -6019,6 +6457,10 @@
      },
      {
       "d": "2026-11-28",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
       "v": "unmeasured"
      }
     ],
@@ -9814,24 +10256,6 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "open-button-crash-fix",
-   "label": "OPEN BUTTON CRASH FIX",
-   "status": "done",
-   "why": "I am fixing a crash in the app that happens around the open button.",
-   "statusLine": "in progress",
-   "caption": "I am fixing a crash in the app that happens around the open button.",
-   "stage": "active",
-   "embed": "pages/open-button-crash-fix.html",
-   "visibility": "public",
-   "links": [
-    "mittens-app"
-   ],
-   "parent": "mittens-app",
-   "parked": true,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "triage",
    "label": "TRIAGE",
    "status": "idle",
@@ -9881,6 +10305,24 @@
     "latest-wins"
    ],
    "parent": "brain-deciding",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "open-button-crash-fix",
+   "label": "OPEN BUTTON CRASH FIX",
+   "status": "done",
+   "why": "I am fixing a crash in the app that happens around the open button.",
+   "statusLine": "in progress",
+   "caption": "I am fixing a crash in the app that happens around the open button.",
+   "stage": "active",
+   "embed": "pages/open-button-crash-fix.html",
+   "visibility": "public",
+   "links": [
+    "mittens-app"
+   ],
+   "parent": "mittens-app",
    "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -10219,7 +10661,7 @@
     {
      "vis": "public",
      "name": "mittens-open",
-     "url": "https://github.com/SusannaShu/mittens-open"
+     "url": "https://github.com/SusannaShu/mittens-open/tree/main/mittens_pendant"
     },
     {
      "vis": "private"
@@ -10535,6 +10977,245 @@
    "parent": "triage",
    "parked": true,
    "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "brain-context-flow",
+   "label": "HOW CONTEXT FLOWS",
+   "status": "idle",
+   "why": "What each agent is given to work with, and how the newest true fact wins.",
+   "statusLine": "done · context design in place",
+   "caption": "What each agent is given to work with, and how the newest true fact wins.",
+   "stage": "done",
+   "embed": "pages/brain-context-flow.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-11-21",
+       "v": 0
+      },
+      {
+       "t": "2026-11-23",
+       "v": 0
+      },
+      {
+       "t": "2026-11-25",
+       "v": 2
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-09",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-11",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-12",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-14",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-14",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-15",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-17",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-17",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-17",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-17",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-11-17",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-19",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-21",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-21",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-22",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-22",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-22",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-23",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-25",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "helped"
+     }
+    ],
+    "stage": null
+   },
+   "parent": "northstar",
+   "parked": false,
+   "children": [
+    {
+     "id": "context-architecture",
+     "label": "CONTEXT ARCHITECTURE",
+     "status": "idle",
+     "why": "A design for how every agent always knows what is actually happening, built from facts, data and experiments.",
+     "statusLine": "root cause fixed · next steps planned",
+     "caption": "A design for how every agent always knows what is actually happening, built from facts, data and experiments.",
+     "stage": "active",
+     "embed": "pages/context-architecture.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "context-ledger",
+     "label": "CONTEXT LEDGER",
+     "status": "idle",
+     "why": "Code can never keep up with change, so every update to my data and every message to me is checked against context first. If the checker is down, nothing goes out unreviewed.",
+     "statusLine": "live · checks every outgoing line",
+     "caption": "Code can never keep up with change, so every update to my data and every message to me is checked against context first.",
+     "stage": "active",
+     "embed": "pages/context-ledger.html",
+     "visibility": "public",
+     "links": [
+      "thread-architecture",
+      "action-tree",
+      "learn-with-mittens"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "context-review",
+     "label": "WHAT MITTENS IS FED",
+     "status": "idle",
+     "why": "I am reviewing what goes into Mittens on every turn and working out how to make it better.",
+     "statusLine": "under review",
+     "caption": "I am reviewing what goes into Mittens on every turn and working out how to make it better.",
+     "stage": "active",
+     "embed": "pages/context-review.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "latest-wins",
+     "label": "LATEST WINS",
+     "status": "done",
+     "why": "My newest words win over older plans, so a fresh chat session carries what I said most recently. Replies are checked against the question they answer, and unfinished reports get sent back.",
+     "statusLine": "built · more checks planned",
+     "caption": "My newest words win over older plans, so a fresh chat session carries what I said most recently.",
+     "stage": "active",
+     "embed": "pages/latest-wins.html",
+     "visibility": "public",
+     "links": [
+      "context-architecture"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "truth-check",
+     "label": "TRUTH CHECK",
+     "status": "done",
+     "why": "Before any agent reports it is finished, its claims are checked against the real records, so the system stops telling me things that are not true.",
+     "statusLine": "built · widening to every channel",
+     "caption": "Before any agent reports it is finished, its claims are checked against the real records, so the system stops telling me things that are not true.",
+     "stage": "active",
+     "embed": "pages/truth-check.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -10930,6 +11611,189 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "brain-deciding",
+   "label": "DECIDING + ROUTING",
+   "status": "idle",
+   "why": "How each message is sorted and sent to the right place.",
+   "statusLine": "plan attached · routing measured",
+   "caption": "How each message is sorted and sent to the right place.",
+   "stage": "active",
+   "embed": "pages/brain-deciding.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-12-04",
+       "v": 8
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-13",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-13",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "helped"
+     }
+    ],
+    "stage": null
+   },
+   "parent": "brain-context-flow",
+   "parked": false,
+   "children": [
+    {
+     "id": "mittens-decision-map",
+     "label": "MITTENS DECISION MAP",
+     "status": "idle",
+     "why": "I am drawing one map of how Mittens and North Star decide what to do, and testing it against real use. Build requests are now judged from context instead of fixed phrases.",
+     "statusLine": "plan built · being tested nightly",
+     "caption": "I am drawing one map of how Mittens and North Star decide what to do, and testing it against real use.",
+     "stage": "active",
+     "embed": "pages/mittens-decision-map.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "scenarios",
+     "label": "SCENARIOS",
+     "status": "idle",
+     "why": "Each scenario has its own full logic: which gates it opens, what actions it takes and what it updates. Each one is also a dot on the map, and every code path it points to is checked to make sure it exists.",
+     "statusLine": "built · all code paths checked",
+     "caption": "Each scenario has its own full logic:",
+     "stage": "active",
+     "embed": "pages/scenarios.html",
+     "visibility": "public",
+     "goalStory": {
+      "metric": {
+       "kind": "values",
+       "label": "measured result",
+       "points": [
+        {
+         "t": "2026-12-04",
+         "v": 8
+        }
+       ]
+      },
+      "tries": [
+       {
+        "d": "2026-11-18",
+        "v": "helped"
+       }
+      ],
+      "stage": null
+     },
+     "links": [
+      "triage",
+      "brain-architecture"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "bug-voice-tools-unknown-area",
+     "label": "VOICE ROUTING BUG",
+     "status": "done",
+     "why": "Fixing voice requests that land in the wrong place when the agent can't tell which area they belong to.",
+     "statusLine": "fixed · filed as a rule",
+     "caption": "Fixing voice requests that land in the wrong place when the agent can't tell which area they belong to.",
+     "stage": "done",
+     "embed": "pages/bug-voice-tools-unknown-area.html",
+     "visibility": "public",
+     "links": [
+      "brain-architecture"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "brain-running",
+   "label": "RUNNING THE BRAIN",
+   "status": "working",
+   "why": "The steady pulse, events, worker capacity and keeping everything tidy.",
+   "statusLine": "noted this week",
+   "caption": "The steady pulse, events, worker capacity and keeping everything tidy.",
+   "stage": "active",
+   "embed": "pages/brain-running.html",
+   "visibility": "public",
+   "parent": "northstar",
+   "parked": false,
+   "children": [
+    {
+     "id": "one-pulse",
+     "label": "ONE PULSE",
+     "status": "idle",
+     "why": "One heartbeat would keep context, screens and messages in sync, notice when something breaks and fix it, without constant polling. It would also let agents act ahead of me.",
+     "statusLine": "built · routines moving over daily",
+     "caption": "One heartbeat would keep context, screens and messages in sync, notice when something breaks and fix it, without constant polling.",
+     "stage": "active",
+     "embed": "pages/one-pulse.html",
+     "visibility": "public",
+     "links": [
+      "context-ledger",
+      "action-tree"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "event-driven-brain",
+     "label": "EVENT-DRIVEN BRAIN",
+     "status": "idle",
+     "why": "I want the brain to stop checking on a timer and run only when something actually happens.",
+     "statusLine": "first steps built · shadow testing",
+     "caption": "I want the brain to stop checking on a timer and run only when something actually happens.",
+     "stage": "active",
+     "embed": "pages/event-driven-brain.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "parallel-worker-capacity",
+     "label": "PARALLEL WORKER CAPACITY",
+     "status": "done",
+     "why": "I am working out how many agents can run side by side, and why so many processes pile up.",
+     "statusLine": "worked out · filed as a rule",
+     "caption": "I am working out how many agents can run side by side, and why so many processes pile up.",
+     "stage": "done",
+     "embed": "pages/parallel-worker-capacity.html",
+     "visibility": "public",
+     "links": [
+      "ns-public"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "brain-tidy-plan",
+     "label": "BRAIN TIDY",
+     "status": "idle",
+     "why": "The system had built up a lot, so I audited what to keep, move or retire. It now checks itself every day and gives itself a score.",
+     "statusLine": "built · last timers to retire",
+     "caption": "The system had built up a lot, so I audited what to keep, move or retire.",
+     "stage": "active",
+     "embed": "pages/brain-tidy-plan.html",
+     "visibility": "public",
+     "links": [
+      "context-graph",
+      "learn-with-mittens",
+      "man-rules",
+      "one-pulse",
+      "thread-architecture"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "man-g-machines",
    "label": "MACHINES + SYSTEM",
    "status": "idle",
@@ -11203,7 +12067,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 32
+       "v": 31
       }
      ]
     },
@@ -11894,14 +12758,14 @@
   {
    "id": "feature-human-like-page-browsing",
    "label": "HUMAN-LIKE BROWSING",
-   "status": "dormant",
+   "status": "done",
    "why": "When there is no API, my agents should look at a page the way a person does and pick what to click.",
    "statusLine": "idle this week",
    "caption": "When there is no API, my agents should look at a page the way a person does and pick what to click.",
    "stage": "active",
    "embed": "pages/feature-human-like-page-browsing.html",
    "visibility": "public",
-   "parent": "howto-browsers",
+   "parent": "man-browsers",
    "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -12524,7 +13388,7 @@
   {
    "id": "brain-context-flow-rule-goals",
    "label": "RULES AS GOALS",
-   "status": "idle",
+   "status": "done",
    "why": "A group that held rule goals for this branch. Each goal has moved to the work it serves.",
    "statusLine": "archived · goals moved",
    "caption": "A group that held rule goals for this branch.",
@@ -13114,7 +13978,7 @@
    "stage": "active",
    "embed": "pages/feature-dot-standing-record.html",
    "visibility": "public",
-   "parent": "brain-architecture",
+   "parent": "northstar",
    "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -13122,14 +13986,14 @@
   {
    "id": "mittens-design",
    "label": "MITTENS = CLAUDE + SENSES",
-   "status": "idle",
+   "status": "done",
    "why": "My assistant is a strong language model plus senses: what it can see, hear and know about my devices, all feeding one brain.",
    "statusLine": "designed · new version going live",
    "caption": "My assistant is a strong language model plus senses:",
    "stage": "active",
    "embed": "pages/mittens-design.html",
    "visibility": "public",
-   "parent": "brain-architecture",
+   "parent": "northstar",
    "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -13147,7 +14011,7 @@
    "links": [
     "brain-architecture"
    ],
-   "parent": "brain-architecture",
+   "parent": "northstar",
    "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -13465,846 +14329,6 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "brain-architecture",
-   "label": "BRAIN ARCHITECTURE",
-   "status": "working",
-   "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
-   "statusLine": "reopened · being reworked",
-   "caption": "Swap the model and nothing is lost:",
-   "stage": "active",
-   "embed": "pages/brain-architecture.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-11-10",
-       "v": 0
-      },
-      {
-       "t": "2026-11-13",
-       "v": 10
-      },
-      {
-       "t": "2026-11-15",
-       "v": 0
-      },
-      {
-       "t": "2026-11-15",
-       "v": 50
-      },
-      {
-       "t": "2026-11-15",
-       "v": 0
-      },
-      {
-       "t": "2026-11-15",
-       "v": 0
-      },
-      {
-       "t": "2026-11-15",
-       "v": 0
-      },
-      {
-       "t": "2026-11-16",
-       "v": 3
-      },
-      {
-       "t": "2026-11-16",
-       "v": 0
-      },
-      {
-       "t": "2026-11-16",
-       "v": 8
-      },
-      {
-       "t": "2026-11-17",
-       "v": 3
-      },
-      {
-       "t": "2026-11-17",
-       "v": 0
-      },
-      {
-       "t": "2026-11-18",
-       "v": 0
-      },
-      {
-       "t": "2026-11-19",
-       "v": 25
-      },
-      {
-       "t": "2026-11-20",
-       "v": 4
-      },
-      {
-       "t": "2026-12-03",
-       "v": 0
-      },
-      {
-       "t": "2026-12-03",
-       "v": 899
-      },
-      {
-       "t": "2026-12-03",
-       "v": 0
-      },
-      {
-       "t": "2026-12-03",
-       "v": 0
-      },
-      {
-       "t": "2026-12-04",
-       "v": 35
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     }
-    ],
-    "stage": null
-   },
-   "parent": "northstar",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "brain-context-flow",
-   "label": "HOW CONTEXT FLOWS",
-   "status": "idle",
-   "why": "What each agent is given to work with, and how the newest true fact wins.",
-   "statusLine": "done · context design in place",
-   "caption": "What each agent is given to work with, and how the newest true fact wins.",
-   "stage": "done",
-   "embed": "pages/brain-context-flow.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-11-21",
-       "v": 0
-      },
-      {
-       "t": "2026-11-23",
-       "v": 0
-      },
-      {
-       "t": "2026-11-25",
-       "v": 2
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-09",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-11",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-14",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-14",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-15",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-11-17",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-21",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-21",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-22",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-22",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-22",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-23",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-25",
-      "v": "no effect"
-     }
-    ],
-    "stage": null
-   },
-   "parent": "brain-architecture",
-   "parked": false,
-   "children": [
-    {
-     "id": "context-architecture",
-     "label": "CONTEXT ARCHITECTURE",
-     "status": "idle",
-     "why": "A design for how every agent always knows what is actually happening, built from facts, data and experiments.",
-     "statusLine": "root cause fixed · next steps planned",
-     "caption": "A design for how every agent always knows what is actually happening, built from facts, data and experiments.",
-     "stage": "active",
-     "embed": "pages/context-architecture.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "context-ledger",
-     "label": "CONTEXT LEDGER",
-     "status": "idle",
-     "why": "Code can never keep up with change, so every update to my data and every message to me is checked against context first. If the checker is down, nothing goes out unreviewed.",
-     "statusLine": "live · checks every outgoing line",
-     "caption": "Code can never keep up with change, so every update to my data and every message to me is checked against context first.",
-     "stage": "active",
-     "embed": "pages/context-ledger.html",
-     "visibility": "public",
-     "links": [
-      "thread-architecture",
-      "action-tree",
-      "learn-with-mittens"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "context-review",
-     "label": "WHAT MITTENS IS FED",
-     "status": "idle",
-     "why": "I am reviewing what goes into Mittens on every turn and working out how to make it better.",
-     "statusLine": "under review",
-     "caption": "I am reviewing what goes into Mittens on every turn and working out how to make it better.",
-     "stage": "active",
-     "embed": "pages/context-review.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "latest-wins",
-     "label": "LATEST WINS",
-     "status": "idle",
-     "why": "My newest words win over older plans, so a fresh chat session carries what I said most recently. Replies are checked against the question they answer, and unfinished reports get sent back.",
-     "statusLine": "built · more checks planned",
-     "caption": "My newest words win over older plans, so a fresh chat session carries what I said most recently.",
-     "stage": "active",
-     "embed": "pages/latest-wins.html",
-     "visibility": "public",
-     "links": [
-      "context-architecture"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "truth-check",
-     "label": "TRUTH CHECK",
-     "status": "idle",
-     "why": "Before any agent reports it is finished, its claims are checked against the real records, so the system stops telling me things that are not true.",
-     "statusLine": "built · widening to every channel",
-     "caption": "Before any agent reports it is finished, its claims are checked against the real records, so the system stops telling me things that are not true.",
-     "stage": "active",
-     "embed": "pages/truth-check.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "brain-deciding",
-   "label": "DECIDING + ROUTING",
-   "status": "idle",
-   "why": "How each message is sorted and sent to the right place.",
-   "statusLine": "plan attached · routing measured",
-   "caption": "How each message is sorted and sent to the right place.",
-   "stage": "active",
-   "embed": "pages/brain-deciding.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-12-04",
-       "v": 8
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "helped"
-     }
-    ],
-    "stage": null
-   },
-   "parent": "brain-architecture",
-   "parked": false,
-   "children": [
-    {
-     "id": "mittens-decision-map",
-     "label": "MITTENS DECISION MAP",
-     "status": "idle",
-     "why": "I am drawing one map of how Mittens and North Star decide what to do, and testing it against real use. Build requests are now judged from context instead of fixed phrases.",
-     "statusLine": "plan built · being tested nightly",
-     "caption": "I am drawing one map of how Mittens and North Star decide what to do, and testing it against real use.",
-     "stage": "active",
-     "embed": "pages/mittens-decision-map.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "scenarios",
-     "label": "SCENARIOS",
-     "status": "idle",
-     "why": "Each scenario has its own full logic: which gates it opens, what actions it takes and what it updates. Each one is also a dot on the map, and every code path it points to is checked to make sure it exists.",
-     "statusLine": "built · all code paths checked",
-     "caption": "Each scenario has its own full logic:",
-     "stage": "active",
-     "embed": "pages/scenarios.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-12-04",
-         "v": 8
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-18",
-        "v": "helped"
-       }
-      ],
-      "stage": null
-     },
-     "links": [
-      "triage",
-      "brain-architecture"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "bug-voice-tools-unknown-area",
-     "label": "VOICE ROUTING BUG",
-     "status": "done",
-     "why": "Fixing voice requests that land in the wrong place when the agent can't tell which area they belong to.",
-     "statusLine": "fixed · filed as a rule",
-     "caption": "Fixing voice requests that land in the wrong place when the agent can't tell which area they belong to.",
-     "stage": "done",
-     "embed": "pages/bug-voice-tools-unknown-area.html",
-     "visibility": "public",
-     "links": [
-      "brain-architecture"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "brain-running",
-   "label": "RUNNING THE BRAIN",
-   "status": "idle",
-   "why": "The steady pulse, events, worker capacity and keeping everything tidy.",
-   "statusLine": "noted this week",
-   "caption": "The steady pulse, events, worker capacity and keeping everything tidy.",
-   "stage": "active",
-   "embed": "pages/brain-running.html",
-   "visibility": "public",
-   "parent": "brain-architecture",
-   "parked": false,
-   "children": [
-    {
-     "id": "one-pulse",
-     "label": "ONE PULSE",
-     "status": "idle",
-     "why": "One heartbeat would keep context, screens and messages in sync, notice when something breaks and fix it, without constant polling. It would also let agents act ahead of me.",
-     "statusLine": "built · routines moving over daily",
-     "caption": "One heartbeat would keep context, screens and messages in sync, notice when something breaks and fix it, without constant polling.",
-     "stage": "active",
-     "embed": "pages/one-pulse.html",
-     "visibility": "public",
-     "links": [
-      "context-ledger",
-      "action-tree"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "event-driven-brain",
-     "label": "EVENT-DRIVEN BRAIN",
-     "status": "idle",
-     "why": "I want the brain to stop checking on a timer and run only when something actually happens.",
-     "statusLine": "first steps built · shadow testing",
-     "caption": "I want the brain to stop checking on a timer and run only when something actually happens.",
-     "stage": "active",
-     "embed": "pages/event-driven-brain.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "parallel-worker-capacity",
-     "label": "PARALLEL WORKER CAPACITY",
-     "status": "done",
-     "why": "I am working out how many agents can run side by side, and why so many processes pile up.",
-     "statusLine": "worked out · filed as a rule",
-     "caption": "I am working out how many agents can run side by side, and why so many processes pile up.",
-     "stage": "done",
-     "embed": "pages/parallel-worker-capacity.html",
-     "visibility": "public",
-     "links": [
-      "ns-public"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "brain-tidy-plan",
-     "label": "BRAIN TIDY",
-     "status": "idle",
-     "why": "The system had built up a lot, so I audited what to keep, move or retire. It now checks itself every day and gives itself a score.",
-     "statusLine": "built · last timers to retire",
-     "caption": "The system had built up a lot, so I audited what to keep, move or retire.",
-     "stage": "active",
-     "embed": "pages/brain-tidy-plan.html",
-     "visibility": "public",
-     "links": [
-      "context-graph",
-      "learn-with-mittens",
-      "man-rules",
-      "one-pulse",
-      "thread-architecture"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "mittens-hw",
    "label": "WATCH",
    "status": "idle",
@@ -14382,7 +14406,7 @@
       },
       {
        "t": "2026-12-04",
-       "v": 7
+       "v": 6
       }
      ]
     },
@@ -14536,24 +14560,6 @@
     "local-watch"
    ],
    "parent": "go-anywhere",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "howto-browsers",
-   "label": "BROWSER LANES",
-   "status": "idle",
-   "why": "One browser profile per task, one at a time, closed after use.",
-   "caption": "One browser profile per task, one at a time, closed after use.",
-   "stage": "active",
-   "embed": "pages/howto-browsers.html",
-   "visibility": "public",
-   "links": [
-    "devhub",
-    "marketing"
-   ],
-   "parent": "man-browsers",
    "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"

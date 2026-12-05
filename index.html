@@ -259,8 +259,9 @@ pre.fileview { white-space:pre-wrap; word-break:break-word; font-family:var(--mo
 /* ── Collapsed panel + resize (2026-10-05: "status, flow, skill collapsed by default,
    showing the graph of what's happening") -- mini is a card on the top right; the
    sketch takes the rest of the screen. Width is dragged from the left edge. ── */
-.panel { width:var(--pw, 400px); }
-.panel.wide { width:var(--pww, 820px); }
+/* T11027 (her phone 12/3): the dragged width never runs past the screen -- on a 375 px phone a 400 px drawer cut 25 px off its left edge */
+.panel { width:min(var(--pw, 400px), 100vw); }
+.panel.wide { width:min(var(--pww, 820px), 100vw); }
 .panel.mini { width:var(--pw, 400px); top:68px; right:16px; bottom:auto; border:1px solid var(--border); border-radius:var(--radius);
   box-shadow:0 18px 48px rgba(0,0,0,.10); }
 .panel.mini .panel-body { display:none; }
@@ -992,7 +993,7 @@ body.saver .leaf-cap, body.still .leaf-cap { display:none !important; }
   </div>
 </div>
 
-<script src="js/public-filter.js?v=h91c78c09"></script>
+<script src="js/public-filter.js?v=h6743b1b2"></script>
 <script src="js/public-presence.js?v=20261022a-pub" defer="defer"></script>
 <script src="js/fleet-view.js?v=20261203fleet"></script>
 <script src="js/north-star-glyph.js?v=20261011v4"></script>
@@ -1003,7 +1004,7 @@ body.saver .leaf-cap, body.still .leaf-cap { display:none !important; }
 <script src="js/search-rank.js?v=20261122t9172"></script>
 <script src="js/map-fold.js?v=hbd0b3825"></script>
 <script src="js/public-live.js"></script>
-<script src="js/map.js?v=h8100b51d"></script>
+<script src="js/map.js?v=h194d3c77"></script>
 <script src="js/flow.js?v=20261014lazy"></script>
 <script src="js/public-time.js?v=20261022changes" defer="defer"></script>
 <script src="js/live.js?v=20261102done"></script>
