@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-06T05:03:54.987Z",
+ "generatedAt": "2026-12-06T08:25:33.830Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -4766,10 +4766,6 @@
     "tries": [
      {
       "d": "2026-11-20",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-20",
       "v": "unmeasured"
      },
      {
@@ -5083,6 +5079,10 @@
      {
       "d": "2026-12-06",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -5110,18 +5110,6 @@
      "links": [
       "northstar"
      ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-priority-by-numbers-t8808-page",
-     "label": "PRIORITY BY NUMBERS",
-     "status": "idle",
-     "why": "A page on my map that ranks what to work on next by measured numbers, not by gut feel.",
-     "statusLine": "built · being refined",
-     "caption": "A page on my map that ranks what to work on next by measured numbers, not by gut feel.",
-     "stage": "active",
-     "embed": "pages/feature-priority-by-numbers-t8808-page.html",
-     "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
@@ -5292,14 +5280,6 @@
        },
        {
         "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
         "v": "helped"
        },
        {
@@ -5524,6 +5504,14 @@
        },
        {
         "d": "2026-12-05",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-06",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-06",
         "v": "unmeasured"
        },
        {
@@ -5545,6 +5533,18 @@
       ],
       "stage": null
      },
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-priority-by-numbers-t8808-page",
+     "label": "PRIORITY BY NUMBERS",
+     "status": "idle",
+     "why": "A page on my map that ranks what to work on next by measured numbers, not by gut feel.",
+     "statusLine": "built · being refined",
+     "caption": "A page on my map that ranks what to work on next by measured numbers, not by gut feel.",
+     "stage": "active",
+     "embed": "pages/feature-priority-by-numbers-t8808-page.html",
+     "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -7925,6 +7925,8 @@
      "why": "Three times a day, reads every channel so the summary is true -- nothing listed as owed that was already answered.",
      "statusLine": "live",
      "caption": "Three times a day, reads every channel so the summary is true -- nothing listed as owed that was already answered.",
+     "stage": "plan",
+     "planned": true,
      "embed": "pages/daily-sync.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
@@ -13460,18 +13462,6 @@
    "parked": false,
    "children": [
     {
-     "id": "feature-source-audit-t7729-page",
-     "label": "SOURCE AUDIT PAGE",
-     "status": "idle",
-     "why": "A page that shows where each claim came from. The watcher flagged it when using it didn't go smoothly.",
-     "statusLine": "flagged · being improved",
-     "caption": "A page that shows where each claim came from.",
-     "stage": "active",
-     "embed": "pages/feature-source-audit-t7729-page.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "feature-source-audit-t9428-page",
      "label": "SOURCE AUDIT PAGE",
      "status": "idle",
@@ -13480,6 +13470,18 @@
      "caption": "Another page that checks sources.",
      "stage": "active",
      "embed": "pages/feature-source-audit-t9428-page.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-source-audit-t7729-page",
+     "label": "SOURCE AUDIT PAGE",
+     "status": "idle",
+     "why": "A page that shows where each claim came from. The watcher flagged it when using it didn't go smoothly.",
+     "statusLine": "flagged · being improved",
+     "caption": "A page that shows where each claim came from.",
+     "stage": "active",
+     "embed": "pages/feature-source-audit-t7729-page.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     }
