@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-06T09:15:58.249Z",
+ "generatedAt": "2026-12-06T15:18:35.256Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -2165,7 +2165,7 @@
       },
       {
        "t": "2026-12-06",
-       "v": 23
+       "v": 22
       }
      ]
     },
@@ -4692,7 +4692,7 @@
   {
    "id": "northstar",
    "label": "NORTH STAR MAP",
-   "status": "idle",
+   "status": "working",
    "why": "The map itself: every project and every agent, what moved, and what is next. A visual map of a whole life's work, true daily.",
    "statusLine": "active · used every day",
    "caption": "The map itself:",
@@ -4764,22 +4764,6 @@
      "partial": "2026-12-03"
     },
     "tries": [
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-21",
-      "v": "helped"
-     },
      {
       "d": "2026-11-21",
       "v": "unmeasured"
@@ -5083,6 +5067,22 @@
      {
       "d": "2026-12-06",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -5276,10 +5276,6 @@
        },
        {
         "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
         "v": "helped"
        },
        {
@@ -5504,6 +5500,10 @@
        },
        {
         "d": "2026-12-05",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-06",
         "v": "unmeasured"
        },
        {
@@ -8369,7 +8369,7 @@
         },
         {
          "t": "2026-12-06",
-         "v": 6
+         "v": 5
         }
        ]
       },
@@ -11771,7 +11771,7 @@
   {
    "id": "brain-running",
    "label": "RUNNING THE BRAIN",
-   "status": "idle",
+   "status": "working",
    "why": "The steady pulse, events, worker capacity and keeping everything tidy.",
    "statusLine": "noted this week",
    "caption": "The steady pulse, events, worker capacity and keeping everything tidy.",
@@ -14516,6 +14516,10 @@
      },
      {
       "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
       "v": "unmeasured"
      }
     ],
