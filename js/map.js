@@ -3353,6 +3353,7 @@ function openPanel(n, tab) {
         nameOf: id => FULL.e[id] && FULL.e[id].label || id
     });
     if (PMODE === "glance" && window.nsGlance) html += window.nsGlance(glanceOf(target, d));
+    if (!PUBLIC) html += `<div class="facts-slot" data-dot="${esc(target.id)}"><p style="margin:8px 2px;font-size:12px;color:var(--text-muted)">Now · reading the live record…</p></div>`;
     {
         const st = PUBLIC ? d.goalStory || target.goalStory : d.progress && d.progress.story;
         if (st && window.nsStoryBlock) html += window.nsStoryBlock(st, PUBLIC, PUBLIC ? String(d.why || "").replace(/<[^>]+>/g, "").split(/(?<=[.!?])\s/)[0] : null);
@@ -3413,6 +3414,7 @@ function openPanel(n, tab) {
     if (cs) fetch(macUrl("/api/dot-view?id=" + encodeURIComponent(cs.dataset.dot)), {
         cache: "no-store"
     }).then(r => r.ok ? r.json() : null).then(v => {
+        applyFacts(pBody, v);
         if (v && v.code && cs.isConnected) {
             cs.innerHTML = codeCard(v.code);
             if (PMODE !== "words") foldCards(cs);
@@ -3420,6 +3422,32 @@ function openPanel(n, tab) {
     }).catch(() => {});
     const nowEl = pBody.querySelector(".now-view");
     if (nowEl) fillNow(nowEl);
+    const fsl = pBody.querySelector(".facts-slot");
+    if (fsl && !cs && !nowEl) fetch(macUrl("/api/dot-view?id=" + encodeURIComponent(fsl.dataset.dot)), {
+        cache: "no-store"
+    }).then(r => r.ok ? r.json() : null).then(v => applyFacts(pBody, v)).catch(() => applyFacts(pBody, null));
+}
+
+function applyFacts(root, v) {
+    const sl = root && root.querySelector(".facts-slot");
+    if (!sl || !sl.isConnected) return;
+    if (!v || v.id !== sl.dataset.dot) {
+        if (!v) sl.innerHTML = '<p style="margin:8px 2px;font-size:12px;color:var(--red)">Now · could not read the live record</p>';
+        return;
+    }
+    const F = v.facts && !v.facts.error ? v.facts : null;
+    sl.innerHTML = F ? factsCard(F) : `<p style="margin:8px 2px;font-size:12px;color:var(--red)">Now · ${esc(v.facts && v.facts.error || "no facts for this dot")}</p>`;
+    if (!F) return;
+    const set = (k, n) => {
+        const b = root.querySelector(`.gl-tile[data-gl="${k}"]`);
+        if (b) {
+            b.querySelector("b").textContent = n;
+            b.classList.toggle(k === "needs" ? "red" : "wait", n > 0 && k !== "working");
+        }
+    };
+    set("needs", F.blocked.filter(x => x.hers).reduce((n, x) => n + x.ids.length, 0));
+    set("working", F.running.length);
+    set("waiting", F.blocked.filter(x => !x.hers).reduce((n, x) => n + x.ids.length, 0));
 }
 
 function panelMode() {
@@ -3519,6 +3547,10 @@ function nowHtml(v) {
     const ul = (rows, cls) => `<ul>${rows.join("")}</ul>`;
     let h = "";
     if (v.needsYou.length) h += card(`Needs you — ${v.needsYou.length}`, ul(v.needsYou.map(q => `<li class="hot"><b>${esc(q.title)}</b>${md(q)}</li>`)) + `<div class="ask" style="cursor:pointer" onclick="openInbox('${esc(v.id)}')">Answer in the inbox</div>`);
+    if (v.goal && v.facts && v.facts.goal && /^\s*goal owed by\b/i.test(v.goal.text || "")) v.goal = {
+        ...v.goal,
+        text: v.facts.goal.text
+    };
     if (v.goal) {
         const g = v.goal, o = g.open || {}, COLS = [ [ "research", "Research" ], [ "data", "Needs data" ], [ "her", "Needs you" ] ];
         const col = ([k, cap]) => {
@@ -3584,6 +3616,25 @@ function codeCard(c) {
     return `<div class="card code-card"><h4>Code ${muted("· read now from the repo")}</h4>${b}</div>`;
 }
 
+function factsCard(f) {
+    const muted = t => `<span style="color:var(--text-muted)">${t}</span>`;
+    const when = iso => {
+        const t = new Date(iso);
+        if (isNaN(t)) return "?";
+        const now = new Date, hm = t.toLocaleTimeString("en-US", {
+            hour: "numeric",
+            minute: "2-digit"
+        }).toLowerCase();
+        return t.toDateString() === now.toDateString() ? `${hm} today` : `${t.getMonth() + 1}/${t.getDate()} ${hm}`;
+    };
+    const lab = t => `<div style="font-size:11px;font-weight:600;color:var(--text-muted);margin:8px 0 3px;letter-spacing:.04em">${t}</div>`;
+    let b = lab("GOAL") + (f.goal ? `<p style="margin:0">${esc(f.goal.text)}</p><p style="margin:2px 0 0;font-size:11px">${muted(esc(f.goal.from))}</p>` : `<p style="margin:0;color:var(--red)">no goal on record</p>`);
+    b += lab("LAST RESULT") + (f.last ? `<p style="margin:0"><b>${esc(when(f.last.at))}</b> ${esc(f.last.text)}</p><p style="margin:2px 0 0;font-size:11px">${muted(esc(f.last.from))}</p>` : `<p style="margin:0;color:var(--text-muted)">no finished result on record</p>`);
+    b += lab(`RUNNING NOW · ${f.running.length}`) + (f.running.length ? `<ul>${f.running.map(r => `<li><b>${esc(r.id)}</b> ${esc(r.what)} ${muted("since " + esc(when(r.since)) + (r.dot && r.dot !== f.dot ? " · " + esc(r.dot) : ""))}</li>`).join("")}</ul>` : `<p style="margin:0;color:var(--text-muted)">nothing running on it</p>`);
+    b += lab(`BLOCKED · ${f.blocked.reduce((n, x) => n + x.ids.length, 0)}`) + (f.blocked.length ? `<ul>${f.blocked.map(x => `<li><b>${esc(x.ids.slice(0, 8).join(", "))}${x.ids.length > 8 ? " +" + (x.ids.length - 8) : ""}</b> <span style="color:${x.hers ? "var(--red)" : "var(--wait)"}">${esc(x.on)}</span></li>`).join("")}</ul>` : `<p style="margin:0;color:var(--text-muted)">nothing blocked</p>`);
+    return `<div class="card facts-card"><h4>Now ${muted("· read " + esc(when(f.at)) + " from the live record")}</h4>${b}</div>`;
+}
+
 function fillNow(el) {
     const id = el.dataset.dot;
     fetch(macUrl("/api/dot-view?id=" + encodeURIComponent(id)), {
@@ -3591,6 +3642,7 @@ function fillNow(el) {
     }).then(r => r.ok ? r.json() : null).then(v => {
         if (!(v && el.isConnected && el.dataset.dot === id)) return;
         el.innerHTML = nowHtml(v);
+        const pr = el.closest("#panel") || el.parentElement;
         if (el.parentElement && el.parentElement.querySelector("[data-glance]")) {
             foldCards(el);
             const set = (k, n) => {
@@ -3604,6 +3656,7 @@ function fillNow(el) {
             set("working", (v.working || []).length);
             set("waiting", (v.waiting || []).length);
         } else if (el.parentElement && el.parentElement.querySelector("details.fold")) foldCards(el);
+        if (pr) applyFacts(pr, v);
     }).catch(() => {});
 }
 
