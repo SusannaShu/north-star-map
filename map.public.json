@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-07T09:28:06.125Z",
+ "generatedAt": "2026-12-07T11:45:12.183Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -1629,8 +1629,13 @@
       {
        "t": "2026-11-30",
        "v": 7
+      },
+      {
+       "t": "2026-12-07",
+       "v": 0
       }
      ],
+     "partial": "2026-12-07",
      "note": "Talk counted from 10-09, typed chat from 11-03: earlier weeks undercount",
      "perPoint": [
       {
@@ -1644,6 +1649,7 @@
         24,
         12,
         1,
+        0,
         0
        ]
       },
@@ -1658,7 +1664,8 @@
         17,
         4,
         1,
-        1
+        1,
+        0
        ]
       },
       {
@@ -1672,7 +1679,8 @@
         40,
         58,
         12,
-        3
+        3,
+        0
        ]
       },
       {
@@ -1686,7 +1694,8 @@
         51,
         30,
         6,
-        2
+        2,
+        0
        ]
       },
       {
@@ -1700,7 +1709,8 @@
         14,
         4,
         3,
-        1
+        1,
+        0
        ]
       }
      ]
@@ -4795,7 +4805,7 @@
   {
    "id": "northstar",
    "label": "NORTH STAR MAP",
-   "status": "working",
+   "status": "idle",
    "why": "The map itself: every project and every agent, what moved, and what is next. A visual map of a whole life's work, true daily.",
    "statusLine": "active · used every day",
    "caption": "The map itself:",
@@ -5218,7 +5228,7 @@
     {
      "id": "brain-architecture",
      "label": "BRAIN ARCHITECTURE",
-     "status": "working",
+     "status": "idle",
      "why": "Swap the model and nothing is lost: the brain -- memory, rules, routines, triggers -- lives in North Star, not in any one agent. A nightly cold-start drill proves it.",
      "statusLine": "reopened · being reworked",
      "caption": "Swap the model and nothing is lost:",
@@ -5406,30 +5416,6 @@
         "v": "unmeasured"
        },
        {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-12-04",
-        "v": "unmeasured"
-       },
-       {
         "d": "2026-12-05",
         "v": "unmeasured"
        },
@@ -5551,6 +5537,30 @@
        },
        {
         "d": "2026-12-06",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-07",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-07",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-07",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-07",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-07",
+        "v": "unmeasured"
+       },
+       {
+        "d": "2026-12-07",
         "v": "unmeasured"
        },
        {
