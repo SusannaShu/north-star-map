@@ -3917,11 +3917,11 @@ async function renderChrome() {
         const p = partsOf(R);
         if (p) setAgentsInd(working, names, true, "", p);
     });
-    setUdInd(h.udMini);
+    setUdInd(null);
     LIVE = {
         working: working,
         workers: workers,
-        udMini: h.udMini || null
+        udMini: null
     };
     if (panelNode && panelNode.id === "__situation" && panel.classList.contains("open")) openSituationPanel();
     if (panelNode && panelNode.id === "__agents" && panel.classList.contains("open")) openAgentsPanel();
