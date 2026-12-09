@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-09T10:12:37.972Z",
+ "generatedAt": "2026-12-09T17:08:36.597Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -342,7 +342,7 @@
         },
         {
          "t": "2026-12-09",
-         "v": 41
+         "v": 40
         }
        ]
       },
@@ -711,7 +711,7 @@
       },
       {
        "t": "2026-12-09",
-       "v": 28
+       "v": 27
       }
      ]
     },
@@ -1028,7 +1028,7 @@
       },
       {
        "t": "2026-12-09",
-       "v": 35
+       "v": 34
       }
      ]
     },
@@ -1648,7 +1648,7 @@
       },
       {
        "t": "2026-12-07",
-       "v": 0
+       "v": 3
       }
      ],
      "partial": "2026-12-07",
@@ -1696,7 +1696,7 @@
         58,
         12,
         3,
-        0
+        2
        ]
       },
       {
@@ -1726,7 +1726,7 @@
         4,
         3,
         1,
-        0
+        1
        ]
       }
      ]
@@ -1753,10 +1753,6 @@
       "v": "unmeasured"
      },
      {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
       "d": "2026-11-21",
       "v": "unmeasured"
      },
@@ -2050,6 +2046,10 @@
      },
      {
       "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-09",
       "v": "unmeasured"
      }
     ],
@@ -2862,7 +2862,7 @@
       },
       {
        "t": "2026-12-09",
-       "v": 48
+       "v": 47
       }
      ]
     },
@@ -3057,7 +3057,7 @@
       },
       {
        "t": "2026-12-09",
-       "v": 35
+       "v": 34
       }
      ]
     },
@@ -5836,7 +5836,7 @@
       },
       {
        "t": "2026-12-09",
-       "v": 44
+       "v": 43
       }
      ]
     },
@@ -6327,7 +6327,7 @@
         },
         {
          "t": "2026-12-09",
-         "v": 26
+         "v": 25
         }
        ]
       },
@@ -6551,7 +6551,7 @@
       },
       {
        "t": "2026-12-09",
-       "v": 39
+       "v": 38
       }
      ]
     },
@@ -6957,7 +6957,7 @@
       },
       {
        "t": "2026-12-09",
-       "v": 57
+       "v": 56
       }
      ]
     },
@@ -9296,7 +9296,7 @@
       },
       {
        "t": "2026-12-09",
-       "v": 39
+       "v": 38
       }
      ]
     },
@@ -9909,7 +9909,7 @@
       },
       {
        "t": "2026-12-09",
-       "v": 59
+       "v": 58
       }
      ]
     },
@@ -12564,7 +12564,7 @@
       },
       {
        "t": "2026-12-09",
-       "v": 26
+       "v": 25
       }
      ]
     },
@@ -13351,7 +13351,7 @@
    "embed": "pages/rg-exception-cache-names-source.html",
    "visibility": "public",
    "parent": "rule-goals",
-   "parked": false,
+   "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
@@ -13366,7 +13366,7 @@
    "embed": "pages/rg-marking-urgent-system-work.html",
    "visibility": "public",
    "parent": "rule-goals",
-   "parked": false,
+   "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
@@ -13882,7 +13882,7 @@
   {
    "id": "mittens-daily-rule-goals",
    "label": "RULES AS GOALS",
-   "status": "idle",
+   "status": "dormant",
    "why": "A group that held rule goals for this branch. Each goal has moved to the work it serves.",
    "statusLine": "archived · goals moved",
    "caption": "A group that held rule goals for this branch.",
@@ -13890,14 +13890,14 @@
    "embed": "pages/mittens-daily-rule-goals.html",
    "visibility": "public",
    "parent": "mittens-daily",
-   "parked": false,
+   "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
    "id": "mittens-digital-rule-goals",
    "label": "RULES AS GOALS",
-   "status": "idle",
+   "status": "dormant",
    "why": "A group that held rule goals for this branch. Each goal has moved to the work it serves.",
    "statusLine": "archived · goals moved",
    "caption": "A group that held rule goals for this branch.",
@@ -13905,7 +13905,7 @@
    "embed": "pages/mittens-digital-rule-goals.html",
    "visibility": "public",
    "parent": "mittens-digital",
-   "parked": false,
+   "parked": true,
    "children": [
     {
      "id": "rg-permission-covers-reply-low",
@@ -13933,7 +13933,7 @@
    "embed": "pages/brain-context-flow-rule-goals.html",
    "visibility": "public",
    "parent": "brain-context-flow",
-   "parked": false,
+   "parked": true,
    "children": [
     {
      "id": "rg-because-pdfs-hold-what",
