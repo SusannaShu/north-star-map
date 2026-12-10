@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-10T14:19:30.571Z",
+ "generatedAt": "2026-12-10T17:03:55.716Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -338,7 +338,7 @@
         },
         {
          "t": "2026-12-10",
-         "v": 39
+         "v": 38
         }
        ]
       },
@@ -703,7 +703,7 @@
       },
       {
        "t": "2026-12-10",
-       "v": 26
+       "v": 25
       }
      ]
     },
@@ -1016,7 +1016,7 @@
       },
       {
        "t": "2026-12-10",
-       "v": 33
+       "v": 32
       }
      ]
     },
@@ -1586,7 +1586,7 @@
   {
    "id": "mittens",
    "label": "MITTENS",
-   "status": "working",
+   "status": "idle",
    "why": "All my bots, digital and physical: an assistant that talks, wearables that see and hear, and a soft robot that holds.",
    "statusLine": "active · in use",
    "caption": "All my bots, digital and physical:",
@@ -1720,10 +1720,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-21",
       "v": "unmeasured"
@@ -2022,6 +2018,10 @@
      },
      {
       "d": "2026-12-09",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-10",
       "v": "unmeasured"
      },
      {
@@ -2846,7 +2846,7 @@
       },
       {
        "t": "2026-12-10",
-       "v": 46
+       "v": 45
       }
      ]
     },
@@ -3033,7 +3033,7 @@
       },
       {
        "t": "2026-12-10",
-       "v": 33
+       "v": 32
       }
      ]
     },
@@ -5720,7 +5720,7 @@
       },
       {
        "t": "2026-12-10",
-       "v": 42
+       "v": 41
       }
      ]
     },
@@ -6215,7 +6215,7 @@
         },
         {
          "t": "2026-12-10",
-         "v": 24
+         "v": 23
         }
        ]
       },
@@ -6439,7 +6439,7 @@
       },
       {
        "t": "2026-12-10",
-       "v": 37
+       "v": 36
       }
      ]
     },
@@ -6850,10 +6850,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-10",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-10",
       "v": "unmeasured"
@@ -9172,7 +9168,7 @@
       },
       {
        "t": "2026-12-10",
-       "v": 37
+       "v": 36
       }
      ]
     },
@@ -9785,7 +9781,7 @@
       },
       {
        "t": "2026-12-10",
-       "v": 57
+       "v": 56
       }
      ]
     },
@@ -11054,18 +11050,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-10",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-10",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-10",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-10",
       "v": "unmeasured"
@@ -12436,7 +12420,7 @@
       },
       {
        "t": "2026-12-10",
-       "v": 24
+       "v": 23
       }
      ]
     },
@@ -13115,7 +13099,7 @@
   {
    "id": "rg-merges-one-already-there",
    "label": "RULES MERGE, NOT PILE",
-   "status": "idle",
+   "status": "dormant",
    "why": "A new rule should fold into the one already there rather than sit beside it as a near copy.",
    "statusLine": "noted · in progress",
    "caption": "A new rule should fold into the one already there rather than sit beside it as a near copy.",
@@ -13123,7 +13107,7 @@
    "embed": "pages/rg-merges-one-already-there.html",
    "visibility": "public",
    "parent": "rule-goals",
-   "parked": false,
+   "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
@@ -13297,7 +13281,7 @@
     "man-rules"
    ],
    "parent": "owner-decides",
-   "parked": false,
+   "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
