@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-10T13:08:21.314Z",
+ "generatedAt": "2026-12-10T14:09:14.982Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -1586,7 +1586,7 @@
   {
    "id": "mittens",
    "label": "MITTENS",
-   "status": "idle",
+   "status": "working",
    "why": "All my bots, digital and physical: an assistant that talks, wearables that see and hear, and a soft robot that holds.",
    "statusLine": "active · in use",
    "caption": "All my bots, digital and physical:",
@@ -3038,18 +3038,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-10",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-10",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-10",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-11",
       "v": "unmeasured"
@@ -4587,24 +4575,12 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-11-10",
-       "v": 32
-      },
-      {
-       "t": "2026-11-12",
-       "v": 0.81
-      },
-      {
-       "t": "2026-11-17",
-       "v": 0
+       "t": "2026-12-10",
+       "v": 29.2
       }
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-10",
-      "v": "helped"
-     },
      {
       "d": "2026-11-12",
       "v": "hurt"
@@ -6911,10 +6887,6 @@
       "v": "unmeasured"
      },
      {
-      "d": "2026-11-10",
-      "v": "unmeasured"
-     },
-     {
       "d": "2026-11-11",
       "v": "unmeasured"
      },
@@ -8536,10 +8508,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-10",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-11",
       "v": "unmeasured"
