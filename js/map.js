@@ -2578,8 +2578,8 @@ function draw() {
                 ctx.stroke();
             }
             {
-                const rc = !PUBLIC && (DETAILS[n.id] || {}).progress?.record;
-                if (rc && (rc.state === "unknown" || rc.attempt?.stalled)) {
+                const dd = DETAILS[n.id] || {}, rc = !PUBLIC && dd.progress?.record;
+                if (rc && (rc.state === "unknown" || rc.attempt?.stalled) || !PUBLIC && dd.gap) {
                     ctx.fillStyle = css("--red") || "#D32F2F";
                     ctx.beginPath();
                     ctx.arc(n.x + n.r * .72, n.y + n.r * .72, 3.4, 0, 7);
