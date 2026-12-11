@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-11T03:05:09.810Z",
+ "generatedAt": "2026-12-11T04:15:39.171Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -472,10 +472,6 @@
        "v": 0
       },
       {
-       "t": "2026-11-11",
-       "v": 0
-      },
-      {
        "t": "2026-11-13",
        "v": 0
       },
@@ -494,14 +490,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-11",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-11",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-11",
       "v": "helped"
