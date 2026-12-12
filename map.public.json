@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-12T05:08:26.173Z",
+ "generatedAt": "2026-12-12T06:16:13.764Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -1435,10 +1435,6 @@
     },
     "tries": [
      {
-      "d": "2026-11-12",
-      "v": "hurt"
-     },
-     {
       "d": "2026-11-13",
       "v": "hurt"
      },
@@ -2856,10 +2852,6 @@
     },
     "tries": [
      {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
       "d": "2026-11-13",
       "v": "unmeasured"
      },
@@ -3040,14 +3032,6 @@
      },
      {
       "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
       "v": "no effect"
      },
      {
@@ -3178,10 +3162,6 @@
      "points": [
       {
        "t": "2026-11-12",
-       "v": 65
-      },
-      {
-       "t": "2026-11-12",
        "v": 3
       },
       {
@@ -3231,14 +3211,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-12",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "helped"
-     },
      {
       "d": "2026-11-12",
       "v": "unmeasured"
@@ -4004,7 +3976,7 @@
   {
    "id": "lab-partnerships",
    "label": "LAB PARTNERSHIPS",
-   "status": "idle",
+   "status": "dormant",
    "why": "A university textiles lab whose knitting machines could make the soft robot's body instead of making it by hand.",
    "statusLine": "exploring",
    "caption": "A university textiles lab whose knitting machines could make the soft robot's body instead of making it by hand.",
@@ -4014,7 +3986,7 @@
     "robot-skin"
    ],
    "parent": "soft-robot",
-   "parked": false,
+   "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
@@ -5851,14 +5823,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-12",
       "v": "unmeasured"
@@ -11185,10 +11149,6 @@
     "tries": [
      {
       "d": "2026-11-12",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-12",
       "v": "unmeasured"
      },
      {
@@ -14535,10 +14495,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-12",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-12",
       "v": "unmeasured"
