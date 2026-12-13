@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-13T07:10:42.290Z",
+ "generatedAt": "2026-12-13T09:08:23.819Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -43,14 +43,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-13",
       "v": "unmeasured"
@@ -1041,10 +1033,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-14",
       "v": "no effect"
@@ -2820,10 +2808,6 @@
       "v": "unmeasured"
      },
      {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
       "d": "2026-11-15",
       "v": "no effect"
      },
@@ -3640,14 +3624,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-13",
       "v": "helped"
@@ -11076,14 +11052,6 @@
       "v": "unmeasured"
      },
      {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
-     {
       "d": "2026-11-14",
       "v": "unmeasured"
      },
@@ -14341,10 +14309,6 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-11-13",
-       "v": 0
-      },
-      {
        "t": "2026-11-15",
        "v": 0
       },
@@ -14363,10 +14327,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-13",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-15",
       "v": "unmeasured"
