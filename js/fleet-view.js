@@ -51,12 +51,18 @@
   }
 
   /** hers: f.machines [{key,name,agents,company,up,state,inUse}], f.devices [{name,type,state,inUse,battery,stale}], f.using [names] */
+  // ONE STATUS (R202612122326a46f): the Mac cells and the seats draw f.rows (loop/fleet.mjs stateRows) -- the same rows the phone's
+  // chat-tab strip draws (mittens-app lib/status/fleetStrip.ts). An older build without rows draws f.machines as before.
   function herHtml(f) {
-    const macs = (f.machines || []).map(m => {
-      const down = m.up === false, n = (m.agents || 0) + (m.company || 0), mj = (m.jobs || []).filter(j => !j.idle).length;
-      const st = m.inUse ? 'you are on it' : m.state;
-      return `<div class="fl-cell${m.inUse ? ' on' : ''}${down ? ' down' : ''}${m.up == null ? ' dim' : ''}" title="${esc(m.name)}: ${n} agent${n === 1 ? '' : 's'} working; ${esc(m.state)}">
-        <div class="fl-top">${svg(macIco(m))}${esc(m.name)}</div><div class="fl-n">${n}<small>agent${n === 1 ? '' : 's'}${mj ? ` · ${mj} job${mj === 1 ? '' : 's'}` : ''}</small></div><div class="fl-st">${esc(st)}</div></div>`;
+    const rows = Array.isArray(f.rows) ? f.rows : null;
+    const macRow = m => rows && rows.find(r => r.kind === 'machine' && r.place === m.key);
+    const shown = rows ? (f.machines || []).filter(m => macRow(m)) : (f.machines || []);
+    const macs = shown.map(m => {
+      const r = macRow(m), mj = (m.jobs || []).filter(j => !j.idle).length;
+      const down = r ? r.state === 'down' : m.up === false, n = r ? r.n : (m.agents || 0) + (m.company || 0);
+      const st = r ? r.doing : m.inUse ? 'you are on it' : m.state;
+      return `<div class="fl-cell${m.inUse ? ' on' : ''}${down ? ' down' : ''}${(r ? r.state === 'unknown' : m.up == null) ? ' dim' : ''}" title="${esc(m.name)}: ${n} agent${n === 1 ? '' : 's'} working; ${esc(m.state)}">
+        <div class="fl-top">${svg(macIco(m))}${esc(r ? r.title : m.name)}</div><div class="fl-n">${n}<small>agent${n === 1 ? '' : 's'}${mj ? ` · ${mj} job${mj === 1 ? '' : 's'}` : ''}</small></div><div class="fl-st">${esc(st)}</div></div>`;
     }).join('');
     const devs = (f.devices || []).map(d => {
       const dim = /no live signal|unknown|not connected|away/.test(d.state) || d.stale;
@@ -83,8 +89,11 @@
       const d = (m.drivenFrom || []).length ? [run('ssh in', `from ${(m.drivenFrom || []).map(macName).join(', ')}`, ((f.machines || []).flatMap(y => (y.drives || []).filter(z => z.to === m.key).map(z => z.by))).join(', '))] : [];
       return `<div class="fl-mac"><div class="fl-mh">${esc(m.name)}<small>${esc([(m.seats || []).length ? 'seats ' + m.seats.map(seatName).join(', ') : '', m.runsAt ? 'read ' + ago(m.runsAt) : ''].filter(Boolean).join(' · '))}</small></div>${[...o, ...w, ...r, ...j, ...d].join('')}</div>`;
     }).join('');
+    const seatRows = rows ? rows.filter(r => r.kind === 'seat') : [];
+    const seatsHtml = seatRows.map(r => `<div class="fl-cell${r.state === 'out' ? ' dim' : ''}" title="${esc(r.title)}: week ${r.pct}%${r.doing ? ' · ' + esc(r.doing) : ''}">
+        <div class="fl-top">${esc(r.title)}</div><div class="fl-n">${r.pct}<small>% week${r.state === 'out' ? ' · out' : ''}</small></div><div class="fl-st">${esc(r.doing || (r.state === 'out' ? 'used up' : 'room'))}</div></div>`).join('');
     const using = (f.using || []).length ? `<div class="fl-using">You are on <b>${(f.using || []).map(esc).join('</b> and <b>')}</b> now</div>` : '<div class="fl-using">Not on any device right now</div>';
-    return `<div class="fleet">${using}<div class="fl-h">AGENTS ON EACH MAC</div><div class="fl-grid">${macs}</div>${detail ? `<div class="fl-h">WHAT RUNS ON EACH MAC</div>${detail}` : ''}<div class="fl-h">DEVICES</div><div class="fl-grid">${devs}</div></div>`;
+    return `<div class="fleet">${using}<div class="fl-h">AGENTS ON EACH MAC</div><div class="fl-grid">${macs}</div>${detail ? `<div class="fl-h">WHAT RUNS ON EACH MAC</div>${detail}` : ''}${seatsHtml ? `<div class="fl-h">SEATS</div><div class="fl-grid">${seatsHtml}</div>` : ''}<div class="fl-h">DEVICES</div><div class="fl-grid">${devs}</div></div>`;
   }
   /** public: f.machines [{label,agents,up}], f.devices [{type,state,inUse}] -- counts and fixed words only */
   function publicHtml(f) {
