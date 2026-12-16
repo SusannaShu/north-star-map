@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-16T21:25:05.784Z",
+ "generatedAt": "2026-12-16T21:37:25.969Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -476,21 +476,6 @@
        "round": 1
       }
      },
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "outreach-hub",
-     "label": "OUTREACH HUB",
-     "status": "idle",
-     "why": "This is one place for my outreach records and the automation around them.",
-     "statusLine": "in progress",
-     "caption": "This is one place for my outreach records and the automation around them.",
-     "stage": "active",
-     "embed": "pages/outreach-hub.html",
-     "visibility": "public",
-     "links": [
-      "outreach"
-     ],
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
@@ -1079,36 +1064,6 @@
    "parked": false,
    "children": [
     {
-     "id": "susu-map-pin-accuracy",
-     "label": "MAP PIN ACCURACY",
-     "status": "done",
-     "why": "I am making the pins on my map land exactly where they belong.",
-     "statusLine": "in progress",
-     "caption": "I am making the pins on my map land exactly where they belong.",
-     "stage": "active",
-     "embed": "pages/susu-map-pin-accuracy.html",
-     "visibility": "public",
-     "links": [
-      "susu-map"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "susu-map-daily-posts",
-     "label": "SUSU MAP DAILY POSTS",
-     "status": "done",
-     "why": "I want a daily post about what's on the map, so people have a reason to come back to it.",
-     "statusLine": "just started",
-     "caption": "I want a daily post about what's on the map, so people have a reason to come back to it.",
-     "stage": "active",
-     "embed": "pages/susu-map-daily-posts.html",
-     "visibility": "public",
-     "links": [
-      "susu-map"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "feature-crowd-check",
      "label": "CROWD CHECK",
      "status": "idle",
@@ -1139,41 +1094,6 @@
    "parent": "mittens",
    "parked": false,
    "children": [
-    {
-     "id": "proactive-rules",
-     "label": "PROACTIVE RULES",
-     "status": "done",
-     "why": "When Mittens should speak first, call instead of notify, and check the right apps before asking -- enough context, never everything.",
-     "statusLine": "merged into a newer feature",
-     "caption": "When Mittens should speak first, call instead of notify, and check the right apps before asking -- enough context, never everything.",
-     "stage": "done",
-     "embed": "pages/proactive-rules.html",
-     "visibility": "public",
-     "links": [
-      "mittens-proactive",
-      "context-graph",
-      "map-upkeep",
-      "mw-blind",
-      "mw-calls"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "how-about-the-question-threads",
-     "label": "TEST THREAD",
-     "status": "done",
-     "why": "A test run briefly made this thread dot. It was merged back into its parent.",
-     "statusLine": "merged · test leftover",
-     "caption": "A test run briefly made this thread dot.",
-     "stage": "done",
-     "embed": "pages/how-about-the-question-threads.html",
-     "visibility": "public",
-     "links": [
-      "mittens-daily",
-      "outing-thread"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
     {
      "id": "meeting-notes",
      "label": "MEETING NOTES",
@@ -1275,21 +1195,6 @@
      "stage": "done",
      "embed": "pages/ref-mittens-style.html",
      "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "why-is-it-taking-so",
-     "label": "WHY MITTENS RUNS SLOW",
-     "status": "idle",
-     "why": "I looked into why Mittens can take so long, and whether anything notices and fixes a problem on its own.",
-     "statusLine": "looking into it",
-     "caption": "I looked into why Mittens can take so long, and whether anything notices and fixes a problem on its own.",
-     "stage": "active",
-     "embed": "pages/why-is-it-taking-so.html",
-     "visibility": "public",
-     "links": [
-      "content-references"
-     ],
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -1411,22 +1316,6 @@
    "parked": false,
    "children": [
     {
-     "id": "content-cleanup",
-     "label": "CONTENT CLEAN-UP",
-     "status": "idle",
-     "why": "Raw video material piles up fast, so I'm adding a rule that clears it out once a cut is finished.",
-     "statusLine": "proposal ready · waiting on my yes",
-     "caption": "Raw video material piles up fast, so I'm adding a rule that clears it out once a cut is finished.",
-     "stage": "plan",
-     "planned": true,
-     "embed": "pages/content-cleanup.html",
-     "visibility": "public",
-     "links": [
-      "housekeeping"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "mittens-icon",
      "label": "MITTENS ICON",
      "status": "idle",
@@ -1438,8 +1327,7 @@
      "embed": "pages/mittens-icon.html",
      "visibility": "public",
      "links": [
-      "brand-style",
-      "today-page-north-star-icon"
+      "brand-style"
      ],
      "embedCaption": "what it is · how it works · where it sits"
     },
@@ -2099,53 +1987,6 @@
    "parked": false,
    "children": [
     {
-     "id": "muscle-papers",
-     "label": "MUSCLE PAPERS",
-     "status": "done",
-     "why": "Sixteen biohybrid-muscle papers (2014-2026) read and taught visually: one mechanism and three numbers each. Takeaway: living muscle gives 0.1-2.9 mN -- a living demo patch, not the mover.",
-     "statusLine": "merged into the lab dot",
-     "caption": "Sixteen biohybrid-muscle papers (2014-2026) read and taught visually:",
-     "stage": "done",
-     "embed": "pages/muscle-papers.html",
-     "visibility": "public",
-     "links": [
-      "biohybrid-muscle",
-      "lab-access"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "cuddle-vision",
-     "label": "VISION",
-     "status": "done",
-     "why": "A soft robot that holds -- warm fluid skin, textile body, breathing that syncs to yours. Care you can hold, accessible outside romance, gender and family norms. The reason the hardware line exists.",
-     "statusLine": "paper + zine",
-     "caption": "A soft robot that holds -- warm fluid skin, textile body, breathing that syncs to yours.",
-     "stage": "done",
-     "images": [
-      "img/paper-spread.jpg",
-      "img/zine-spread.jpg"
-     ],
-     "embed": "pages/cuddle-vision.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "skin-materials",
-     "label": "MATERIALS",
-     "status": "done",
-     "why": "The Warm Skin v1 parts list -- muscle, bladder, warmth, sensing, control.",
-     "statusLine": "parts arriving",
-     "caption": "The Warm Skin v1 parts list -- muscle, bladder, warmth, sensing, control.",
-     "stage": "done",
-     "images": [
-      "img/warm-skin-layers.jpg"
-     ],
-     "embed": "pages/skin-materials.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "cuddle-bot-paper",
      "label": "CUDDLE BOT PAPER",
      "status": "idle",
@@ -2182,24 +2023,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
-     "id": "three-actuators",
-     "label": "THREE ACTUATORS",
-     "status": "done",
-     "why": "Which muscle for v1: electrohydraulic (HASEL), the electrofluidic fibre, or living muscle cells. Decided on room and signature, not performance: HASEL first, electrofluidic in v2, living muscle needs an institution.",
-     "statusLine": "decided: HASEL first",
-     "caption": "Which muscle for v1:",
-     "stage": "done",
-     "embed": "pages/three-actuators.html",
-     "visibility": "public",
-     "links": [
-      "electrofluidic",
-      "biohybrid-muscle",
-      "lab-access",
-      "skin-build"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "muscle-recipe",
      "label": "MUSCLE RECIPE",
      "status": "idle",
@@ -2210,24 +2033,8 @@
      "embed": "pages/muscle-recipe.html",
      "visibility": "public",
      "links": [
-      "muscle-papers",
       "biohybrid-muscle",
       "lab-access"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "robot-skin-2",
-     "label": "ROBOT SKIN",
-     "status": "idle",
-     "why": "This is the working thread for the soft skin I am building for my robot.",
-     "statusLine": "in progress",
-     "caption": "This is the working thread for the soft skin I am building for my robot.",
-     "stage": "active",
-     "embed": "pages/robot-skin-2.html",
-     "visibility": "public",
-     "links": [
-      "robot-skin"
      ],
      "embedCaption": "what it is · how it works · where it sits"
     },
@@ -2314,21 +2121,6 @@
      "caption": "Engineered muscle and biohybrid robots:",
      "planned": true,
      "embed": "pages/biohybrid-muscle.html",
-     "visibility": "public",
-     "links": [
-      "muscle-papers"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "wet-lab",
-     "label": "WET LAB",
-     "status": "done",
-     "why": "Where cells can be grown: cleanrooms open to startups at published rates; cell culture needs a sponsor or a commercial wet lab.",
-     "statusLine": "researching access",
-     "caption": "Where cells can be grown:",
-     "stage": "done",
-     "embed": "pages/wet-lab.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     },
@@ -2440,24 +2232,7 @@
      "embed": "pages/code-architecture-tree-2.html",
      "visibility": "public",
      "links": [
-      "code-architecture-tree",
       "northstar"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-access-check-gate",
-     "label": "ACCESS CHECK GATE",
-     "status": "idle",
-     "why": "Before an agent says it will fix something, it checks that it can actually do it, so the same gap doesn't come back later.",
-     "statusLine": "plan",
-     "caption": "Before an agent says it will fix something, it checks that it can actually do it, so the same gap doesn't come back later.",
-     "stage": "plan",
-     "planned": true,
-     "embed": "pages/feature-access-check-gate.html",
-     "visibility": "public",
-     "links": [
-      "mittens"
      ],
      "embedCaption": "what it is · how it works · where it sits"
     }
@@ -2491,21 +2266,6 @@
    "parent": "devhub",
    "parked": false,
    "children": [
-    {
-     "id": "rule-saves-need-review",
-     "label": "RULE SAVES REVIEWED",
-     "status": "idle",
-     "why": "When my agents learn a new rule, it gets checked before it becomes part of the manual. This keeps bad rules from spreading.",
-     "statusLine": "in progress",
-     "caption": "When my agents learn a new rule, it gets checked before it becomes part of the manual.",
-     "stage": "active",
-     "embed": "pages/rule-saves-need-review.html",
-     "visibility": "public",
-     "links": [
-      "manual-map"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
     {
      "id": "rg-gets-accepted-minute-arrives",
      "label": "INSTANT ACCEPT, TESTED PUSH",
@@ -2870,37 +2630,6 @@
      "embed": "pages/guardian-angel.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "start-without-wearables",
-     "label": "START WITHOUT WEARABLES",
-     "status": "idle",
-     "why": "Mittens should be useful from day one with just a phone, so wearables become an upgrade rather than a requirement.",
-     "statusLine": "thinking it through",
-     "caption": "Mittens should be useful from day one with just a phone, so wearables become an upgrade rather than a requirement.",
-     "stage": "plan",
-     "planned": true,
-     "embed": "pages/start-without-wearables.html",
-     "visibility": "public",
-     "links": [
-      "wearables"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "wearables-2",
-     "label": "WEARABLES",
-     "status": "idle",
-     "why": "This is where I work through the devices that give my assistant eyes and ears.",
-     "statusLine": "in progress",
-     "caption": "This is where I work through the devices that give my assistant eyes and ears.",
-     "stage": "active",
-     "embed": "pages/wearables-2.html",
-     "visibility": "public",
-     "links": [
-      "wearables"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
     }
    ],
    "embedCaption": "what it is · how it works · where it sits"
@@ -3134,23 +2863,7 @@
     }
    ],
    "parked": false,
-   "children": [
-    {
-     "id": "portfolio-2",
-     "label": "PORTFOLIO",
-     "status": "done",
-     "why": "A duplicate portfolio dot that the map's tidy pass merged back into the main one.",
-     "statusLine": "merged · duplicate",
-     "caption": "A duplicate portfolio dot that the map's tidy pass merged back into the main one.",
-     "stage": "done",
-     "embed": "pages/portfolio-2.html",
-     "visibility": "public",
-     "links": [
-      "portfolio"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -3322,36 +3035,6 @@
      "stage": "active",
      "embed": "pages/disk.html",
      "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "housekeeping-nightly-chrome-ai-model",
-     "label": "NIGHTLY BROWSER CLEANUP",
-     "status": "idle",
-     "why": "A nightly housekeeping rule keeps the browser's built-in AI model from piling up on my machine.",
-     "statusLine": "live · every night",
-     "caption": "A nightly housekeeping rule keeps the browser's built-in AI model from piling up on my machine.",
-     "stage": "active",
-     "embed": "pages/housekeeping-nightly-chrome-ai-model.html",
-     "visibility": "public",
-     "links": [
-      "housekeeping"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "chrome-flashing-open-render-scripts",
-     "label": "BROWSER FLASH FIX",
-     "status": "done",
-     "why": "Some of my render scripts kept flashing a browser window open, so I am making them run quietly.",
-     "statusLine": "fixing",
-     "caption": "Some of my render scripts kept flashing a browser window open, so I am making them run quietly.",
-     "stage": "active",
-     "embed": "pages/chrome-flashing-open-render-scripts.html",
-     "visibility": "public",
-     "links": [
-      "housekeeping"
-     ],
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -3579,21 +3262,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
-     "id": "devices",
-     "label": "DEVICES",
-     "status": "idle",
-     "why": "A duplicate devices dot that got folded back into the main one.",
-     "statusLine": "merged · duplicate",
-     "caption": "A duplicate devices dot that got folded back into the main one.",
-     "stage": "done",
-     "embed": "pages/devices.html",
-     "visibility": "public",
-     "links": [
-      "mittens-digital"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "mittens-ask-guard",
      "label": "EVERY ASK BECOMES A TASK",
      "status": "idle",
@@ -3607,18 +3275,6 @@
       "mittens-self-improve",
       "mittens-chat-threads"
      ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-phone-route-map",
-     "label": "PHONE ROUTE MAP",
-     "status": "idle",
-     "why": "The phone app should draw routes on a map clearly, not just list them.",
-     "statusLine": "active · redesign needed",
-     "caption": "The phone app should draw routes on a map clearly, not just list them.",
-     "stage": "active",
-     "embed": "pages/feature-phone-route-map.html",
-     "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -3759,7 +3415,6 @@
      "embed": "pages/howto-proactive.html",
      "visibility": "public",
      "links": [
-      "proactive-rules",
       "mittens-daily",
       "map-upkeep",
       "context-graph",
@@ -4133,7 +3788,6 @@
    },
    "links": [
     "mittens-daily",
-    "proactive-rules",
     "map-upkeep"
    ],
    "parent": "manual-map",
@@ -4650,21 +4304,6 @@
    "parked": false,
    "children": [
     {
-     "id": "north-star-map",
-     "label": "NORTH STAR MAP",
-     "status": "idle",
-     "why": "This is the working thread for the map that holds my projects and agents.",
-     "statusLine": "in progress",
-     "caption": "This is the working thread for the map that holds my projects and agents.",
-     "stage": "active",
-     "embed": "pages/north-star-map.html",
-     "visibility": "public",
-     "links": [
-      "northstar"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "brain-architecture",
      "label": "BRAIN ARCHITECTURE",
      "status": "idle",
@@ -5046,18 +4685,6 @@
       "stage": null
      },
      "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-priority-by-numbers-t8808-page",
-     "label": "PRIORITY BY NUMBERS",
-     "status": "idle",
-     "why": "A page on my map that ranks what to work on next by measured numbers, not by gut feel.",
-     "statusLine": "built · being refined",
-     "caption": "A page on my map that ranks what to work on next by measured numbers, not by gut feel.",
-     "stage": "active",
-     "embed": "pages/feature-priority-by-numbers-t8808-page.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
     }
    ],
    "embedCaption": "what it is · how it works · where it sits"
@@ -5256,21 +4883,16 @@
    "links": [
     "soft-robot",
     "robot-skin",
-    "muscle-papers",
     "mittens",
     "actuation",
-    "three-actuators",
     "electrofluidic",
     "skin-build",
-    "skin-materials",
     "lab-access",
     "bench-or-cleanroom",
-    "wet-lab",
     "biohybrid-muscle",
     "muscle-recipe",
     "skin-research",
     "cuddle-bot-paper",
-    "cuddle-vision",
     "mittens-speaker",
     "lab-partnerships",
     "context-graph",
@@ -5280,7 +4902,6 @@
     "nightly-reflection",
     "mittens-knows",
     "mittens-proactive",
-    "proactive-rules",
     "mittens-daily",
     "need-her-once",
     "action-tree",
@@ -5300,7 +4921,6 @@
     "neural-band-cursor",
     "aurora",
     "aurora-market",
-    "small-models",
     "ns-talk",
     "mw-call-voice",
     "mittens-barge-in",
@@ -5611,152 +5231,6 @@
      "embed": "pages/feature-band-tap-exit-gesture.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-lens-card-auto-hide",
-     "label": "LENS CARD AUTO-HIDE",
-     "status": "idle",
-     "why": "Cards on my glasses display should hide on their own when they're done, without me tapping to dismiss them. The system should see what's on the lens and decide.",
-     "statusLine": "in progress",
-     "caption": "Cards on my glasses display should hide on their own when they're done, without me tapping to dismiss them.",
-     "stage": "active",
-     "embed": "pages/feature-lens-card-auto-hide.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "score",
-       "label": "improve-loop score",
-       "points": [
-        {
-         "t": "2026-11-19",
-         "v": 36
-        },
-        {
-         "t": "2026-11-20",
-         "v": 36
-        },
-        {
-         "t": "2026-11-21",
-         "v": 36
-        },
-        {
-         "t": "2026-11-22",
-         "v": 35
-        },
-        {
-         "t": "2026-11-23",
-         "v": 33
-        },
-        {
-         "t": "2026-11-24",
-         "v": 32
-        },
-        {
-         "t": "2026-11-25",
-         "v": 30
-        },
-        {
-         "t": "2026-11-26",
-         "v": 28
-        },
-        {
-         "t": "2026-11-27",
-         "v": 26
-        },
-        {
-         "t": "2026-11-28",
-         "v": 24
-        },
-        {
-         "t": "2026-11-29",
-         "v": 22
-        },
-        {
-         "t": "2026-11-30",
-         "v": 21
-        },
-        {
-         "t": "2026-12-01",
-         "v": 19
-        },
-        {
-         "t": "2026-12-02",
-         "v": 17
-        },
-        {
-         "t": "2026-12-03",
-         "v": 10
-        },
-        {
-         "t": "2026-12-04",
-         "v": 28
-        },
-        {
-         "t": "2026-12-05",
-         "v": 28
-        },
-        {
-         "t": "2026-12-06",
-         "v": 28
-        },
-        {
-         "t": "2026-12-07",
-         "v": 28
-        },
-        {
-         "t": "2026-12-08",
-         "v": 26
-        },
-        {
-         "t": "2026-12-09",
-         "v": 24
-        },
-        {
-         "t": "2026-12-10",
-         "v": 23
-        },
-        {
-         "t": "2026-12-11",
-         "v": 21
-        },
-        {
-         "t": "2026-12-12",
-         "v": 19
-        },
-        {
-         "t": "2026-12-13",
-         "v": 17
-        },
-        {
-         "t": "2026-12-14",
-         "v": 15
-        },
-        {
-         "t": "2026-12-15",
-         "v": 13
-        },
-        {
-         "t": "2026-12-16",
-         "v": 12
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-19",
-        "v": "unmeasured"
-       },
-       {
-        "d": "2026-11-19",
-        "v": "no effect"
-       }
-      ],
-      "stage": {
-       "at": 0,
-       "round": 1
-      }
-     },
-     "embedCaption": "what it is · how it works · where it sits"
     }
    ],
    "embedCaption": "what it is · how it works · where it sits"
@@ -5773,23 +5247,7 @@
    "visibility": "public",
    "parent": "watch-picks",
    "parked": false,
-   "children": [
-    {
-     "id": "watch-redesign-2",
-     "label": "WATCH REDESIGN",
-     "status": "idle",
-     "why": "This is the working thread for making my watch board worth reading.",
-     "statusLine": "in progress",
-     "caption": "This is the working thread for making my watch board worth reading.",
-     "stage": "active",
-     "embed": "pages/watch-redesign-2.html",
-     "visibility": "public",
-     "links": [
-      "watch-redesign"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -5804,28 +5262,11 @@
    "visibility": "public",
    "links": [
     "mittens",
-    "mittens-digital",
-    "proactive-rules"
+    "mittens-digital"
    ],
    "parent": "mittens-knows",
    "parked": false,
-   "children": [
-    {
-     "id": "situations",
-     "label": "SITUATIONS",
-     "status": "idle",
-     "why": "This is where I think through what the system should do in each situation it meets.",
-     "statusLine": "in progress",
-     "caption": "This is where I think through what the system should do in each situation it meets.",
-     "stage": "active",
-     "embed": "pages/situations.html",
-     "visibility": "public",
-     "links": [
-      "mittens-scenarios"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -6089,21 +5530,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
-     "id": "atahualpa",
-     "label": "ATAHUALPA",
-     "status": "done",
-     "why": "A history learning episode my agent made for me.",
-     "statusLine": "episode made",
-     "caption": "A history learning episode my agent made for me.",
-     "stage": "active",
-     "embed": "pages/atahualpa.html",
-     "visibility": "public",
-     "links": [
-      "learn-with-mittens"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "podcast-youtube-episode-watch",
      "label": "EPISODE WATCH",
      "status": "done",
@@ -6346,338 +5772,6 @@
    "parked": false,
    "children": [
     {
-     "id": "starting-what-now",
-     "label": "TEST THREAD",
-     "status": "done",
-     "why": "A test run briefly made this thread dot. It was merged back into its parent.",
-     "statusLine": "merged · test leftover",
-     "caption": "A test run briefly made this thread dot.",
-     "stage": "done",
-     "embed": "pages/starting-what-now.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "wait-why-are-you-fixing",
-     "label": "TEST THREAD",
-     "status": "done",
-     "why": "A test run briefly made this thread dot. It was merged back into its parent.",
-     "statusLine": "merged · test leftover",
-     "caption": "A test run briefly made this thread dot.",
-     "stage": "done",
-     "embed": "pages/wait-why-are-you-fixing.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk",
-      "talk-voice"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "is-that-why-the-memory",
-     "label": "TEST THREAD",
-     "status": "done",
-     "why": "A test run briefly made this thread dot. It was merged back into its parent.",
-     "statusLine": "merged · test leftover",
-     "caption": "A test run briefly made this thread dot.",
-     "stage": "done",
-     "embed": "pages/is-that-why-the-memory.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "are-you-just-stupider-on",
-     "label": "TEST THREAD",
-     "status": "done",
-     "why": "A test run briefly made this thread dot. It was merged back into its parent.",
-     "statusLine": "merged · test leftover",
-     "caption": "A test run briefly made this thread dot.",
-     "stage": "done",
-     "embed": "pages/are-you-just-stupider-on.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "something-that-dies",
-     "label": "TEST LEAK FIXED",
-     "status": "done",
-     "why": "A test's sample title leaked onto the real map. It was merged away, and tests now run without touching the map.",
-     "statusLine": "merged · tests now isolated",
-     "caption": "A test's sample title leaked onto the real map.",
-     "stage": "done",
-     "embed": "pages/something-that-dies.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "slowjob-5000-build-the-thing",
-     "label": "TEST LEAK FIXED",
-     "status": "done",
-     "why": "A test's sample title leaked onto the real map. It was merged away, and tests now run without touching the map.",
-     "statusLine": "merged · tests now isolated",
-     "caption": "A test's sample title leaked onto the real map.",
-     "stage": "done",
-     "embed": "pages/slowjob-5000-build-the-thing.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "hang-build-the-dummy-thing",
-     "label": "TEST LEAK FIXED",
-     "status": "done",
-     "why": "A test's sample title leaked onto the real map. It was merged away, and tests now run without touching the map.",
-     "statusLine": "merged · tests now isolated",
-     "caption": "A test's sample title leaked onto the real map.",
-     "stage": "done",
-     "embed": "pages/hang-build-the-dummy-thing.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "linger-then-finish",
-     "label": "TEST LEAK FIXED",
-     "status": "done",
-     "why": "A test's sample title leaked onto the real map. It was merged away, and tests now run without touching the map.",
-     "statusLine": "merged · tests now isolated",
-     "caption": "A test's sample title leaked onto the real map.",
-     "stage": "done",
-     "embed": "pages/linger-then-finish.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "podcast-youtube-episode-watch-2",
-     "label": "EPISODE WATCH",
-     "status": "idle",
-     "why": "A duplicate that was folded into the main episode watch.",
-     "statusLine": "merged",
-     "caption": "A duplicate that was folded into the main episode watch.",
-     "stage": "done",
-     "embed": "pages/podcast-youtube-episode-watch-2.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "podcast-youtube-episode-watch-3",
-     "label": "EPISODE WATCH",
-     "status": "idle",
-     "why": "A duplicate that was folded into the main episode watch.",
-     "statusLine": "merged",
-     "caption": "A duplicate that was folded into the main episode watch.",
-     "stage": "done",
-     "embed": "pages/podcast-youtube-episode-watch-3.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "podcast-youtube-episode-watch-4",
-     "label": "EPISODE WATCH",
-     "status": "idle",
-     "why": "A duplicate that was folded into the main episode watch.",
-     "statusLine": "merged",
-     "caption": "A duplicate that was folded into the main episode watch.",
-     "stage": "done",
-     "embed": "pages/podcast-youtube-episode-watch-4.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "podcast-youtube-episode-watch-5",
-     "label": "EPISODE WATCH",
-     "status": "idle",
-     "why": "A duplicate that was folded into the main episode watch.",
-     "statusLine": "merged",
-     "caption": "A duplicate that was folded into the main episode watch.",
-     "stage": "done",
-     "embed": "pages/podcast-youtube-episode-watch-5.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "podcast-youtube-episode-watch-6",
-     "label": "EPISODE WATCH",
-     "status": "idle",
-     "why": "A duplicate that was folded into the main episode watch.",
-     "statusLine": "merged",
-     "caption": "A duplicate that was folded into the main episode watch.",
-     "stage": "done",
-     "embed": "pages/podcast-youtube-episode-watch-6.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "podcast-youtube-episode-watch-7",
-     "label": "EPISODE WATCH",
-     "status": "idle",
-     "why": "A duplicate that was folded into the main episode watch.",
-     "statusLine": "merged",
-     "caption": "A duplicate that was folded into the main episode watch.",
-     "stage": "done",
-     "embed": "pages/podcast-youtube-episode-watch-7.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "you-mean-meeting-mode-2",
-     "label": "MEETING MODE",
-     "status": "idle",
-     "why": "A duplicate that was folded into the main meeting mode thread.",
-     "statusLine": "merged",
-     "caption": "A duplicate that was folded into the main meeting mode thread.",
-     "stage": "done",
-     "embed": "pages/you-mean-meeting-mode-2.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "talk-calls",
-     "label": "TALK & CALLS",
-     "status": "idle",
-     "why": "This is the working thread for speaking with my assistant by voice and by phone.",
-     "statusLine": "in progress",
-     "caption": "This is the working thread for speaking with my assistant by voice and by phone.",
-     "stage": "active",
-     "embed": "pages/talk-calls.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "left-to-do",
-     "label": "LEFT TO DO",
-     "status": "idle",
-     "why": "This is a running look at what still remains to be finished.",
-     "statusLine": "in progress",
-     "caption": "This is a running look at what still remains to be finished.",
-     "stage": "active",
-     "embed": "pages/left-to-do.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "did-ceo-not-say-anything",
-     "label": "LEAD AGENT SIGN-OFF",
-     "status": "idle",
-     "why": "I checked whether the lead agent had agreed or objected while working through the rules Mittens follows.",
-     "statusLine": "in progress",
-     "caption": "I checked whether the lead agent had agreed or objected while working through the rules Mittens follows.",
-     "stage": "active",
-     "embed": "pages/did-ceo-not-say-anything.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "did-the-ceo-not-say",
-     "label": "LEAD AGENT REVIEW",
-     "status": "idle",
-     "why": "I checked whether the lead agent had weighed in on the map of how-to manuals.",
-     "statusLine": "in progress",
-     "caption": "I checked whether the lead agent had weighed in on the map of how-to manuals.",
-     "stage": "active",
-     "embed": "pages/did-the-ceo-not-say.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "is-anyone-seeing-what-s",
-     "label": "SILENT AUDIO GAPS",
-     "status": "idle",
-     "why": "Mittens could go quiet in the middle of a conversation with no sign of what was happening. The audio is back and I am fixing the gaps.",
-     "statusLine": "working toward one all-knowing agent",
-     "caption": "Mittens could go quiet in the middle of a conversation with no sign of what was happening.",
-     "stage": "active",
-     "embed": "pages/is-anyone-seeing-what-s.html",
-     "visibility": "public",
-     "links": [
-      "wait-why-are-you-fixing",
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "can-you-remind-me-what",
-     "label": "STRATEGY LEARNING RECAP",
-     "status": "idle",
-     "why": "I asked Mittens to remind me where we left off while learning about business strategy.",
-     "statusLine": "in progress",
-     "caption": "I asked Mittens to remind me where we left off while learning about business strategy.",
-     "stage": "active",
-     "embed": "pages/can-you-remind-me-what.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "yeah-why-is-the-accent",
-     "label": "MITTENS VOICE QUALITY",
-     "status": "idle",
-     "why": "The voice picked up background noise and laughed at the end of lines for no reason. I am working on making it sound natural.",
-     "statusLine": "being tuned",
-     "caption": "The voice picked up background noise and laughed at the end of lines for no reason.",
-     "stage": "active",
-     "embed": "pages/yeah-why-is-the-accent.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "why-is-it-being-overloaded",
      "label": "WORKER OVERLOAD FIX",
      "status": "idle",
@@ -6686,36 +5780,6 @@
      "caption": "The main machine was overloaded by our own repeat jobs, not by leftovers.",
      "stage": "active",
      "embed": "pages/why-is-it-being-overloaded.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "showing-steps-and-what-to",
-     "label": "LIVE BUILD STEPS",
-     "status": "idle",
-     "why": "I want the system to show the steps and what to do next in real time while the robot skin gets built.",
-     "statusLine": "idea · in progress",
-     "caption": "I want the system to show the steps and what to do next in real time while the robot skin gets built.",
-     "stage": "active",
-     "embed": "pages/showing-steps-and-what-to.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "mittens-voice-quality",
-     "label": "MITTENS VOICE QUALITY",
-     "status": "idle",
-     "why": "I am tuning how Mittens sounds so the voice stays clear and natural.",
-     "statusLine": "folded into voice work",
-     "caption": "I am tuning how Mittens sounds so the voice stays clear and natural.",
-     "stage": "active",
-     "embed": "pages/mittens-voice-quality.html",
      "visibility": "public",
      "links": [
       "ns-talk"
@@ -6954,8 +6018,6 @@
      "embed": "pages/howto-self-check.html",
      "visibility": "public",
      "links": [
-      "brain-tidy-plan",
-      "one-pulse",
       "brain-architecture",
       "action-tree",
       "learn-with-mittens"
@@ -7535,37 +6597,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
-     "id": "phone-calls",
-     "label": "PHONE CALLS",
-     "status": "idle",
-     "why": "This is the working thread for talking with my assistant over a phone call.",
-     "statusLine": "in progress",
-     "caption": "This is the working thread for talking with my assistant over a phone call.",
-     "stage": "active",
-     "embed": "pages/phone-calls.html",
-     "visibility": "public",
-     "links": [
-      "talk-phone-calls"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "you-didn-t-catch-any",
-     "label": "CALL VOICE ROLLBACK",
-     "status": "idle",
-     "why": "When a new voice sounds worse on a call, I want to be able to go back to the last good one.",
-     "statusLine": "being fixed",
-     "caption": "When a new voice sounds worse on a call, I want to be able to go back to the last good one.",
-     "stage": "active",
-     "embed": "pages/you-didn-t-catch-any.html",
-     "visibility": "public",
-     "links": [
-      "talk-phone-calls",
-      "nothing-ran-didn-t-hear"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "feature-facetime-auto-recording",
      "label": "CALL AUTO RECORDING",
      "status": "idle",
@@ -7578,19 +6609,6 @@
      "links": [
       "northstar"
      ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-auto-record-calls",
-     "label": "AUTO RECORD CALLS",
-     "status": "idle",
-     "why": "When the app notices a video call, it should start recording on its own so nothing gets missed.",
-     "statusLine": "plan",
-     "caption": "When the app notices a video call, it should start recording on its own so nothing gets missed.",
-     "stage": "plan",
-     "planned": true,
-     "embed": "pages/feature-auto-record-calls.html",
-     "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -7609,38 +6627,7 @@
    "visibility": "public",
    "parent": "ns-talk",
    "parked": false,
-   "children": [
-    {
-     "id": "sichuanese-dialect-transcription",
-     "label": "DIALECT TRANSCRIPTION",
-     "status": "done",
-     "why": "I am working on live transcription that can follow a regional dialect, not only the standard language.",
-     "statusLine": "in progress",
-     "caption": "I am working on live transcription that can follow a regional dialect, not only the standard language.",
-     "stage": "active",
-     "embed": "pages/sichuanese-dialect-transcription.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk-live-stt"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "live-transcription",
-     "label": "LIVE TRANSCRIPTION",
-     "status": "idle",
-     "why": "This is the working thread for turning speech into text as it happens.",
-     "statusLine": "in progress",
-     "caption": "This is the working thread for turning speech into text as it happens.",
-     "stage": "active",
-     "embed": "pages/live-transcription.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk-live-stt"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -7710,21 +6697,6 @@
      "embed": "intro.html",
      "visibility": "public",
      "embedCaption": "the landing story"
-    },
-    {
-     "id": "why-are-questions-that-should",
-     "label": "QUESTION ROUTING",
-     "status": "idle",
-     "why": "Questions a worker can answer should go to a worker, not to me. Routing is much better, but the assistant still promises work and then forgets it.",
-     "statusLine": "routing questions to workers · cards next",
-     "caption": "Questions a worker can answer should go to a worker, not to me.",
-     "stage": "active",
-     "embed": "pages/why-are-questions-that-should.html",
-     "visibility": "public",
-     "links": [
-      "ns-public"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
     },
     {
      "id": "north-star-as-product",
@@ -8037,23 +7009,7 @@
    },
    "parent": "mittens-digital",
    "parked": false,
-   "children": [
-    {
-     "id": "mittens-architecture-2",
-     "label": "MITTENS ARCHITECTURE",
-     "status": "idle",
-     "why": "This is where I work out how the parts of my assistant fit together.",
-     "statusLine": "in progress",
-     "caption": "This is where I work out how the parts of my assistant fit together.",
-     "stage": "active",
-     "embed": "pages/mittens-architecture-2.html",
-     "visibility": "public",
-     "links": [
-      "mittens-architecture"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -8121,21 +7077,6 @@
       "soft-robot"
      ],
      "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "landing",
-     "label": "LANDING",
-     "status": "idle",
-     "why": "This is the working thread for the landing page.",
-     "statusLine": "in progress",
-     "caption": "This is the working thread for the landing page.",
-     "stage": "active",
-     "embed": "pages/landing.html",
-     "visibility": "public",
-     "links": [
-      "portfolio-landing"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
     }
    ],
    "embedCaption": "what it is · how it works · where it sits"
@@ -8152,44 +7093,7 @@
    "visibility": "public",
    "parent": "learn-with-mittens",
    "parked": false,
-   "children": [
-    {
-     "id": "learn-ep-linear-algebra-1",
-     "label": "LINEAR ALGEBRA ONE",
-     "status": "idle",
-     "why": "A first episode on vectors: adding them, scaling them, and the dot product as a measure of how alike two things are.",
-     "statusLine": "ready",
-     "caption": "A first episode on vectors:",
-     "stage": "done",
-     "embed": "pages/learn-ep-linear-algebra-1.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "learn-ep-business-strategy",
-     "label": "BUSINESS EPISODE",
-     "status": "done",
-     "why": "An episode on who we sell to, what we sell and how each product launches, ending with open questions.",
-     "statusLine": "ready",
-     "caption": "An episode on who we sell to, what we sell and how each product launches, ending with open questions.",
-     "stage": "done",
-     "embed": "pages/learn-ep-business-strategy.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "learn-ep-content-attention",
-     "label": "WHO GETS ATTENTION",
-     "status": "done",
-     "why": "An episode on who holds attention in short video and why, and what my first cut got wrong.",
-     "statusLine": "episode done",
-     "caption": "An episode on who holds attention in short video and why, and what my first cut got wrong.",
-     "stage": "done",
-     "embed": "pages/learn-ep-content-attention.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -8228,48 +7132,7 @@
    ],
    "parent": "brain-running",
    "parked": false,
-   "children": [
-    {
-     "id": "action-tree-mittens-decides-small",
-     "label": "AGENT DECIDES SMALL CARDS",
-     "status": "idle",
-     "why": "My agent now handles small decisions on its own so only the bigger ones come to me.",
-     "statusLine": "being built",
-     "caption": "My agent now handles small decisions on its own so only the bigger ones come to me.",
-     "stage": "active",
-     "embed": "pages/action-tree-mittens-decides-small.html",
-     "visibility": "public",
-     "links": [
-      "action-tree",
-      "northstar"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-action-tree-panel",
-     "label": "ACTION TREE PANEL",
-     "status": "idle",
-     "why": "I want the action tree to show what matters with clear visuals and much less crammed text.",
-     "statusLine": "redesign in progress",
-     "caption": "I want the action tree to show what matters with clear visuals and much less crammed text.",
-     "stage": "active",
-     "embed": "pages/feature-action-tree-panel.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-clear-owners-own-everything",
-     "label": "OWNERS OWN EVERYTHING",
-     "status": "idle",
-     "why": "Each part of the system has an agent owner that handles everything for it. I hear about it only when it's done or truly needs me.",
-     "statusLine": "met · merged into action tree",
-     "caption": "Each part of the system has an agent owner that handles everything for it.",
-     "stage": "done",
-     "embed": "pages/rg-clear-owners-own-everything.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -8416,24 +7279,7 @@
    ],
    "parent": "ui-experience",
    "parked": false,
-   "children": [
-    {
-     "id": "north-star-intro-animation-pop",
-     "label": "INTRO ANIMATION",
-     "status": "done",
-     "why": "The map's intro animation now plays only as a pop-up, not every time.",
-     "statusLine": "in progress",
-     "caption": "The map's intro animation now plays only as a pop-up, not every time.",
-     "stage": "active",
-     "embed": "pages/north-star-intro-animation-pop.html",
-     "visibility": "public",
-     "links": [
-      "ui-style",
-      "northstar"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -8460,56 +7306,8 @@
      "embed": "pages/stack-audit.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "portfolio-media-on-cloudflare-r2",
-     "label": "PORTFOLIO MEDIA HOSTING",
-     "status": "done",
-     "why": "I am moving my portfolio's videos and images to cloud storage so they load fast.",
-     "statusLine": "merged into site and media",
-     "caption": "I am moving my portfolio's videos and images to cloud storage so they load fast.",
-     "stage": "done",
-     "embed": "pages/portfolio-media-on-cloudflare-r2.html",
-     "visibility": "public",
-     "links": [
-      "portfolio"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "dev-hub-launcher-portfolio-preview",
-     "label": "PORTFOLIO PREVIEW LAUNCHER",
-     "status": "done",
-     "why": "My dev hub can now launch a live preview of my portfolio.",
-     "statusLine": "merged into site and media",
-     "caption": "My dev hub can now launch a live preview of my portfolio.",
-     "stage": "done",
-     "embed": "pages/dev-hub-launcher-portfolio-preview.html",
-     "visibility": "public",
-     "links": [
-      "portfolio"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
     }
    ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "mittens-makes-calls-for-her",
-   "label": "AGENT MAKES CALLS",
-   "status": "done",
-   "why": "My agent can place phone calls for me and handle the conversation.",
-   "statusLine": "in progress",
-   "caption": "My agent can place phone calls for me and handle the conversation.",
-   "stage": "active",
-   "embed": "pages/mittens-makes-calls-for-her.html",
-   "visibility": "public",
-   "links": [
-    "mittens"
-   ],
-   "parent": "talk-phone-calls",
-   "parked": true,
-   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -8662,68 +7460,7 @@
    },
    "parent": "mittens",
    "parked": false,
-   "children": [
-    {
-     "id": "mittens-name-in-every-session",
-     "label": "MITTENS NAME EVERYWHERE",
-     "status": "idle",
-     "why": "Every session with my agent starts with the same name, so it feels like one companion.",
-     "statusLine": "in progress",
-     "caption": "Every session with my agent starts with the same name, so it feels like one companion.",
-     "stage": "active",
-     "embed": "pages/mittens-name-in-every-session.html",
-     "visibility": "public",
-     "links": [
-      "mittens"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "i-think-mittens-is-just",
-     "label": "MITTENS AND NORTH STAR",
-     "status": "idle",
-     "why": "Mittens is how I talk to the system, and North Star is where the work and the map live. I am rebuilding both around that split.",
-     "statusLine": "rethinking the map around projects",
-     "caption": "Mittens is how I talk to the system, and North Star is where the work and the map live.",
-     "stage": "active",
-     "embed": "pages/i-think-mittens-is-just.html",
-     "visibility": "public",
-     "links": [
-      "mittens"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "mittens-rules",
-     "label": "MITTENS RULES",
-     "status": "idle",
-     "why": "This is where I set the rules for how my assistant should act.",
-     "statusLine": "in progress",
-     "caption": "This is where I set the rules for how my assistant should act.",
-     "stage": "active",
-     "embed": "pages/mittens-rules.html",
-     "visibility": "public",
-     "links": [
-      "mittens"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "the-new-openclaw",
-     "label": "THE NEW OPENCLAW",
-     "status": "idle",
-     "why": "My vision of one agent that helps with both life and work.",
-     "statusLine": "folded into the vision",
-     "caption": "My vision of one agent that helps with both life and work.",
-     "stage": "active",
-     "embed": "pages/the-new-openclaw.html",
-     "visibility": "public",
-     "links": [
-      "mittens-vision"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -8736,40 +7473,9 @@
    "stage": "active",
    "embed": "pages/mittens-proactive.html",
    "visibility": "public",
-   "links": [
-    "proactive-rules"
-   ],
    "parent": "mittens-daily",
    "parked": false,
-   "children": [
-    {
-     "id": "mittens-speaks-first",
-     "label": "MITTENS SPEAKS FIRST",
-     "status": "idle",
-     "why": "My assistant should be able to start a conversation when it has something useful to say, not only reply.",
-     "statusLine": "in progress",
-     "caption": "My assistant should be able to start a conversation when it has something useful to say, not only reply.",
-     "stage": "active",
-     "embed": "pages/mittens-speaks-first.html",
-     "visibility": "public",
-     "links": [
-      "mittens-proactive"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-reminders-match-her-day",
-     "label": "REMINDERS KNOW WHAT'S DONE",
-     "status": "done",
-     "why": "A reminder should never tell me to do something I already did. I turned this rule into a goal that counts misfires, and the target is none.",
-     "statusLine": "met · no misses lately",
-     "caption": "A reminder should never tell me to do something I already did.",
-     "stage": "active",
-     "embed": "pages/rg-reminders-match-her-day.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -8795,39 +7501,7 @@
    },
    "parent": "portfolio",
    "parked": false,
-   "children": [
-    {
-     "id": "mittens-soft-robot-film-dark",
-     "label": "SOFT ROBOT FILM",
-     "status": "done",
-     "why": "I am making a dark version of the short film about my soft robot companion.",
-     "statusLine": "merged into the scenes",
-     "caption": "I am making a dark version of the short film about my soft robot companion.",
-     "stage": "done",
-     "embed": "pages/mittens-soft-robot-film-dark.html",
-     "visibility": "public",
-     "links": [
-      "portfolio-mittens-scenes",
-      "portfolio"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "mittens-scenes",
-     "label": "MITTENS SCENES",
-     "status": "idle",
-     "why": "This is the working thread for the scenes that show Mittens in action.",
-     "statusLine": "in progress",
-     "caption": "This is the working thread for the scenes that show Mittens in action.",
-     "stage": "active",
-     "embed": "pages/mittens-scenes.html",
-     "visibility": "public",
-     "links": [
-      "portfolio-mittens-scenes"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -9059,51 +7733,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
-     "id": "music",
-     "label": "MUSIC",
-     "status": "done",
-     "why": "I can ask Mittens to play music, and it plays through the app and glasses.",
-     "statusLine": "built · merged into playback",
-     "caption": "I can ask Mittens to play music, and it plays through the app and glasses.",
-     "stage": "done",
-     "embed": "pages/music.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "today-page-north-star-icon",
-     "label": "TODAY PAGE ICON",
-     "status": "idle",
-     "why": "A North Star icon on the app's today screen, so the map is one tap away.",
-     "statusLine": "in progress",
-     "caption": "A North Star icon on the app's today screen, so the map is one tap away.",
-     "stage": "active",
-     "embed": "pages/today-page-north-star-icon.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "mittens-app-2",
-     "label": "MITTENS APP",
-     "status": "idle",
-     "why": "This is the working thread for the phone app I use to talk with my assistant.",
-     "statusLine": "in progress",
-     "caption": "This is the working thread for the phone app I use to talk with my assistant.",
-     "stage": "active",
-     "embed": "pages/mittens-app-2.html",
-     "visibility": "public",
-     "links": [
-      "mittens-app"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "mittens-ui-parity",
      "label": "I CAN DO WHAT MITTENS DOES",
      "status": "idle",
@@ -9128,18 +7757,6 @@
      "links": [
       "mittens-app"
      ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-chat-notifications",
-     "label": "CHAT NOTIFICATIONS",
-     "status": "idle",
-     "why": "Messages my agent sends me in chat should notify me too, not only automated alerts.",
-     "statusLine": "active · in progress",
-     "caption": "Messages my agent sends me in chat should notify me too, not only automated alerts.",
-     "stage": "active",
-     "embed": "pages/feature-chat-notifications.html",
-     "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -9313,37 +7930,6 @@
    "parked": false,
    "children": [
     {
-     "id": "chat-cards-close-button-on",
-     "label": "CARD CLOSE BUTTON",
-     "status": "idle",
-     "why": "Every card in my agent's chat now has a close button, so I can clear them fast.",
-     "statusLine": "in progress · tackling stale cards",
-     "caption": "Every card in my agent's chat now has a close button, so I can clear them fast.",
-     "stage": "active",
-     "embed": "pages/chat-cards-close-button-on.html",
-     "visibility": "public",
-     "links": [
-      "mittens-chat-threads",
-      "mittens-digital"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "chat-threads",
-     "label": "CHAT THREADS",
-     "status": "idle",
-     "why": "This is the working thread for how conversations are kept separate and tied to the map.",
-     "statusLine": "in progress",
-     "caption": "This is the working thread for how conversations are kept separate and tied to the map.",
-     "stage": "active",
-     "embed": "pages/chat-threads.html",
-     "visibility": "public",
-     "links": [
-      "mittens-chat-threads"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "feature-me-agent-all-filter",
      "label": "CHAT THREAD FILTER",
      "status": "idle",
@@ -9395,112 +7981,7 @@
    "visibility": "public",
    "parent": "ns-talk",
    "parked": false,
-   "children": [
-    {
-     "id": "what-do-you-say-i",
-     "label": "OVERNIGHT TRUST",
-     "status": "idle",
-     "why": "I want to be able to count on the work done overnight and find it finished and correct.",
-     "statusLine": "in progress",
-     "caption": "I want to be able to count on the work done overnight and find it finished and correct.",
-     "stage": "active",
-     "embed": "pages/what-do-you-say-i.html",
-     "visibility": "public",
-     "links": [
-      "wake-report"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "mittens-desktop-panels",
-   "label": "DESKTOP PANELS",
-   "status": "done",
-   "why": "My agent shows its work in panels on my desktop so I can see what it's doing at a glance.",
-   "statusLine": "being built",
-   "caption": "My agent shows its work in panels on my desktop so I can see what it's doing at a glance.",
-   "stage": "active",
-   "embed": "pages/mittens-desktop-panels.html",
-   "visibility": "public",
-   "links": [
-    "mittens-desktop",
-    "mittens-knows"
-   ],
-   "parent": "mittens-knows",
-   "parked": true,
    "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "question-watcher-works-answer-trim",
-   "label": "QUESTION WATCHER",
-   "status": "done",
-   "why": "My agent notices open questions and answers them first. It works, and a shorter answer style is waiting on my yes.",
-   "statusLine": "works · trim awaits approval",
-   "caption": "My agent notices open questions and answers them first.",
-   "stage": "active",
-   "embed": "pages/question-watcher-works-answer-trim.html",
-   "visibility": "public",
-   "links": [
-    "mittens-daily"
-   ],
-   "parent": "mittens-proactive",
-   "parked": true,
-   "children": [
-    {
-     "id": "promised-hand-it-to-a",
-     "label": "PROMISE FOLLOW-THROUGH",
-     "status": "idle",
-     "why": "When my assistant says it handed work to a worker, that should really have happened. A watcher checks that promises are kept.",
-     "statusLine": "in progress",
-     "caption": "When my assistant says it handed work to a worker, that should really have happened.",
-     "stage": "active",
-     "embed": "pages/promised-hand-it-to-a.html",
-     "visibility": "public",
-     "links": [
-      "question-watcher-works-answer-trim",
-      "mittens-proactive"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "from-t3083-the-one-architect",
-   "label": "NEEDS-ME GATE",
-   "status": "done",
-   "why": "I fixed the step that decides what really needs me, so stale cards stop piling up.",
-   "statusLine": "fixed · moved to architecture",
-   "caption": "I fixed the step that decides what really needs me, so stale cards stop piling up.",
-   "stage": "done",
-   "embed": "pages/from-t3083-the-one-architect.html",
-   "visibility": "public",
-   "links": [
-    "ns-talk"
-   ],
-   "parent": "ns-talk",
-   "parked": true,
-   "children": [
-    {
-     "id": "hows-architect-research-and-did",
-     "label": "ARCHITECT RESEARCH CHECK",
-     "status": "idle",
-     "why": "I asked how the architect research was going and whether my last request got through. It now sits with the main architecture work.",
-     "statusLine": "folded into architecture",
-     "caption": "I asked how the architect research was going and whether my last request got through.",
-     "stage": "active",
-     "embed": "pages/hows-architect-research-and-did.html",
-     "visibility": "public",
-     "links": [
-      "from-t3083-the-one-architect",
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -9539,24 +8020,7 @@
    ],
    "parent": "ns-talk",
    "parked": false,
-   "children": [
-    {
-     "id": "barge-in",
-     "label": "BARGE-IN",
-     "status": "idle",
-     "why": "I can interrupt Mittens mid-sentence and it stops to listen.",
-     "statusLine": "folded into its twin",
-     "caption": "I can interrupt Mittens mid-sentence and it stops to listen.",
-     "stage": "active",
-     "embed": "pages/barge-in.html",
-     "visibility": "public",
-     "links": [
-      "mittens-barge-in",
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -9576,24 +8040,7 @@
    ],
    "parent": "ns-daily-loops",
    "parked": false,
-   "children": [
-    {
-     "id": "mem-census-watchdog",
-     "label": "MEMORY WATCHDOG",
-     "status": "done",
-     "why": "A watchdog that keeps count of what is using memory on my machines, so runaway jobs get caught early.",
-     "statusLine": "merged into watchdog",
-     "caption": "A watchdog that keeps count of what is using memory on my machines, so runaway jobs get caught early.",
-     "stage": "done",
-     "embed": "pages/mem-census-watchdog.html",
-     "visibility": "public",
-     "links": [
-      "watchdog",
-      "ns-daily-loops"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -9612,60 +8059,7 @@
    ],
    "parent": "wearables",
    "parked": false,
-   "children": [
-    {
-     "id": "speaker-mic",
-     "label": "SPEAKER + MIC",
-     "status": "idle",
-     "why": "The sound hardware that lets Mittens hear and speak.",
-     "statusLine": "folded into its twin",
-     "caption": "The sound hardware that lets Mittens hear and speak.",
-     "stage": "active",
-     "embed": "pages/speaker-mic.html",
-     "visibility": "public",
-     "links": [
-      "mittens-speaker",
-      "wearables"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "app-zoom-waits-install-data",
-   "label": "APP ZOOM + DATA PLAN",
-   "status": "done",
-   "why": "Zoom in the reading app is waiting to be installed, and a plan for where its data lives is waiting on my approval.",
-   "statusLine": "waiting on install",
-   "caption": "Zoom in the reading app is waiting to be installed, and a plan for where its data lives is waiting on my approval.",
-   "stage": "active",
-   "embed": "pages/app-zoom-waits-install-data.html",
-   "visibility": "public",
-   "links": [
-    "read-to-me",
-    "learn-with-mittens"
-   ],
-   "parent": "learn-with-mittens",
-   "parked": true,
-   "children": [
-    {
-     "id": "app-zoom-waits-install-data-2",
-     "label": "APP ZOOM + DATA PLAN",
-     "status": "idle",
-     "why": "Zoom in the app is waiting on the next install, and I am planning where the data should live.",
-     "statusLine": "folded into its twin",
-     "caption": "Zoom in the app is waiting on the next install, and I am planning where the data should live.",
-     "stage": "active",
-     "embed": "pages/app-zoom-waits-install-data-2.html",
-     "visibility": "public",
-     "links": [
-      "app-zoom-waits-install-data",
-      "learn-with-mittens"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -9680,24 +8074,7 @@
    "visibility": "public",
    "parent": "ns-public",
    "parked": false,
-   "children": [
-    {
-     "id": "work-in-threads-2",
-     "label": "WORK IN THREADS",
-     "status": "idle",
-     "why": "Each piece of work lives in its own chat thread, tied to one dot on the map.",
-     "statusLine": "folded into its twin",
-     "caption": "Each piece of work lives in its own chat thread, tied to one dot on the map.",
-     "stage": "active",
-     "embed": "pages/work-in-threads-2.html",
-     "visibility": "public",
-     "links": [
-      "work-in-threads",
-      "ns-public"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -9731,38 +8108,6 @@
    "parent": "aurora",
    "parked": false,
    "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "learn-ep-french-1",
-   "label": "FRENCH EPISODE ONE",
-   "status": "done",
-   "why": "A short French lesson built from sentences about my own day. Each one is read at normal speed, then slowly, with a gap for me to repeat it.",
-   "statusLine": "ready",
-   "caption": "A short French lesson built from sentences about my own day.",
-   "stage": "done",
-   "embed": "pages/learn-ep-french-1.html",
-   "visibility": "public",
-   "parent": "learn-episodes",
-   "parked": true,
-   "children": [
-    {
-     "id": "ep-french-1-your-wednesday",
-     "label": "FRENCH EPISODE ONE",
-     "status": "idle",
-     "why": "A first French lesson episode built around everyday life.",
-     "statusLine": "folded into its twin",
-     "caption": "A first French lesson episode built around everyday life.",
-     "stage": "active",
-     "embed": "pages/ep-french-1-your-wednesday.html",
-     "visibility": "public",
-     "links": [
-      "learn-ep-french-1",
-      "learn-episodes"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -9801,24 +8146,7 @@
    ],
    "parent": "mittens-digital",
    "parked": false,
-   "children": [
-    {
-     "id": "thread-architecture-2",
-     "label": "THREAD ARCHITECTURE",
-     "status": "idle",
-     "why": "How chat threads connect to dots and agents across the system.",
-     "statusLine": "folded into its twin",
-     "caption": "How chat threads connect to dots and agents across the system.",
-     "stage": "active",
-     "embed": "pages/thread-architecture-2.html",
-     "visibility": "public",
-     "links": [
-      "thread-architecture",
-      "mittens-digital"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -9833,24 +8161,7 @@
    "visibility": "public",
    "parent": "susu-map",
    "parked": false,
-   "children": [
-    {
-     "id": "daily-free-list",
-     "label": "DAILY FREE LIST",
-     "status": "idle",
-     "why": "A short list of free things, made automatically each day.",
-     "statusLine": "folded into its twin",
-     "caption": "A short list of free things, made automatically each day.",
-     "stage": "active",
-     "embed": "pages/daily-free-list.html",
-     "visibility": "public",
-     "links": [
-      "susu-daily",
-      "susu-map"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -9865,42 +8176,6 @@
    "embed": "pages/portfolio-chapters.html",
    "visibility": "public",
    "parent": "portfolio",
-   "parked": false,
-   "children": [
-    {
-     "id": "scroll-chapters",
-     "label": "SCROLL CHAPTERS",
-     "status": "idle",
-     "why": "The portfolio tells its story in chapters as you scroll.",
-     "statusLine": "folded into its twin",
-     "caption": "The portfolio tells its story in chapters as you scroll.",
-     "stage": "active",
-     "embed": "pages/scroll-chapters.html",
-     "visibility": "public",
-     "links": [
-      "portfolio-chapters",
-      "portfolio"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "code-architecture-tree",
-   "label": "CODE ARCHITECTURE TREE",
-   "status": "done",
-   "why": "Every coding project gets its own branch that mirrors the real codebase, so anyone can see how each thing is built.",
-   "statusLine": "built · code tree on every coded dot",
-   "caption": "Every coding project gets its own branch that mirrors the real codebase, so anyone can see how each thing is built.",
-   "stage": "active",
-   "embed": "pages/code-architecture-tree.html",
-   "visibility": "public",
-   "links": [
-    "northstar",
-    "action-tree"
-   ],
-   "parent": "ui-experience",
    "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -9917,24 +8192,7 @@
    "visibility": "public",
    "parent": "daily-content",
    "parked": false,
-   "children": [
-    {
-     "id": "brand-style-2",
-     "label": "BRAND STYLE",
-     "status": "idle",
-     "why": "The shared look and feel across my projects.",
-     "statusLine": "folded into its twin",
-     "caption": "The shared look and feel across my projects.",
-     "stage": "active",
-     "embed": "pages/brand-style-2.html",
-     "visibility": "public",
-     "links": [
-      "brand-style",
-      "daily-content"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -9962,29 +8220,10 @@
     "stage": null
    },
    "links": [
-    "context-architecture",
-    "latest-wins"
+    "context-architecture"
    ],
    "parent": "brain-deciding",
    "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "open-button-crash-fix",
-   "label": "OPEN BUTTON CRASH FIX",
-   "status": "done",
-   "why": "I am fixing a crash in the app that happens around the open button.",
-   "statusLine": "in progress",
-   "caption": "I am fixing a crash in the app that happens around the open button.",
-   "stage": "active",
-   "embed": "pages/open-button-crash-fix.html",
-   "visibility": "public",
-   "links": [
-    "mittens-app"
-   ],
-   "parent": "mittens-app",
-   "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
@@ -10021,18 +8260,6 @@
    "parked": false,
    "children": [
     {
-     "id": "podcast-episode-collections",
-     "label": "PODCAST EPISODE COLLECTIONS",
-     "status": "done",
-     "why": "I group podcast episodes into collections so they are easier to follow.",
-     "statusLine": "merged into the podcast",
-     "caption": "I group podcast episodes into collections so they are easier to follow.",
-     "stage": "done",
-     "embed": "pages/podcast-episode-collections.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "feature-screensaver-podcast-widget",
      "label": "SCREENSAVER PODCAST WIDGET",
      "status": "idle",
@@ -10045,18 +8272,6 @@
      "links": [
       "learn-with-mittens"
      ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-podcast-cover-art",
-     "label": "PODCAST COVER ART",
-     "status": "done",
-     "why": "Cover art for the podcast with the assistant character redrawn smaller, cuter and softer.",
-     "statusLine": "in progress",
-     "caption": "Cover art for the podcast with the assistant character redrawn smaller, cuter and softer.",
-     "stage": "active",
-     "embed": "pages/feature-podcast-cover-art.html",
-     "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -10259,18 +8474,6 @@
    "parked": false,
    "children": [
     {
-     "id": "pendant-no-flip",
-     "label": "NO-FLIP SHAPE",
-     "status": "idle",
-     "why": "I want the pendant to stay facing out while I move. I'm testing shapes that won't tip over.",
-     "statusLine": "shapes tested · picking one",
-     "caption": "I want the pendant to stay facing out while I move.",
-     "stage": "active",
-     "embed": "pages/pendant-no-flip.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "pendant-pre-sale",
      "label": "PENDANT PRE-SALE",
      "status": "done",
@@ -10287,38 +8490,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
-     "id": "pendant-brand-moodboard",
-     "label": "PENDANT MOODBOARD",
-     "status": "done",
-     "why": "I'm collecting the look and feel for the pendant's brand before I design it.",
-     "statusLine": "collecting references",
-     "caption": "I'm collecting the look and feel for the pendant's brand before I design it.",
-     "stage": "active",
-     "embed": "pages/pendant-brand-moodboard.html",
-     "visibility": "public",
-     "links": [
-      "pendant",
-      "wearables"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "pendant-brand-direction",
-     "label": "PENDANT BRAND DIRECTION",
-     "status": "done",
-     "why": "Turning the moodboard into a clear brand direction for the pendant.",
-     "statusLine": "shaping the direction",
-     "caption": "Turning the moodboard into a clear brand direction for the pendant.",
-     "stage": "active",
-     "embed": "pages/pendant-brand-direction.html",
-     "visibility": "public",
-     "links": [
-      "pendant-brand-moodboard",
-      "wearables"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "pendant-electronics-check",
      "label": "PENDANT ELECTRONICS CHECK",
      "status": "done",
@@ -10331,18 +8502,6 @@
      "links": [
       "wearables"
      ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-pendant-auto-recording",
-     "label": "PENDANT AUTO RECORDING",
-     "status": "idle",
-     "why": "I want the pendant to notice on its own when something is worth recording and start by itself. Then I don't have to remember to press anything.",
-     "statusLine": "planned next",
-     "caption": "I want the pendant to notice on its own when something is worth recording and start by itself.",
-     "stage": "active",
-     "embed": "pages/feature-pendant-auto-recording.html",
-     "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
@@ -10404,69 +8563,7 @@
    ],
    "parent": "marketing",
    "parked": false,
-   "children": [
-    {
-     "id": "how-s-the-viral-machine",
-     "label": "VIRAL MACHINE CHECK-IN",
-     "status": "idle",
-     "why": "A check on how the content machine is doing.",
-     "statusLine": "folded into viral machine",
-     "caption": "A check on how the content machine is doing.",
-     "stage": "active",
-     "embed": "pages/how-s-the-viral-machine.html",
-     "visibility": "public",
-     "links": [
-      "viral-machine",
-      "marketing"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "and-get-inspired-kind-of",
-     "label": "WHY GO VIRAL",
-     "status": "idle",
-     "why": "I want Mittens to spread so people can see it and get inspired.",
-     "statusLine": "archived",
-     "caption": "I want Mittens to spread so people can see it and get inspired.",
-     "stage": "done",
-     "embed": "pages/and-get-inspired-kind-of.html",
-     "visibility": "public",
-     "links": [
-      "viral-machine"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "viral-clips-mittens-positioned-s1",
-     "label": "VIRAL CLIPS SEASON ONE",
-     "status": "done",
-     "why": "The first season of short clips, made to position my assistant as the product.",
-     "statusLine": "merged into viral machine",
-     "caption": "The first season of short clips, made to position my assistant as the product.",
-     "stage": "done",
-     "embed": "pages/viral-clips-mittens-positioned-s1.html",
-     "visibility": "public",
-     "links": [
-      "viral-machine"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "trend-sensing-for-products",
-     "label": "TREND SENSING",
-     "status": "done",
-     "why": "I want the machine to spot trends that matter for a product before it makes anything.",
-     "statusLine": "merged into viral machine",
-     "caption": "I want the machine to spot trends that matter for a product before it makes anything.",
-     "stage": "done",
-     "embed": "pages/trend-sensing-for-products.html",
-     "visibility": "public",
-     "links": [
-      "viral-machine"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -10649,50 +8746,8 @@
      "embed": "pages/context-review.html",
      "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "latest-wins",
-     "label": "LATEST WINS",
-     "status": "done",
-     "why": "My newest words win over older plans, so a fresh chat session carries what I said most recently. Replies are checked against the question they answer, and unfinished reports get sent back.",
-     "statusLine": "built · more checks planned",
-     "caption": "My newest words win over older plans, so a fresh chat session carries what I said most recently.",
-     "stage": "active",
-     "embed": "pages/latest-wins.html",
-     "visibility": "public",
-     "links": [
-      "context-architecture"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "truth-check",
-     "label": "TRUTH CHECK",
-     "status": "done",
-     "why": "Before any agent reports it is finished, its claims are checked against the real records, so the system stops telling me things that are not true.",
-     "statusLine": "built · widening to every channel",
-     "caption": "Before any agent reports it is finished, its claims are checked against the real records, so the system stops telling me things that are not true.",
-     "stage": "active",
-     "embed": "pages/truth-check.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
     }
    ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "flaggers-haiku-only-flags-mittens",
-   "label": "TRIAGE FLAGGERS",
-   "status": "done",
-   "why": "A small fast model only raises flags, and Mittens decides what actually runs.",
-   "statusLine": "merged into triage",
-   "caption": "A small fast model only raises flags, and Mittens decides what actually runs.",
-   "stage": "done",
-   "embed": "pages/flaggers-haiku-only-flags-mittens.html",
-   "visibility": "public",
-   "parent": "triage",
-   "parked": true,
-   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -10710,24 +8765,7 @@
    ],
    "parent": "talk-phone-calls",
    "parked": false,
-   "children": [
-    {
-     "id": "what-s-the-sound-like",
-     "label": "SILENT REPLY",
-     "status": "idle",
-     "why": "Sometimes a reply shows on screen but no sound plays, which led to the lost speech fix.",
-     "statusLine": "archived",
-     "caption": "Sometimes a reply shows on screen but no sound plays, which led to the lost speech fix.",
-     "stage": "done",
-     "embed": "pages/what-s-the-sound-like.html",
-     "visibility": "public",
-     "links": [
-      "nothing-ran-didn-t-hear",
-      "talk-phone-calls"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -10850,51 +8888,7 @@
    },
    "parent": "smart-glasses",
    "parked": false,
-   "children": [
-    {
-     "id": "like-maybe-open-camera-on",
-     "label": "GLASSES CAMERA GUIDANCE",
-     "status": "idle",
-     "why": "I want the glasses camera to open so my assistant can see and walk me through things. For the pendant, I'm moving away from all-metal so the wireless signal can get through, and researching a shape that won't flip over.",
-     "statusLine": "capture button fix queued",
-     "caption": "I want the glasses camera to open so my assistant can see and walk me through things.",
-     "stage": "active",
-     "embed": "pages/like-maybe-open-camera-on.html",
-     "visibility": "public",
-     "links": [
-      "glasses-mittens",
-      "smart-glasses"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "glasses-photo-button-flaky",
-     "label": "GLASSES PHOTO BUTTON",
-     "status": "done",
-     "why": "The photo button on the glasses only works some of the time. I'm tracking down why so capture is reliable.",
-     "statusLine": "merged into glasses work",
-     "caption": "The photo button on the glasses only works some of the time.",
-     "stage": "done",
-     "embed": "pages/glasses-photo-button-flaky.html",
-     "visibility": "public",
-     "links": [
-      "glasses-mittens"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-lens-view-sharing",
-     "label": "LENS VIEW SHARING",
-     "status": "idle",
-     "why": "My assistant should already see what is on my glasses and screens, without me telling it to look. That way it can improve whatever I am reading.",
-     "statusLine": "in progress",
-     "caption": "My assistant should already see what is on my glasses and screens, without me telling it to look.",
-     "stage": "active",
-     "embed": "pages/feature-lens-view-sharing.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -10911,34 +8905,6 @@
    "parked": false,
    "children": [
     {
-     "id": "one-pulse",
-     "label": "ONE PULSE",
-     "status": "done",
-     "why": "One heartbeat would keep context, screens and messages in sync, notice when something breaks and fix it, without constant polling. It would also let agents act ahead of me.",
-     "statusLine": "built · routines moving over daily",
-     "caption": "One heartbeat would keep context, screens and messages in sync, notice when something breaks and fix it, without constant polling.",
-     "stage": "active",
-     "embed": "pages/one-pulse.html",
-     "visibility": "public",
-     "links": [
-      "context-ledger",
-      "action-tree"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "event-driven-brain",
-     "label": "EVENT-DRIVEN BRAIN",
-     "status": "done",
-     "why": "I want the brain to stop checking on a timer and run only when something actually happens.",
-     "statusLine": "first steps built · shadow testing",
-     "caption": "I want the brain to stop checking on a timer and run only when something actually happens.",
-     "stage": "active",
-     "embed": "pages/event-driven-brain.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "parallel-worker-capacity",
      "label": "PARALLEL WORKER CAPACITY",
      "status": "done",
@@ -10950,25 +8916,6 @@
      "visibility": "public",
      "links": [
       "ns-public"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "brain-tidy-plan",
-     "label": "BRAIN TIDY",
-     "status": "done",
-     "why": "The system had built up a lot, so I audited what to keep, move or retire. It now checks itself every day and gives itself a score.",
-     "statusLine": "built · last timers to retire",
-     "caption": "The system had built up a lot, so I audited what to keep, move or retire.",
-     "stage": "active",
-     "embed": "pages/brain-tidy-plan.html",
-     "visibility": "public",
-     "links": [
-      "context-graph",
-      "learn-with-mittens",
-      "man-rules",
-      "one-pulse",
-      "thread-architecture"
      ],
      "embedCaption": "what it is · how it works · where it sits"
     }
@@ -11209,18 +9156,6 @@
    "parent": "smart-glasses",
    "parked": false,
    "children": [
-    {
-     "id": "not-done-b-roll-tile",
-     "label": "B-ROLL TILE",
-     "status": "done",
-     "why": "A tile next to Capture in the lens home screen for grabbing extra footage. It isn't finished yet.",
-     "statusLine": "merged into lens home",
-     "caption": "A tile next to Capture in the lens home screen for grabbing extra footage.",
-     "stage": "done",
-     "embed": "pages/not-done-b-roll-tile.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
     {
      "id": "feature-contextual-glasses-hints",
      "label": "CONTEXTUAL GLASSES HINTS",
@@ -11635,18 +9570,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
-     "id": "feature-calendar-dark-mode",
-     "label": "CALENDAR DARK MODE",
-     "status": "idle",
-     "why": "The calendar should support dark mode like the rest of the map.",
-     "statusLine": "in progress",
-     "caption": "The calendar should support dark mode like the rest of the map.",
-     "stage": "active",
-     "embed": "pages/feature-calendar-dark-mode.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
      "id": "feature-live-screen-overseer",
      "label": "LIVE SCREEN OVERSEER",
      "status": "idle",
@@ -11659,24 +9582,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "mittens-2",
-   "label": "MITTENS",
-   "status": "done",
-   "why": "This is the running conversation where I shape my assistant and how it works.",
-   "statusLine": "in progress",
-   "caption": "This is the running conversation where I shape my assistant and how it works.",
-   "stage": "active",
-   "embed": "pages/mittens-2.html",
-   "visibility": "public",
-   "links": [
-    "mittens"
-   ],
-   "parent": "mittens",
-   "parked": false,
-   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -11710,28 +9615,6 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "sheyou-money-pitch",
-   "label": "BUSINESS MODEL + PITCH",
-   "status": "done",
-   "why": "I researched how the fashion platform can earn. Free try-ons bring people in, and real sales and rentals give designers and fashion lovers income and visibility.",
-   "statusLine": "plan · not tested yet",
-   "caption": "I researched how the fashion platform can earn.",
-   "stage": "plan",
-   "planned": true,
-   "embed": "pages/sheyou-money-pitch.html",
-   "visibility": "public",
-   "links": [
-    "sheyou",
-    "susu-closet",
-    "sheyou-business-logic",
-    "fit-data"
-   ],
-   "parent": "sheyou",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "sheyou-recreations",
    "label": "CREDITED RECREATIONS",
    "status": "idle",
@@ -11747,21 +9630,6 @@
     "designers"
    ],
    "parent": "sheyou",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "rg-loop-files-card-work",
-   "label": "NO CARDS FOR SELF-RUN WORK",
-   "status": "done",
-   "why": "If a loop can finish a task by itself, it should not hand me a card for it. Only things that truly need me reach me, and the target is none of the others.",
-   "statusLine": "active · tracked nightly",
-   "caption": "If a loop can finish a task by itself, it should not hand me a card for it.",
-   "stage": "active",
-   "embed": "pages/rg-loop-files-card-work.html",
-   "visibility": "public",
-   "parent": "need-her-once",
    "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -12017,53 +9885,6 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "rg-self-serve-first",
-   "label": "SELF-SERVE FIRST",
-   "status": "done",
-   "why": "Workers should gather the context and access they need themselves before asking anyone. So far there is a one-page plan.",
-   "statusLine": "plan written · not built",
-   "caption": "Workers should gather the context and access they need themselves before asking anyone.",
-   "stage": "plan",
-   "planned": true,
-   "embed": "pages/rg-self-serve-first.html",
-   "visibility": "public",
-   "parent": "need-her-once",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "rg-still-reacting-t6153-found",
-   "label": "RULES TAKE EFFECT",
-   "status": "dormant",
-   "why": "Once a new rule is saved, the agents should follow it right away instead of repeating the old behavior.",
-   "statusLine": "noted · being checked",
-   "caption": "Once a new rule is saved, the agents should follow it right away instead of repeating the old behavior.",
-   "stage": "active",
-   "embed": "pages/rg-still-reacting-t6153-found.html",
-   "visibility": "public",
-   "parent": "rule-goals",
-   "parked": true,
-   "children": [
-    {
-     "id": "rg-haha-wasn-choosing-turn",
-     "label": "REPLY CHOICE GOAL",
-     "status": "idle",
-     "why": "A rule I turned into a goal with a number, which code checks until there are no misses.",
-     "statusLine": "met · no misses",
-     "caption": "A rule I turned into a goal with a number, which code checks until there are no misses.",
-     "stage": "active",
-     "embed": "pages/rg-haha-wasn-choosing-turn.html",
-     "visibility": "public",
-     "links": [
-      "brain-context-flow"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "ux-teaching",
    "label": "TEACHING UX",
    "status": "dormant",
@@ -12075,64 +9896,6 @@
    "embed": "pages/ux-teaching.html",
    "visibility": "public",
    "parent": "ux-maxer",
-   "parked": true,
-   "children": [
-    {
-     "id": "feature-red-study-page-comments",
-     "label": "RED STUDY COMMENTS",
-     "status": "idle",
-     "why": "My tutor should mark up my study pages in red, like a teacher, so I can see what to fix.",
-     "statusLine": "in progress",
-     "caption": "My tutor should mark up my study pages in red, like a teacher, so I can see what to fix.",
-     "stage": "active",
-     "embed": "pages/feature-red-study-page-comments.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "rg-merges-one-already-there",
-   "label": "RULES MERGE, NOT PILE",
-   "status": "dormant",
-   "why": "A new rule should fold into the one already there rather than sit beside it as a near copy.",
-   "statusLine": "noted · in progress",
-   "caption": "A new rule should fold into the one already there rather than sit beside it as a near copy.",
-   "stage": "active",
-   "embed": "pages/rg-merges-one-already-there.html",
-   "visibility": "public",
-   "parent": "rule-goals",
-   "parked": true,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "rg-verdict-said-filed-part",
-   "label": "SAME RECORD GATE",
-   "status": "idle",
-   "why": "My assistant's own actions now pass the same record check as the worker agents.",
-   "statusLine": "built · replay passes",
-   "caption": "My assistant's own actions now pass the same record check as the worker agents.",
-   "stage": "active",
-   "embed": "pages/rg-verdict-said-filed-part.html",
-   "visibility": "public",
-   "parent": "rule-goals",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "feature-portfolio-landing-scroll",
-   "label": "LANDING SCROLL",
-   "status": "done",
-   "why": "A scrolling landing page that walks visitors through my projects.",
-   "statusLine": "idle this week",
-   "caption": "A scrolling landing page that walks visitors through my projects.",
-   "stage": "active",
-   "embed": "pages/feature-portfolio-landing-scroll.html",
-   "visibility": "public",
-   "parent": "portfolio-landing",
    "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
@@ -12153,135 +9916,6 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "feature-human-like-page-browsing",
-   "label": "HUMAN-LIKE BROWSING",
-   "status": "done",
-   "why": "When there is no API, my agents should look at a page the way a person does and pick what to click.",
-   "statusLine": "idle this week",
-   "caption": "When there is no API, my agents should look at a page the way a person does and pick what to click.",
-   "stage": "active",
-   "embed": "pages/feature-human-like-page-browsing.html",
-   "visibility": "public",
-   "parent": "man-browsers",
-   "parked": true,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "sheyou-code-architecture",
-   "label": "SHEYOU CODE ARCHITECTURE",
-   "status": "done",
-   "why": "This is where I look at how the SHEYOU code fits together.",
-   "statusLine": "in progress",
-   "caption": "This is where I look at how the SHEYOU code fits together.",
-   "stage": "active",
-   "embed": "pages/sheyou-code-architecture.html",
-   "visibility": "public",
-   "links": [
-    "sheyou"
-   ],
-   "parent": "sheyou",
-   "parked": true,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "feature-pre-outing-research",
-   "label": "PRE-OUTING RESEARCH",
-   "status": "done",
-   "why": "Before I go somewhere, an agent looks at recent public posts to guess the lines and the crowd.",
-   "statusLine": "idle this week",
-   "caption": "Before I go somewhere, an agent looks at recent public posts to guess the lines and the crowd.",
-   "stage": "active",
-   "embed": "pages/feature-pre-outing-research.html",
-   "visibility": "public",
-   "parent": "outing-thread",
-   "parked": true,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "rg-exception-cache-names-source",
-   "label": "CACHE NAMES SOURCE",
-   "status": "done",
-   "why": "Answers come from live data. The only exception is a saved copy that names its source and when it was last refreshed.",
-   "statusLine": "noted this week",
-   "caption": "Answers come from live data.",
-   "stage": "active",
-   "embed": "pages/rg-exception-cache-names-source.html",
-   "visibility": "public",
-   "parent": "rule-goals",
-   "parked": true,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "rg-marking-urgent-system-work",
-   "label": "SYSTEM WORK URGENT",
-   "status": "done",
-   "why": "Fixes to the system itself get marked urgent so they don't wait behind other work.",
-   "statusLine": "noted this week",
-   "caption": "Fixes to the system itself get marked urgent so they don't wait behind other work.",
-   "stage": "active",
-   "embed": "pages/rg-marking-urgent-system-work.html",
-   "visibility": "public",
-   "parent": "rule-goals",
-   "parked": true,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "small-models",
-   "label": "SMALL LOCAL MODELS",
-   "status": "done",
-   "why": "A 2B-parameter open model on a desktop rewrites a reply in about a second and a half; too big for an older phone, so the phone calls home.",
-   "statusLine": "reopened · tuning toward voice target",
-   "caption": "A 2B-parameter open model on a desktop rewrites a reply in about a second and a half; too big for an older phone, so the phone calls home.",
-   "stage": "active",
-   "embed": "pages/small-models.html",
-   "visibility": "public",
-   "links": [
-    "aurora"
-   ],
-   "parent": "ns-talk",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "rg-north-star-loop-budget",
-   "label": "LOOP BUDGET GUARD",
-   "status": "done",
-   "why": "I turned a rule about how the agent loop handles refusals into a measurable goal that is checked in code until it holds.",
-   "statusLine": "active · goal set",
-   "caption": "I turned a rule about how the agent loop handles refusals into a measurable goal that is checked in code until it holds.",
-   "stage": "active",
-   "embed": "pages/rg-north-star-loop-budget.html",
-   "visibility": "public",
-   "parent": "rule-goals",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "rg-straight-to-data",
-   "label": "PRODUCTS GO TO DATA",
-   "status": "done",
-   "why": "Each product lists the data it needs and goes to get it from the source instead of asking me. Code tracks the gaps until none are left.",
-   "statusLine": "active · gaps closing",
-   "caption": "Each product lists the data it needs and goes to get it from the source instead of asking me.",
-   "stage": "active",
-   "embed": "pages/rg-straight-to-data.html",
-   "visibility": "public",
-   "links": [
-    "man-rules"
-   ],
-   "parent": "owner-decides",
-   "parked": true,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "feature-language-learning-voice",
    "label": "LANGUAGE LEARNING VOICE",
    "status": "dormant",
@@ -12294,295 +9928,6 @@
    "parent": "mittens-tutor",
    "parked": true,
    "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "rg-build-scheduled-self-audit",
-   "label": "SCHEDULED SELF-AUDIT",
-   "status": "dormant",
-   "why": "The system reads its own logs on a schedule and catches problems before I run into them. It fixes what it can by itself.",
-   "statusLine": "built · runs on schedule",
-   "caption": "The system reads its own logs on a schedule and catches problems before I run into them.",
-   "stage": "active",
-   "embed": "pages/rg-build-scheduled-self-audit.html",
-   "visibility": "public",
-   "parent": "rule-goals",
-   "parked": true,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "rule-goals",
-   "label": "RULES AS GOALS",
-   "status": "done",
-   "why": "Instead of writing rules, I turn each one into a goal with a number that code keeps working on until it is met. This group holds all of those goals.",
-   "statusLine": "live · kept by code",
-   "caption": "Instead of writing rules, I turn each one into a goal with a number that code keeps working on until it is met.",
-   "stage": "active",
-   "embed": "pages/rule-goals.html",
-   "visibility": "public",
-   "parent": "mittens-self-improve",
-   "parked": false,
-   "children": [
-    {
-     "id": "rg-verdict-said-filed-project",
-     "label": "FILED IDEA VERDICTS",
-     "status": "idle",
-     "why": "When I file an idea, the assistant tells me right away whether it thinks the idea is worth doing. The goal is that I never have to ask for that verdict.",
-     "statusLine": "met · no misses",
-     "caption": "When I file an idea, the assistant tells me right away whether it thinks the idea is worth doing.",
-     "stage": "active",
-     "embed": "pages/rg-verdict-said-filed-project.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-11-20",
-         "v": 0
-        },
-        {
-         "t": "2026-11-21",
-         "v": 1
-        },
-        {
-         "t": "2026-11-22",
-         "v": 0
-        },
-        {
-         "t": "2026-11-23",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 1
-        },
-        {
-         "t": "2026-11-24",
-         "v": 2
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-24",
-         "v": 1
-        },
-        {
-         "t": "2026-11-24",
-         "v": 2
-        },
-        {
-         "t": "2026-11-24",
-         "v": 0
-        },
-        {
-         "t": "2026-11-25",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        },
-        {
-         "t": "2026-12-02",
-         "v": 1
-        },
-        {
-         "t": "2026-12-02",
-         "v": 0
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-20",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-21",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-22",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-23",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-11-24",
-        "v": "helped"
-       },
-       {
-        "d": "2026-11-25",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "no effect"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "hurt"
-       },
-       {
-        "d": "2026-12-02",
-        "v": "helped"
-       }
-      ],
-      "stage": {
-       "at": 0,
-       "round": 1
-      }
-     },
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-plain-warm-susanna-voice",
-     "label": "PLAIN WARM VOICE",
-     "status": "idle",
-     "why": "Everything the system writes to me or for me should be plain and warm and sound like me. No jargon.",
-     "statusLine": "met · no misses",
-     "caption": "Everything the system writes to me or for me should be plain and warm and sound like me.",
-     "stage": "active",
-     "embed": "pages/rg-plain-warm-susanna-voice.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-checkpoint-try-keep-single",
-     "label": "CHECKPOINT EVERY TRY",
-     "status": "idle",
-     "why": "Agents save a checkpoint after every try and keep each command short. Code checks this as a goal.",
-     "statusLine": "met · no misses",
-     "caption": "Agents save a checkpoint after every try and keep each command short.",
-     "stage": "active",
-     "embed": "pages/rg-checkpoint-try-keep-single.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-t10180-designer-agent-chooses",
-     "label": "DESIGNER PICKS TOOLS",
-     "status": "idle",
-     "why": "My designer agent picks the right tool for each item instead of using one tool for everything.",
-     "statusLine": "met · no misses",
-     "caption": "My designer agent picks the right tool for each item instead of using one tool for everything.",
-     "stage": "active",
-     "embed": "pages/rg-t10180-designer-agent-chooses.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-fault-p53-judge-vector",
-     "label": "JUDGE EVERY TOOL",
-     "status": "idle",
-     "why": "Every tool step has to pass a judge. Code tracks it as a goal until there are no misses.",
-     "statusLine": "met · no misses",
-     "caption": "Every tool step has to pass a judge.",
-     "stage": "active",
-     "embed": "pages/rg-fault-p53-judge-vector.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-verdict-said-filed-patch",
-     "label": "FILED VERDICT PATCHES",
-     "status": "idle",
-     "why": "When my agent decides to do something, it files it as a small patch to existing work, not as a new rule.",
-     "statusLine": "met · no misses",
-     "caption": "When my agent decides to do something, it files it as a small patch to existing work, not as a new rule.",
-     "stage": "active",
-     "embed": "pages/rg-verdict-said-filed-patch.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-stopped-duplicate-line-dont",
-     "label": "EVIDENCE OVER WORD",
-     "status": "idle",
-     "why": "Agents trust evidence over what I say, and duplicate rules get folded into the ones that already exist.",
-     "statusLine": "met · no misses",
-     "caption": "Agents trust evidence over what I say, and duplicate rules get folded into the ones that already exist.",
-     "stage": "active",
-     "embed": "pages/rg-stopped-duplicate-line-dont.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -12756,100 +10101,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "brain-context-flow-rule-goals",
-   "label": "RULES AS GOALS",
-   "status": "done",
-   "why": "A group that held rule goals for this branch. Each goal has moved to the work it serves.",
-   "statusLine": "archived · goals moved",
-   "caption": "A group that held rule goals for this branch.",
-   "stage": "done",
-   "embed": "pages/brain-context-flow-rule-goals.html",
-   "visibility": "public",
-   "parent": "brain-context-flow",
-   "parked": true,
-   "children": [
-    {
-     "id": "rg-because-pdfs-hold-what",
-     "label": "RULE JUDGE GATE",
-     "status": "idle",
-     "why": "Documents the system makes only keep what passes a judge that checks them against my rules. Anything that fails gets fixed or left out.",
-     "statusLine": "met · no misses",
-     "caption": "Documents the system makes only keep what passes a judge that checks them against my rules.",
-     "stage": "active",
-     "embed": "pages/rg-because-pdfs-hold-what.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-filed-leads-own-episodes",
-     "label": "ASSISTANT LEADS EPISODES",
-     "status": "idle",
-     "why": "The assistant leads its own pieces of work from start to finish instead of waiting on me.",
-     "statusLine": "met · no misses",
-     "caption": "The assistant leads its own pieces of work from start to finish instead of waiting on me.",
-     "stage": "active",
-     "embed": "pages/rg-filed-leads-own-episodes.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-partly-right-judge-catch",
-     "label": "JUDGE CATCHES FAULTS",
-     "status": "idle",
-     "why": "The judge has to catch every fault before I see it, not just some of them. Each miss teaches it what to look for.",
-     "statusLine": "met · no misses",
-     "caption": "The judge has to catch every fault before I see it, not just some of them.",
-     "stage": "active",
-     "embed": "pages/rg-partly-right-judge-catch.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-question-reaches-goal-context",
-     "label": "ASK ONLY WHEN STUCK",
-     "status": "idle",
-     "why": "A question reaches me only when the goal and context can't answer it.",
-     "statusLine": "met · no misses",
-     "caption": "A question reaches me only when the goal and context can't answer it.",
-     "stage": "active",
-     "embed": "pages/rg-question-reaches-goal-context.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-v568-traces-who-wrote",
-     "label": "RULE ORIGIN TRACING",
-     "status": "idle",
-     "why": "The system traces who wrote each rule, when and why, and explains it in plain words.",
-     "statusLine": "met · no misses",
-     "caption": "The system traces who wrote each rule, when and why, and explains it in plain words.",
-     "stage": "active",
-     "embed": "pages/rg-v568-traces-who-wrote.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "rg-two-chasing-same-mic",
-   "label": "ONE FIX PER FAULT",
-   "status": "dormant",
-   "why": "Two workers were chasing the same fault at once. Now one owns each problem and the others stand down.",
-   "statusLine": "noted this week",
-   "caption": "Two workers were chasing the same fault at once.",
-   "stage": "active",
-   "embed": "pages/rg-two-chasing-same-mic.html",
-   "visibility": "public",
-   "links": [
-    "brain-context-flow"
-   ],
-   "parent": "brain-context-flow-rule-goals",
-   "parked": true,
-   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -13275,20 +10526,7 @@
    ],
    "parent": "mittens-digital",
    "parked": false,
-   "children": [
-    {
-     "id": "rg-switch-method-when-stalled",
-     "label": "SWITCH WHEN STALLED",
-     "status": "done",
-     "why": "If a run stops improving for a few rounds, the loop switches method instead of repeating itself.",
-     "statusLine": "built · met lately",
-     "caption": "If a run stops improving for a few rounds, the loop switches method instead of repeating itself.",
-     "stage": "active",
-     "embed": "pages/rg-switch-method-when-stalled.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -13353,8 +10591,7 @@
    "embed": "pages/need-her-once.html",
    "visibility": "public",
    "links": [
-    "mittens-vision",
-    "proactive-rules"
+    "mittens-vision"
    ],
    "parent": "ns-talk",
    "parked": false,
@@ -13373,67 +10610,6 @@
    "visibility": "public",
    "parent": "mittens-proactive",
    "parked": false,
-   "children": [
-    {
-     "id": "rg-project-brief-follows-priority",
-     "label": "PROJECT BRIEF PRIORITY",
-     "status": "done",
-     "why": "My project brief should follow whatever I am focused on right now and recheck its facts before it speaks.",
-     "statusLine": "met · rechecks live facts",
-     "caption": "My project brief should follow whatever I am focused on right now and recheck its facts before it speaks.",
-     "stage": "active",
-     "embed": "pages/rg-project-brief-follows-priority.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "feature-dot-standing-record",
-   "label": "DOT STANDING RECORD",
-   "status": "done",
-   "why": "Every dot on the map keeps a running record of its progress, so context is never lost between sessions.",
-   "statusLine": "in progress",
-   "caption": "Every dot on the map keeps a running record of its progress, so context is never lost between sessions.",
-   "stage": "active",
-   "embed": "pages/feature-dot-standing-record.html",
-   "visibility": "public",
-   "parent": "northstar",
-   "parked": true,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "mittens-design",
-   "label": "MITTENS = CLAUDE + SENSES",
-   "status": "done",
-   "why": "My assistant is a strong language model plus senses: what it can see, hear and know about my devices, all feeding one brain.",
-   "statusLine": "designed · new version going live",
-   "caption": "My assistant is a strong language model plus senses:",
-   "stage": "active",
-   "embed": "pages/mittens-design.html",
-   "visibility": "public",
-   "parent": "northstar",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "brain-architecture-2",
-   "label": "BRAIN ARCHITECTURE",
-   "status": "done",
-   "why": "This is where I work out how my assistant remembers, thinks and keeps its context.",
-   "statusLine": "in progress",
-   "caption": "This is where I work out how my assistant remembers, thinks and keeps its context.",
-   "stage": "active",
-   "embed": "pages/brain-architecture-2.html",
-   "visibility": "public",
-   "links": [
-    "brain-architecture"
-   ],
-   "parent": "northstar",
-   "parked": true,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
@@ -13473,44 +10649,6 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "triggers-2",
-   "label": "TRIGGERS",
-   "status": "done",
-   "why": "The events that set Mittens in motion without being asked.",
-   "statusLine": "folded into its twin",
-   "caption": "The events that set Mittens in motion without being asked.",
-   "stage": "active",
-   "embed": "pages/triggers-2.html",
-   "visibility": "public",
-   "links": [
-    "triggers",
-    "man-rules"
-   ],
-   "parent": "triggers",
-   "parked": true,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "map-upkeep-2",
-   "label": "MAP UPKEEP",
-   "status": "done",
-   "why": "The ongoing work of keeping the map tidy and true.",
-   "statusLine": "folded into its twin",
-   "caption": "The ongoing work of keeping the map tidy and true.",
-   "stage": "active",
-   "embed": "pages/map-upkeep-2.html",
-   "visibility": "public",
-   "links": [
-    "map-upkeep",
-    "man-rules"
-   ],
-   "parent": "map-upkeep",
-   "parked": true,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "feature-band-gesture-talk",
    "label": "BAND GESTURE TALK",
    "status": "idle",
@@ -13537,7 +10675,6 @@
    "visibility": "public",
    "links": [
     "context-graph",
-    "proactive-rules",
     "howto-map-organizing",
     "northstar"
    ],

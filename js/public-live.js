@@ -85,7 +85,7 @@
         }
         const n = Object.keys(at).length;
         map.activity = {
-            working: fresh && a.count != null ? Math.max(a.count, n) : n,
+            working: fresh && a.count != null ? a.count : n,
             queued: fresh ? a.queued || 0 : 0,
             waiting: fresh ? (a.waiting ?? a.asleep) || 0 : 0,
             asleep: fresh ? a.asleep || 0 : 0,

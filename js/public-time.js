@@ -128,7 +128,7 @@
         const max = Math.max(1, ...list.map(d => idsOf(d).length));
         el.innerHTML = `<div class="row"><button class="play" type="button" aria-label="Play the last ${DAYS} days">${PLAY}</button><div class="bars">${list.map((d, i) => {
             const n = idsOf(d).length;
-            return `<i data-i="${i}" class="${n ? "" : "empty"}" style="height:${n ? 14 + 86 * Math.sqrt(n / max) : 6}%${G && G[d].n > 1 ? `;flex:${Math.min(4, 1 + G[d].n / 6).toFixed(2)}` : ""}" title="${niceOf(d)} · ${n} dot${n === 1 ? "" : "s"}"></i>`;
+            return `<i data-i="${i}" class="${n ? "" : "empty"}" style="height:${n ? 14 + 86 * Math.sqrt(n / max) : 6}%${G && G[d].n > 1 ? `;flex:${Math.min(4, 1 + G[d].n / 6).toFixed(2)}` : ""}" title="${niceOf(d)} · ${n ? `${n} dot${n === 1 ? "" : "s"}` : "no data"}"></i>`;
         }).join("")}</div></div>${hasCH ? `<div class="ticks">${list.map((d, i) => {
             const n = (CH[d] || []).length;
             return `<i data-i="${i}"${G && G[d].n > 1 ? ` style="flex:${Math.min(4, 1 + G[d].n / 6).toFixed(2)}"` : ""}>${n ? `<b title="${niceOf(d)} · ${n} map change${n === 1 ? "" : "s"}"></b>` : ""}</i>`;
@@ -151,7 +151,7 @@
             const cs = CH[d] || [];
             window.nsLight && window.nsLight([ ...new Set([ ...ids, ...cs.map(c => c.id) ]) ]);
             const nm = id => `<a data-id="${esc(id)}">${esc(String(labels[id] || id).replace(/ · \d+$/, ""))}</a>`;
-            cap.innerHTML = `<b>${niceOf(d)}</b> · ${ids.length ? `${ids.length} worked on: ${ids.filter(id => labels[id]).slice(0, 8).map(nm).join(", ")}${ids.length > 8 ? " …" : ""}` : "quiet day"}` + (born.length ? ` · new: ${born.slice(0, 4).map(nm).join(", ")}` : "");
+            cap.innerHTML = `<b>${niceOf(d)}</b> · ${ids.length ? `${ids.length} worked on: ${ids.filter(id => labels[id]).slice(0, 8).map(nm).join(", ")}${ids.length > 8 ? " …" : ""}` : H.generatedAt && d > H.generatedAt ? `no data yet (the map was last rebuilt ${nice(H.generatedAt)})` : "no data"}` + (born.length ? ` · new: ${born.slice(0, 4).map(nm).join(", ")}` : "");
             const by = {};
             for (const c of cs) (by[c.k] ||= []).push(c);
             const dot = c => labels[c.id] ? nm(c.id) : esc(c.label || c.id), tgt = id => id ? labels[id] ? nm(id) : esc(id) : "";
