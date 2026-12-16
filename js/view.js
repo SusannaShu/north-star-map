@@ -123,6 +123,7 @@
             });
             if (ob) parts.unshift(`<div class="vw-pg-row vw-prepared">${ob}</div>`);
         }
+        if (!window.NS_PUBLIC && window.nsDotProgress) parts.unshift(window.nsDotProgress.slot(id));
         parts.push(`<div id="vwAgents">${agentStrip(id)}</div>`);
         const hero = [];
         (d.cases || (d.case ? [ d.case ] : [])).forEach(c => hero.push(caseCard(c)));
@@ -164,6 +165,8 @@
         focusEl.innerHTML = `\n    <div class="vw">\n      <div class="vw-head">\n        <div class="vw-title">${isPlan ? `<span class="plan-ico">${window.NS_SVG_PLAN || ""}</span>` : `<span class="dot ${statusDot(n.status)}"></span>`}${esc(n.label || id)}${isPlan ? '<span class="stage-chip" title="a plan page exists; nothing has been executed yet">plan · not started</span>' : ""}</div>\n        ${cap ? `<div class="vw-sub">${esc(cap)}</div>` : ""}\n        ${sl ? `<div class="vw-meta">${esc(clip(sl, 90))}</div>` : ""}\n      </div>\n      ${parts.join("")}\n    </div>\n    <div id="vwSketch"></div>\n    <div class="focus-pop" id="focusPop" hidden></div>`;
         focusEl.classList.add("open");
         focusEl.scrollTop = 0;
+        if (!window.NS_PUBLIC && window.nsDotProgress) window.nsDotProgress.fill(focusEl);
+        if (!window.NS_PUBLIC && window.nsOwnerTimeline) window.nsOwnerTimeline.fill(focusEl);
         wire(id, d);
     };
     const FILE_KIND = {

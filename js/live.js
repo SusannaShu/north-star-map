@@ -451,8 +451,9 @@ function drawFocus(pid, animate) {
         }
     }
     const groups = {};
-    rows.sort((a, b) => STATE[a.state].order - STATE[b.state].order).forEach(p => (groups[p.group] ||= []).push(p));
-    const G = Object.entries(groups).sort((a, b) => Math.min(...a[1].map(p => STATE[p.state].order)) - Math.min(...b[1].map(p => STATE[p.state].order)));
+    const ord = s => (STATE[s] || STATE.idle).order;
+    rows.sort((a, b) => ord(a.state) - ord(b.state)).forEach(p => (groups[p.group] ||= []).push(p));
+    const G = Object.entries(groups).sort((a, b) => Math.min(...a[1].map(p => ord(p.state))) - Math.min(...b[1].map(p => ord(p.state))));
     const CAP = 6;
     G.forEach(g => {
         const ps = g[1];

@@ -259,7 +259,13 @@ let FULL = {
     e: {}
 };
 
+let ALL_UP = {};
+
+let STATE_LIVE = null;
+
 const OPEN_WANT = QS.get("open");
+
+let BIG = false, BIG_WANT = QS.get("big") === "1" && OPEN_WANT ? OPEN_WANT : null;
 
 function indexFull(data) {
     const e = {}, hub = data.hub || {}, P = data.projects || [], ids = new Set(P.map(p => p.id));
@@ -437,6 +443,7 @@ function setRoot(id) {
         renderLeafCap();
         if (!wasMap && window.closeFocus) window.closeFocus();
     }
+    BIG = false;
     ROOT = id;
     hoverNode = null;
     dragNode = null;
@@ -465,6 +472,7 @@ function clickDot(n) {
     if (MINI) return miniGo(n.id);
     if (isOverlay(n)) return openPanel(n);
     if (n.type === "hub") return toggleDrawer(n);
+    if (!PUBLIC && (agentsAt()[n.id] || []).length) return openBig(litTarget(n.id));
     if (n.type === "child" && n.into && FULL.e[n.into] && n.into !== n.id) return n.into === ROOT && byId[ROOT] ? openPanel(byId[ROOT], "status") : openDot(n.into);
     if (n.type === "project" && ((n.kids || []).length || (n.subs || []).length || canRoot(n.id))) return setRoot(n.id);
     if (n.type === "child" && !n.owned) {
@@ -473,6 +481,35 @@ function clickDot(n) {
     }
     openLeaf(n);
 }
+
+const focusOpen = () => {
+    const f = document.getElementById("focus");
+    return !!(f && f.classList.contains("open"));
+};
+
+function litTarget(id) {
+    const c = {};
+    for (const x of agentsAt()[id] || []) {
+        const d = (DATA.workerAt || {})[x.id] || x.project;
+        if (d && FULL.e[d]) c[d] = (c[d] || 0) + 1;
+    }
+    return Object.keys(c).sort((a, b) => c[b] - c[a] || (a === id ? -1 : b === id ? 1 : 0))[0] || id;
+}
+
+function openBig(id) {
+    const e = FULL.e[id];
+    if (!e || e.type === "hub" || PUBLIC) return;
+    const root = canRoot(id) ? id : e.up && e.up !== FULL.hub && canRoot(e.up) ? e.up : null;
+    if (root !== ROOT) setRoot(root);
+    const n = byId[id];
+    if (!n) return openDot(id);
+    openLeaf(n, {
+        noGraph: true,
+        big: true
+    });
+}
+
+window.nsOpenBig = openBig;
 
 function openDot(id) {
     const here = byId[id];
@@ -512,6 +549,7 @@ function leafHasPage(id, opts) {
 
 function openLeaf(n, opts) {
     if (!n) return;
+    BIG = !!(opts && opts.big);
     setDrawer(false);
     if (DOC) docPane(false);
     if (!leafHasPage(n.id, opts)) {
@@ -543,6 +581,7 @@ function closeLeaf() {
     LEAF = null;
     LEAFMAP = false;
     panelNode = null;
+    BIG = false;
     if (!wasMap && window.closeFocus) window.closeFocus();
     renderLeafCap();
     renderCrumbs();
@@ -903,6 +942,7 @@ function syncURL() {
     if (STILL || !window.history || !history.replaceState) return;
     const q = new URLSearchParams(location.search), id = LEAF || ROOT;
     if (id) q.set("open", id); else q.delete("open");
+    if (BIG && LEAF) q.set("big", "1"); else q.delete("big");
     const s = q.toString();
     try {
         history.replaceState(history.state, "", location.pathname + (s ? "?" + s : "") + location.hash);
@@ -1087,6 +1127,7 @@ function buildGraph(full) {
         }))) SHOW_DONE = true;
         buildGraph.want = id0;
     }
+    ALL_UP = upIndex(full);
     if (F && !SHOW_DONE) {
         const r = F.hideDone(full, {
             done: HIDE.done,
@@ -1152,6 +1193,7 @@ function buildGraph(full) {
     const addKid = (p, n, c, depth) => {
         if (byId[c.id]) return;
         if (c.rehomed && !c.rehomed.keep) return;
+        if (c.mergedInto && c.mergedInto === p.id) return;
         const owned = !!(c.why || c.yesterday || c.today || c.kind);
         const k = push({
             id: c.id,
@@ -1314,6 +1356,20 @@ function buildGraph(full) {
         buildGraph.openNow = false;
         setTimeout(() => openPanel(byId[ROOT], "status"), 0);
     }
+    if (BIG_WANT && !PUBLIC && !MINI) {
+        const id = BIG_WANT;
+        BIG_WANT = null;
+        buildGraph.openNow = false;
+        PENDING_LEAF = null;
+        let k = 0;
+        const go = () => {
+            if (LEAF === id && BIG && focusOpen()) return;
+            if (LEAF && LEAF !== id) return;
+            openBig(id);
+            if (++k < 12) setTimeout(go, 700);
+        };
+        setTimeout(go, 0);
+    }
     if (PENDING_LEAF && byId[PENDING_LEAF]) {
         const id = PENDING_LEAF;
         PENDING_LEAF = null;
@@ -1390,16 +1446,17 @@ function layoutOnce() {
     if (!hub) return;
     const A = avail(), asp = A.h / Math.max(1, A.w);
     const compact = STILL || isMobile() && !ROOT;
+    const glance = saver && !STILL && !ROOT;
     nodes.forEach(n => {
         if (n.type !== "child") return;
-        n.minor = n.fold || compact && !n.loud || CROWD.has(n.up) && n.status !== "needs-you";
+        n.minor = n.fold || glance || compact && !n.loud || CROWD.has(n.up) && n.status !== "needs-you";
         n.r = n.minor ? SZ.minor : n.owned ? SZ.owned : SZ.child;
     });
     const keep = n => {
         const subs = n.subs.map(keep).some(Boolean);
         const k = subs || n.kids.some(c => !c.minor) || !n.done && [ "needs-you", "working", "waiting" ].includes(n.status);
         const live = subs || n.kids.some(c => !c.minor);
-        n.minor = compact && n.sub && !k || !!n.retired && n.sub && !live || n.sub && CROWD_SUBS.has(n.up) && !redIn(n);
+        n.minor = glance && n.sub || compact && n.sub && !k || !!n.retired && n.sub && !live || n.sub && CROWD_SUBS.has(n.up) && !redIn(n);
         return n.minor ? false : k || !n.sub;
     };
     TREE_TOP.forEach(keep);
@@ -1701,10 +1758,26 @@ function capLines(n) {
     return k;
 }
 
+const LABMEM = new Map;
+
+let LABSIG = "";
+
+const LAB_KEEP = 60;
+
+function labMemCheck(vis, z) {
+    const sig = (ROOT || "") + "|" + (z < 1.3 ? 0 : z < 1.6 ? 1 : 2) + "|" + vis.map(n => n.id).sort().join(",");
+    if (sig !== LABSIG) {
+        LABSIG = sig;
+        LABMEM.clear();
+    }
+}
+
 function placeLabels(forced, home) {
     const z = home ? 1 : cam.k / (fitK || 1);
     const pos = n => home ? [ n.hx, n.hy ] : [ n.x, n.y ];
     const vis = nodes.filter(n => !isOverlay(n) && (home ? !n.minor : vaOf(n) > .5));
+    if (!home) labMemCheck(vis, z);
+    const remember = !home && !(forced && forced.size);
     const obst = [];
     vis.forEach(n => {
         const [x, y] = pos(n), m = n.r + 2;
@@ -1770,6 +1843,11 @@ function placeLabels(forced, home) {
         const sides = sidesOf(n, x, y);
         for (const v of [ "a", "b" ]) if (sides.includes(v)) sides.push(v + ">", v + "<");
         if (caps) sides.sort((a, b) => (a === "b" ? -1 : 0) - (b === "b" ? -1 : 0));
+        const prev = home ? undefined : LABMEM.get(n.id);
+        if (prev && sides.includes(prev)) {
+            sides.splice(sides.indexOf(prev), 1);
+            sides.unshift(prev);
+        }
         let best = null, bestA = 1e12;
         for (const side of sides) {
             const R = rect(side), parts = R.cap ? [ R, R.cap ] : [ R ];
@@ -1778,14 +1856,15 @@ function placeLabels(forced, home) {
                 best = R;
                 bestA = A;
             }
-            if (!A) break;
+            if (!A || side === prev && A <= LAB_KEEP) break;
         }
-        if (bestA > 3 && !(t === -2 || tierOf(n, home) <= 1 || n.status === "needs-you")) best = null;
+        if (bestA > (prev && best && best.pos === prev ? LAB_KEEP : 3) && !(t === -2 || tierOf(n, home) <= 1 || n.status === "needs-you")) best = null;
         if (best) {
             placed.push(best);
             if (best.cap) placed.push(best.cap);
             out.set(n, best);
         }
+        if (remember) LABMEM.set(n.id, best ? best.pos : null);
     }
     return out;
 }
@@ -1959,7 +2038,7 @@ function step() {
     for (const n of nodes) {
         if (isOverlay(n)) continue;
         const nb = unborn(n);
-        n.vt = !nb && (!n.minor || E.all || E.has(n.up) || !STILL && (AT[n.id] || []).length) ? 1 : 0;
+        n.vt = !nb && (!n.minor || E.all || E.has(n.up) || !STILL && !saver && (AT[n.id] || []).length) ? 1 : 0;
         const up = n.minor || nb ? byId[n.up] : null;
         const tx = n.vt || !up ? n.hx : up.x, ty = n.vt || !up ? n.hy : up.y;
         if (n !== dragNode) {
@@ -2692,14 +2771,25 @@ const underY = n => n.lab && n.lab.pos[0] === "b" ? n.y + n.lab.dy + fontPx(n) *
 
 let AT = {}, atSig = "", atT = 0;
 
+function upIndex(data) {
+    const u = {}, hub = data && data.hub && data.hub.id || null, P = data && data.projects || [];
+    for (const p of P) {
+        u[p.id] = p.parent && p.parent !== p.id ? p.parent : hub;
+        for (const c of p.children || []) if (!(c.id in u)) u[c.id] = p.id;
+    }
+    return u;
+}
+
+const upOf = k => FULL.e[k] && FULL.e[k].up || ALL_UP[k] || null;
+
 const drawnUp = id => {
-    for (let k = id, i = 0; k && i < 16; k = FULL.e[k] && FULL.e[k].up, i++) if (byId[k]) return k;
+    for (let k = id, i = 0; k && i < 16; k = upOf(k), i++) if (byId[k]) return k;
     return null;
 };
 
 window.drawnUp = drawnUp;
 
-const working = n => n.status === "working" || PUBLIC && !!(agentsAt()[n.id] || []).length;
+const working = n => !!(agentsAt()[n.id] || []).length;
 
 function agentsAt() {
     if (performance.now() - atT < 400) return AT;
@@ -2720,15 +2810,19 @@ function agentsAt() {
         }
         return AT;
     }
-    const w = LIVE.workers || [], sig = w.map(x => x.id + x.now).join("|") + Object.keys(byId).length;
+    const w = LIVE.workers || [], sig = w.map(x => x.id + x.now).join("|") + Object.keys(byId).length + (saver ? "s" : "");
     if (sig === atSig) return AT;
     atSig = sig;
     AT = {};
     for (const x of w) {
+        if (!String(x.kind || "").startsWith("owner-")) continue;
         let id = (DATA.workerAt || {})[x.id] || x.project || null;
         if (id && !FULL.e[id] && id.startsWith("r:")) id = null;
         if (!id && x.kind === "routine" && FULL.e["r:" + x.id]) id = "r:" + x.id;
-        if (!id || !FULL.e[id]) id = FULL.e["ns-talk"] ? "ns-talk" : FULL.hub; else if (!byId[id]) id = drawnUp(id) || id;
+        if (!id || !(FULL.e[id] || ALL_UP[id])) id = FULL.e["ns-talk"] ? "ns-talk" : FULL.hub; else if (!byId[id]) id = drawnUp(id) || id;
+        if (saver && !STILL && byId[id]) {
+            for (let i = 0; i < 16 && byId[id] && byId[id].minor && byId[id].up && byId[byId[id].up]; i++) id = byId[id].up;
+        }
         (AT[id] ||= []).push(x);
     }
     return AT;
@@ -2994,9 +3088,13 @@ function pointerEnd(e) {
         return;
     }
     if (saver) {
+        const n = dragNode && !moved && !isOverlay(dragNode) ? dragNode : null;
+        const lit = n && !PUBLIC && (agentsAt()[n.id] || []).length ? litTarget(n.id) : null;
         exitSaver();
         dragNode = null;
         panning = false;
+        downP = null;
+        if (lit) openBig(lit); else if (n && byId[n.id]) clickDot(n);
         return;
     }
     if (dragNode && !moved) {
@@ -3309,8 +3407,9 @@ function openPanel(n, tab) {
     const d = DETAILS[target.id];
     if (!d) return;
     pTitle.textContent = target.label;
+    const opLine = !PUBLIC && window.nsDotProgress && window.nsDotProgress.statusHtml && window.nsDotProgress.statusHtml(target.id);
     pStatus.classList.remove("on-demand");
-    pStatus.innerHTML = `<span class="dot ${target.status || ""}"></span><span>${target.status === "queued" && d.queuedLine ? esc(d.queuedLine) + (d.statusLine ? " · " + d.statusLine : "") : d.statusLine || "—"}</span>`;
+    pStatus.innerHTML = opLine || `<span class="dot ${target.status || ""}"></span><span>${target.status === "queued" && d.queuedLine ? esc(d.queuedLine) + (d.statusLine ? " · " + d.statusLine : "") : d.statusLine || "—"}</span>`;
     document.querySelectorAll("#pTabs .tab").forEach(b => {
         b.classList.toggle("on", b.dataset.tab === panelTab);
         b.disabled = b.dataset.tab === "flow" && !hasFlow(target) || b.dataset.tab === "skill" && !target.id.startsWith("r:");
@@ -3335,6 +3434,7 @@ function openPanel(n, tab) {
     }
     let html = "";
     const PMODE = PUBLIC ? "words" : panelMode();
+    if (!PUBLIC && window.nsDotProgress) html += window.nsDotProgress.slot(target.id);
     if (!PUBLIC && window.nsPrepared && window.nsPrepared.openRowHtml) html += window.nsPrepared.openRowHtml({
         ...target,
         ...d
@@ -3429,6 +3529,8 @@ function openPanel(n, tab) {
 }
 
 function applyFacts(root, v) {
+    if (!PUBLIC && window.nsDotProgress) window.nsDotProgress.apply(root, v);
+    if (!PUBLIC && window.nsOwnerTimeline) window.nsOwnerTimeline.apply(root, v);
     const sl = root && root.querySelector(".facts-slot");
     if (!sl || !sl.isConnected) return;
     if (!v || v.id !== sl.dataset.dot) {
@@ -3864,8 +3966,20 @@ function tickFit(html) {
     return String(html).split(" · ").map(p => p.replace(/ (?![^<]*>)/g, " ")).join(" · ");
 }
 
+let tkMaxH = 0, tkW = 0;
+
 function tickH() {
-    document.documentElement.style.setProperty("--tk-h", (tickerEl.offsetHeight || 34) + "px");
+    if (tkW !== window.innerWidth) {
+        tkW = window.innerWidth;
+        tkMaxH = 0;
+        tickerEl.style.minHeight = "";
+    }
+    const h = tickerEl.offsetHeight || 34;
+    if (h > tkMaxH) {
+        tkMaxH = h;
+        tickerEl.style.minHeight = h + "px";
+    }
+    document.documentElement.style.setProperty("--tk-h", tkMaxH + "px");
 }
 
 function tick(html) {
@@ -3896,6 +4010,35 @@ function workerNames(workers, n) {
     return w.slice(0, n).map(x => x.label).filter(Boolean).join(" · ") + (w.length > n ? ` +${w.length - n}` : "");
 }
 
+const LIVE_KINDS = new Set([ "owner", "worker", "session" ]);
+
+async function stateRuns() {
+    try {
+        const r = await api("/api/state", {
+            cache: "no-store"
+        });
+        if (!r.ok) return [];
+        const rows = ((await r.json()).rows || []).filter(x => x.state === "working" && LIVE_KINDS.has(x.kind));
+        STATE_LIVE = rows;
+        window.NS_LIVE_WORKING = rows.length;
+        window.dispatchEvent(new CustomEvent("ns:live", {
+            detail: {
+                working: rows.length
+            }
+        }));
+        return rows.filter(x => x.dot && (x.kind === "owner" || x.kind === "worker")).map(x => ({
+            id: x.id,
+            project: x.dot,
+            label: String(x.title || x.label || "").slice(0, 60),
+            now: String(x.doing || ""),
+            kind: "owner-" + x.kind,
+            since: x.clock && x.clock.in
+        }));
+    } catch {
+        return [];
+    }
+}
+
 async function renderChrome() {
     if (PUBLIC) return renderPublicChrome();
     try {
@@ -3909,9 +4052,10 @@ async function renderChrome() {
         ...HEALTH
     };
     const workers = h.workers || [];
-    const working = h.agentsWorking ?? (DATA.projects || []).filter(p => p.status === "working").length;
+    const ownerRuns = await stateRuns();
+    const working = STATE_LIVE ? STATE_LIVE.length : h.agentsWorking ?? (DATA.projects || []).filter(p => p.status === "working").length;
     const names = workerNames(workers.filter(x => !x.company), 2);
-    const partsOf = R => R && R.tasks.length + R.sessions.length === working ? agentsParts(working, R.tasks.length) : "";
+    const partsOf = R => STATE_LIVE ? liveParts(STATE_LIVE) : R && R.tasks.length + R.sessions.length === working ? agentsParts(working, R.tasks.length) : "";
     setAgentsInd(working, names, true, "", partsOf(AGENT_ROWS));
     if (working) loadAgentRows().then(R => {
         const p = partsOf(R);
@@ -3920,7 +4064,7 @@ async function renderChrome() {
     setUdInd(null);
     LIVE = {
         working: working,
-        workers: workers,
+        workers: [ ...workers, ...ownerRuns.filter(x => !workers.some(w => w.id === x.id)) ],
         udMini: null
     };
     if (panelNode && panelNode.id === "__situation" && panel.classList.contains("open")) openSituationPanel();
@@ -3979,6 +4123,43 @@ function setAgentsInd(n, names, clickable, queued, parts) {
     if (clickable) el.onclick = PUBLIC ? openPublicAgentsPanel : openAgentsPanel;
     const ud = box.querySelector(".ud-ind");
     ud ? box.insertBefore(el, ud) : box.appendChild(el);
+}
+
+function openLivePanel() {
+    const R = STATE_LIVE || [];
+    panelNode = {
+        id: "__agents",
+        parent: "northstar"
+    };
+    panel.classList.remove("wide", "mini");
+    panel.classList.add("open");
+    document.getElementById("pTabs").style.display = "none";
+    syncPanelW();
+    document.getElementById("pTitle").textContent = "Agents working";
+    const p = liveParts(R);
+    pStatus.classList.remove("on-demand");
+    document.getElementById("pStatus").innerHTML = `<span class="dot"></span><span>${R.length ? `${R.length} working` : "none working"}${p ? " · " + esc(p) : ""}</span>`;
+    const since = t => {
+        const m = Math.round((Date.now() - Date.parse(t)) / 6e4);
+        return isNaN(m) ? "" : m < 90 ? `${m} min` : `${(m / 60).toFixed(1)} h`;
+    };
+    const kind = k => ({
+        owner: "owner",
+        worker: "helper",
+        session: "chat"
+    }[k] || k);
+    const row = x => `<div class="agent-row"${x.dot ? ` style="cursor:pointer" data-dot="${esc(x.dot)}"` : ""}>\n      <div class="agent-top"><b>${esc(String(x.title || x.label || x.id).slice(0, 80))}</b><span class="agent-kind">${esc(kind(x.kind))}${x.place && x.place.mac ? " · " + esc(x.place.mac) : ""}${x.clock && x.clock.in ? " · " + esc(since(x.clock.in)) : ""}</span></div>\n      <div class="agent-now">${esc(String(x.doing || "working").slice(0, 160))}${x.dot && FULL.e[x.dot] ? " · " + esc(FULL.e[x.dot].label) : ""}</div></div>`;
+    const fl = window.NSFleet ? NSFleet.html(FLEET) : "";
+    const pb = document.getElementById("pBody");
+    pb.innerHTML = (R.length ? R.map(row).join("") : '<div class="agent-empty">Nothing is running right now.</div>') + fl;
+    pb.querySelectorAll(".agent-row[data-dot]").forEach(el => {
+        el.onclick = () => {
+            const d = el.dataset.dot, e = FULL.e[d];
+            if (e && e.type !== "hub") return openBig(d);
+            const n = byId[d] || flashTarget(d);
+            if (n) openPanel(n);
+        };
+    });
 }
 
 const UD_ICO = '<svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="2.5" y="4.5" width="11" height="7" rx="1.5"/><path d="M6 13.5h4M8 11.5v2"/></svg>';
@@ -4075,7 +4256,13 @@ function herWorkingRows(rows) {
 
 window.herWorkingRows = herWorkingRows;
 
+function liveParts(rows) {
+    const onDot = rows.filter(x => x.dot && x.kind !== "session").length, other = rows.length - onDot;
+    return other ? `${onDot} on map dots + ${other} not on a dot` : "";
+}
+
 function openAgentsPanel() {
+    if (STATE_LIVE) return openLivePanel();
     const w = (LIVE.workers || []).filter(x => !x.company), u = LIVE.udMini;
     const open0 = panelNode && panelNode.id === "__agents" && panel.classList.contains("open");
     panelNode = {
@@ -4101,7 +4288,7 @@ function openAgentsPanel() {
         document.getElementById("pStatus").innerHTML = `<span class="dot"></span><span>${n ? `${n} working` : "none working"}${B.sessions.length ? ` · ${B.tasks.length} task${B.tasks.length === 1 ? "" : "s"}, ${B.sessions.length} session${B.sessions.length === 1 ? "" : "s"}` : ""}</span>`;
         const row = (x, k) => `<div class="agent-row" style="cursor:pointer" onclick="jumpToWorker('${esc(x.id)}')">\n      <div class="agent-top"><b>${esc(x.title || x.id || "agent")}</b><span class="agent-kind">${esc(k)}${x.machine ? " · " + esc(x.machine) : ""}${x.state && x.state !== "working" ? " · " + esc(x.state) : ""}${x.elapsedSeconds != null ? ` · ${mins(x.elapsedSeconds)}` : ""}</span></div>\n      <div class="agent-now">${esc(x.line || "working")}</div></div>`;
         const fl = window.NSFleet ? NSFleet.html(FLEET) : "";
-        document.getElementById("pBody").innerHTML = fl + (n ? B.tasks.map(x => row(x, "task")).join("") + (B.sessions.length ? `<div class="ud-sec"><div class="ud-h">CLAUDE SESSIONS NO TASK OWNS</div><div class="agent-now">Your own Claude Code chats and owner sessions; counted in the number, not started by Mittens.</div>${B.sessions.map(x => row(x, "session")).join("")}</div>` : "") : '<div class="agent-empty">Nothing is running right now.</div>');
+        document.getElementById("pBody").innerHTML = (n ? B.tasks.map(x => row(x, "task")).join("") + (B.sessions.length ? `<div class="ud-sec"><div class="ud-h">CLAUDE SESSIONS NO TASK OWNS</div><div class="agent-now">Your own Claude Code chats and owner sessions; counted in the number, not started by Mittens.</div>${B.sessions.map(x => row(x, "session")).join("")}</div>` : "") : '<div class="agent-empty">Nothing is running right now.</div>') + fl;
     } else {
         pStatus.classList.remove("on-demand");
         document.getElementById("pStatus").innerHTML = `<span class="dot"></span><span>${w.length ? w.length + " running" : "none running"}</span>`;
@@ -4448,8 +4635,26 @@ function saverCal() {
     }
 }
 
+let svMaxH = 0, svW = 0;
+
+function saverHold(el, reset) {
+    if (reset || svW !== window.innerWidth) {
+        svW = window.innerWidth;
+        svMaxH = 0;
+        el.style.minHeight = "";
+    }
+    const h = el.offsetHeight;
+    if (h > svMaxH) {
+        svMaxH = h;
+        el.style.minHeight = h + "px";
+        return true;
+    }
+    return false;
+}
+
 function enterSaver() {
     saver = true;
+    atSig = "";
     document.body.classList.add("saver");
     closePanel();
     overlay.classList.remove("open");
@@ -4461,6 +4666,7 @@ function enterSaver() {
 
 function exitSaver() {
     saver = false;
+    atSig = "";
     document.body.classList.remove("saver");
     saverCal();
     lastActive = Date.now();
@@ -4480,19 +4686,39 @@ setInterval(() => {
     const el = document.getElementById("saverSub"), s = situation();
     const full = `<div class="sit-line">${esc(situationLine())}</div>${s.needs.length ? `<ul class="sit-needs">${needsHtml(s.needs, isMobile() ? 8 : 4)}</ul>` : ""}${progressHtml(s, 2)}`;
     const chip = `<button class="sit-chip" id="sitMore" title="what needs you"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 9.5 3.6 3h8.8L14 9.5V13H2z"/><path d="M2 9.5h3.5l1 1.5h3l1-1.5H14"/></svg>${s.needs.length ? `<b>${s.needs.length}</b> need you` : "all clear"}</button>`;
-    const html = PUBLIC ? `<div class="sit-line">${esc(situationLine())}</div>` : `${glanceHtml(isMobile())}${chip}<div class="sit-full">${full}</div><div class="sit-wake">tap to wake</div>`;
+    const html = PUBLIC ? `<div class="sit-line">${esc(situationLine())}</div>` : saverBigHtml(s) + (isMobile() ? `${chip}<div class="sit-full">${full}</div>` : "");
     if (el.dataset.sig !== html) {
         el.dataset.sig = html;
         const open = el.classList.contains("sit-open");
         el.innerHTML = html;
         el.classList.toggle("sit-open", open);
-        fitAll();
+        if (saverHold(el)) {
+            setGravity();
+            fitAll();
+        }
         const m = document.getElementById("sitMore");
+        const sr = el.querySelector(".sv-run"), sn = el.querySelector(".sv-need");
+        if (sr) sr.onclick = e => {
+            e.stopPropagation();
+            exitSaver();
+            openAgentsPanel();
+        };
+        if (sn) sn.onclick = e => {
+            e.stopPropagation();
+            exitSaver();
+            const b = document.getElementById("inboxBtn");
+            if (b) b.click();
+        };
         if (m) m.onclick = e => {
             e.stopPropagation();
             el.classList.toggle("sit-open");
             lastActive = Date.now();
-            setTimeout(fitAll, 30);
+            saverHold(el, true);
+            setTimeout(() => {
+                saverHold(el);
+                setGravity();
+                fitAll();
+            }, 30);
         };
     }
 }, 1e3);
@@ -4556,7 +4782,9 @@ let MAP_V = null, mapBusy = false, mapAgain = null, esLive = false;
 
 const liveBase = () => CLOUD ? window.MAC_BASE || "" : "";
 
-const dotSig = d => JSON.stringify([ d.label, d.status, d.stage, d.statusLine, d.why, d.waitingOn, d.parent, (d.children || []).map(c => c.id).join(",") ]);
+const sigWords = s => String(s == null ? "" : s).replace(/\b(?:round|step|phase|r|v)\s?\d+|\d+\s*(?:of|\/)\s*\d+|(\d+)/gi, (m, d) => d ? "#" : m);
+
+const dotSig = d => JSON.stringify([ d.label, d.status, d.stage, sigWords(d.statusLine), sigWords(d.why), sigWords(d.waitingOn), d.parent, (d.children || []).map(c => c.id).join(",") ]);
 
 function dotSigs(data) {
     const o = {};
@@ -4786,10 +5014,38 @@ liveConnect();
 
 if (new URLSearchParams(location.search).get("screensaver") === "1") enterSaver();
 
+function runWho(x) {
+    if (x.kind === "session") return "your conversations";
+    const t = String(x.title || x.label || "a job");
+    return (t.includes(": ") ? t.split(": ")[0] : t).replace(/\s+owner$/i, "").trim();
+}
+
+function runningGlance(rows, compact) {
+    const by = new Map;
+    for (const x of rows) {
+        const k = runWho(x);
+        by.set(k, (by.get(k) || 0) + 1);
+    }
+    const L = [ ...by ].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])), n = compact ? 2 : 3, names = L.slice(0, n).map(([k, c]) => c > 1 ? `${k} ${c}` : k), more = L.length - names.length;
+    return {
+        k: "running",
+        head: `RUNNING NOW ${rows.length}`,
+        text: rows.length ? names.join(" · ") + (more ? ` +${more}` : "") : "nothing"
+    };
+}
+
+function saverBigHtml(s) {
+    const g = DATA.situation && DATA.situation.glance, built = g && (g.lines || []).find(r => r.k === "running");
+    const live = STATE_LIVE ? runningGlance(STATE_LIVE, isMobile()) : null, nn = s.needs.length;
+    const nr = live ? STATE_LIVE.length : built ? +(String(built.head).match(/\d+/) || [ 0 ])[0] : 0;
+    const run = nr ? String((live || built).text || "").replace(/^nothing$/, "") : "";
+    return `<div class="sv-big"><span class="sv-k sv-run"><i></i>${nr} running</span>${nn ? `<span class="sv-k sv-need"><i></i>${nn} need${nn === 1 ? "s" : ""} you</span>` : ""}</div>` + (run ? `<div class="sv-who">${esc(run)}</div>` : "");
+}
+
 function glanceHtml(compact) {
     const g = DATA.situation && DATA.situation.glance;
     if (!g || !g.lines || PUBLIC) return "";
-    const rows = compact && g.short || g.lines;
+    const rows = (compact && g.short || g.lines).map(r => r.k === "running" && STATE_LIVE ? runningGlance(STATE_LIVE, compact) : r);
     return `<div class="glance${compact ? " compact" : ""}" id="glance">${rows.map(r => `<div class="gl-row gl-${esc(r.k)}${r.k === "needs" && g.needs && g.needs.n ? " hot" : ""}"><span class="gl-m" aria-hidden="true"></span><span class="gl-h">${esc(r.head)}</span><span class="gl-t">${esc(r.text)}</span></div>`).join("")}</div>`;
 }
 
@@ -4827,23 +5083,39 @@ loop();
 
 (function selfUpdate() {
     if (PUBLIC || CLOUD) return;
-    let sig = null;
+    let sig = null, pendingAt = 0, chip = null;
     const sigOf = t => {
         let h = 0;
         for (let i = 0; i < t.length; i++) h = h * 31 + t.charCodeAt(i) | 0;
         return t.length + ":" + h;
     };
     const quiet = () => Date.now() - lastActive > 12e4 && (!window.nsVoice || !window.nsVoice.isOpen()) && !panelNode && !LEAFMAP;
+    const showChip = () => {
+        if (chip || STILL || MINI || WALL) return;
+        chip = document.createElement("button");
+        chip.type = "button";
+        chip.id = "nsNewVer";
+        chip.textContent = "New version · tap to load";
+        chip.style.cssText = "position:fixed;right:12px;bottom:calc(var(--tk-h, 34px) + 70px);z-index:16;font:11px var(--mono);padding:4px 10px;border:1px solid var(--border);border-radius:999px;background:var(--bg-glass);color:var(--text-muted);cursor:pointer";
+        chip.onclick = () => location.reload();
+        document.body.appendChild(chip);
+    };
+    const due = () => pendingAt && quiet() && (document.hidden || Date.now() - pendingAt > 6 * 36e5);
+    document.addEventListener("visibilitychange", () => {
+        if (due()) location.reload();
+    });
     async function check() {
         let next = 3e5;
         try {
             const s = sigOf(await (await fetch(location.pathname, {
                 cache: "no-store"
             })).text());
-            if (sig && s !== sig) {
-                if (quiet()) return location.reload();
-                next = 3e4;
-            } else sig = s;
+            if (!sig) sig = s; else if (s !== sig) {
+                if (!pendingAt) pendingAt = Date.now();
+                showChip();
+            }
+            if (due()) return location.reload();
+            if (pendingAt) next = 6e4;
         } catch {}
         setTimeout(check, next);
     }

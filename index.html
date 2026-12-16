@@ -481,6 +481,14 @@ body.saver.saver-cal-on .saver-cal.now { display:flex; }
 .saver-clock .sit-chip b { color:var(--red); }
 .saver-clock .sit-full { display:none; margin-top:10px; }
 .saver-clock .sub.sit-open .sit-full { display:block; }
+/* the saver's few words (her 1:13 am 12/16): one big line, read from across the room; the map below is the picture */
+.saver-clock .sv-big { display:flex; justify-content:center; flex-wrap:wrap; gap:6px 40px; font-family:'Archivo Black', var(--font); font-size:clamp(22px, 3.2vw, 46px); line-height:1.1; color:var(--text); letter-spacing:.01em; }
+.saver-clock .sv-k { pointer-events:auto; cursor:pointer; display:inline-flex; align-items:center; gap:.35em; white-space:nowrap; }
+.saver-clock .sv-k i { width:.42em; height:.42em; border-radius:50%; background:var(--text); }
+.saver-clock .sv-need { color:var(--red); }
+.saver-clock .sv-need i { background:var(--red); }
+.saver-clock .sv-who { margin-top:8px; font-size:clamp(14px, 1.5vw, 22px); color:var(--text-secondary); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.saver-clock .sit-chip { margin-top:10px; }
 .saver-clock .sit-wake { font-family:var(--mono); font-size:11px; color:var(--text-dim); margin-top:8px; }
 
 /* ── ?mini=1 (2026-10-20): only the canvas -- the map ringed on one dot, framed inside a dot page ── */
@@ -759,6 +767,9 @@ body.still .search, body.saver .search .hits { display:none !important; }
 .crumbs { position:fixed; top:calc(var(--toph, 57px) + 10px); left:16px; right:16px; z-index:26; display:flex; align-items:center; flex-wrap:wrap; gap:4px 6px;
   pointer-events:none; font-family:var(--mono); font-size:11px; letter-spacing:.6px; text-transform:uppercase; color:var(--text-muted); transition:opacity .4s ease; }
 .crumbs[hidden] { display:none; }
+/* map-review-1 F10 (v7 S6): over an open dot page the path back is a solid strip the page scrolls under, never text drawn through text */
+body:has(#focus.open) .crumbs { background:var(--bg); top:var(--toph, 56px); left:0; right:var(--pnow, 400px); padding:10px 16px 6px; }
+@media (max-width:640px) { body:has(#focus.open) .crumbs { right:0; } }
 /* T5331: the open dot's goal under the crumbs -- metric, target, a 0-100% bar, which of why / goal / how are its own; tap = the view */
 .crumbs .crumb-goal { flex-basis:100%; margin-top:6px; padding:8px 10px; background:var(--bg); border:1px solid var(--border); border-radius:6px; cursor:pointer; text-transform:none; letter-spacing:0; max-width:520px; }
 .crumbs .crumb-goal .cg-row { display:flex; align-items:center; gap:6px; }
@@ -1002,17 +1013,19 @@ body.saver .leaf-cap, body.still .leaf-cap { display:none !important; }
 <script src="js/dot-view.js?v=20261120t8581"></script>
 <script src="js/prepared-search.js?v=20261120t8581b"></script>
 <script src="js/search-rank.js?v=20261122t9172"></script>
-<script src="js/map-fold.js?v=hbd0b3825"></script>
+<script src="js/map-fold.js?v=h1a9525b1"></script>
 <script src="js/public-live.js"></script>
-<script src="js/map.js?v=hac5bd0db"></script>
+<script src="js/map.js?v=h4c826b76"></script>
 <script src="js/flow.js?v=20261014lazy"></script>
 <script src="js/public-time.js?v=20261022changes" defer="defer"></script>
-<script src="js/live.js?v=20261102done"></script>
+<script src="js/live.js?v=h3f7804b9"></script>
 <script src="js/embed-head.js?v=20261022one"></script>
-<script src="js/view.js?v=20261203t10871"></script>
+<script src="js/dot-progress.js?v=h0c05dcdf"></script>
+<script src="js/owner-timeline.js?v=hf730c13d"></script>
+<script src="js/view.js?v=20261215otl"></script>
 
 <script src="js/tree-core.js?v=20261026card"></script>
-<script src="js/tree-dock.js?v=20261103live"></script>
+<script src="js/tree-dock.js?v=h3a4f7eb4"></script>
 <script src="/js/ns-attention.js" defer="defer"></script>
 <script src="js/read-mark.js?v=20261013pr1" data-watch></script>
 <style>

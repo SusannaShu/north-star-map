@@ -388,6 +388,13 @@
         });
         setOpen(store.get(KEY) === "1" && !isPhone(), true);
     }
+    let liveWorking = null;
+    window.addEventListener("ns:live", e => {
+        if (e.detail && e.detail.working !== liveWorking) {
+            liveWorking = e.detail.working;
+            render();
+        }
+    });
     function setOpen(on, quiet) {
         document.body.classList.toggle("nt-open", !!on);
         panel.setAttribute("aria-hidden", on ? "false" : "true");
@@ -398,6 +405,12 @@
     async function render(force) {
         const m = await load(false);
         if (!m) return;
+        if (window.NS_LIVE_WORKING != null) liveWorking = window.NS_LIVE_WORKING; else try {
+            const sr = await fetch("/api/state", {
+                cache: "no-store"
+            });
+            if (sr.ok) liveWorking = ((await sr.json()).rows || []).filter(x => x.state === "working" && /^(?:owner|worker|session)$/.test(x.kind)).length;
+        } catch {}
         const tree = NSTree.build({
             map: m,
             workers: workers
@@ -430,10 +443,14 @@
             }
         } catch (e) {}
         const s = JSON.stringify([ v2 && v2.c, v2 && v2.at && v2.at.slice(0, 16), v2 && v2.need.map(i => i.id), v2 && v2.threads.map(t => t.id + t.state + t.status), tree.counts, tree.segments.map(x => x.groups.map(g => g.items.map(i => i.name + i.line + (i.meta || "")))) ]) + [ ...expanded ].join() + [ ...rowOpen ].join() + JSON.stringify(fold) + needF;
-        if (!force && s === sig) return;
-        sig = s;
+        if (!force && s + liveWorking === sig) return;
+        sig = s + liveWorking;
         if (PAGE) return renderPage(tree);
-        const c = v2 && v2.c || tree.counts;
+        const c0 = v2 && v2.c || tree.counts, lw = liveWorking;
+        const c = lw != null ? {
+            ...c0,
+            working: lw
+        } : c0;
         chip.innerHTML = `${ICON.tree}<span class="nt-c needs"><span class="nt-d need" style="margin:0"></span><b>${c.needs}</b><em>need you</em></span><span class="nt-c planned"><span class="nt-d plan" style="margin:0"></span><b>${c.planned}</b><em>planned</em></span><span class="nt-c working"><span class="nt-d live" style="margin:0"></span><b>${c.working}</b><em>working</em></span><span class="nt-c waiting"><span class="nt-d wait" style="margin:0"></span><b>${c.waiting}</b><em>waiting</em></span>${!folded("seg:done") ? `<span class="nt-c done"><span class="nt-d done" style="margin:0 1px 3px"></span><b>${c.done || 0}</b><em>done</em></span>` : ""}<span class="nt-badge${c.urgent ? " on" : ""}"></span>`;
         chip.title = `Action tree: ${c.needs} need you (${c.urgent} urgent, ${c.minute || 0} got a minute), ${c.planned} planned, not acted on, ${c.working} working, ${c.waiting} waiting on others${c.done ? `, ${c.done} done this week` : ""}`;
         if (document.body.classList.contains("nt-open")) {

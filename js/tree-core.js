@@ -172,7 +172,8 @@
         return out;
     }
     const personish = (name, line) => /^[A-Z][a-z]+(?: [A-Z][a-z'-]+){0,2}$/.test(strip(name)) && /\b(she|he|they|her|his|their)\b/i.test(line || "");
-    const WORK = /\b(interview|recruit\w*|hiring|offer letter|offer|job|role|application|apply|resume|portfolio|fellows?(hip)?|phd|admissions?|contract|sign|lease|visa|immigration|uscis|opt|tax|irs|8233|w-?8|invoice|payment|pay|bank|rent|bill|refund|insurance|lab|professor|client|founder|investor|unique designs?|hera selene|nurturebox|flossy|a16z|meta|anthropic|deadline|due|routines?|timers?|watchdog|worker|agent)\b/i;
+    const ORG_WORDS = "";
+    const WORK = new RegExp("\\b(" + ORG_WORDS + "interview|recruit\\w*|hiring|offer letter|offer|job|role|application|apply|resume|portfolio|fellows?(hip)?|phd|admissions?|contract|sign|lease|visa|immigration|uscis|opt|tax|irs|8233|w-?8|invoice|payment|pay|bank|rent|bill|refund|insurance|lab|professor|client|founder|investor|deadline|due|routines?|timers?|watchdog|worker|agent)\\b", "i");
     const SOCIAL = /\b(hang ?outs?|hang out|hanging out|meet ?ups?|get together|brunch|lunch|dinner|drinks|party|knitting|basketball|ping-?pong|game night|concert|movie|picnic|date night|volunteer(ing)? events?)\b/i;
     const EVENTISH = /^(?:(?:go|going|head|heading)\s+(?:to|out|in\s*to|into|over|back to)\b|(?:attend|attending|join|joining)\s+(?:the|a|an|her|his|their)\b|(?:probably|maybe)\s+(?:skip|skipping|go|going|meet|meeting|see)\b)/i;
     const PERSONAL = /\b(friends?|hang|free (over|this|next|on)|when (you are|you're|she is) free|catch up|text (him|her|them) back|reply to (his|her|their) messages|asked (if|when) you|see you|visit|family|mom|dad|sister|brother)\b/i;
@@ -215,9 +216,10 @@
         if (hd === "sun") return wd === "Sun";
         return wd === "Sun" || wd === "Sat" && h >= 8;
     }
-    function weekendHeld(text, {now: now, urgent: urgent = false, personal: personal = false} = {}) {
+    const DATED = /\b(tomorrow|this (?:week|weekend)|next week|mon|tues?|wed|thur?s?|fri|sat|sun)(?:day)?\b|\b\d{1,2}\/\d{1,2}\b|\b(deadline|due|appointment|reservation|booking|tickets?|flight|rsvp)\b|明天|后天|這週|这周|下周|周[一二三四五六日末]|星期[一二三四五六日]|\d{1,2}\s*[号號]|最晚|截止/i;
+    function weekendHeld(text, {now: now, urgent: urgent = false, personal: personal = false, timed: timed = false} = {}) {
         const t = strip(text);
-        if (weekendOpen(now) || urgent || URGENT.test(t) || WORK.test(t)) return false;
+        if (weekendOpen(now) || urgent || timed || URGENT.test(t) || DATED.test(t) || WORK.test(t)) return false;
         return personal || PERSONAL.test(t) || SOCIAL.test(t);
     }
     let PEOPLE = [];
@@ -746,7 +748,8 @@
         g.get("time").items.sort((a, b) => (Date.parse(a.trig.at || "") || 9e15) - (Date.parse(b.trig.at || "") || 9e15));
         return [ ...g.values() ].filter(x => x.items.length);
     }
-    const CO = "company", CO_LABEL = "UNIQUE DESIGNS -- COMPANY MAC MINI";
+    const CO = "company";
+    const CO_LABEL = "COMPANY MAC MINI";
     const echoWords = label => String(label || "").toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length >= 6);
     function expVerdict(item, exp) {
         const get = d => d && exp ? exp[d] : null;
