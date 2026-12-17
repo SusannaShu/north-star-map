@@ -825,6 +825,15 @@ let APP = null;
 function appPane(a) {
     const el = document.getElementById("appPane");
     if (!el) return;
+    if (a && a.href && document.documentElement.classList.contains("ns-desk-pane")) {
+        const to = window.nsAppDoor(macUrl(a.href));
+        try {
+            if (new URL(to, location.href).origin !== location.origin) {
+                window.open(to, "_blank");
+                return;
+            }
+        } catch {}
+    }
     APP = a && a.href ? a : null;
     if (APP) {
         const fr = el.querySelector("iframe"), src = window.nsAppDoor(macUrl(APP.href));
