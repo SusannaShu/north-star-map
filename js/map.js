@@ -112,6 +112,8 @@ const MINI = QS.get("mini") === "1";
 
 const WALL = QS.get("wall") === "1";
 
+const BARE = QS.get("bare") === "1";
+
 if (WALL) document.documentElement.classList.add("wall");
 
 window.NS_PUBLIC = PUBLIC;
@@ -825,7 +827,7 @@ let APP = null;
 function appPane(a) {
     const el = document.getElementById("appPane");
     if (!el) return;
-    if (a && a.href && document.documentElement.classList.contains("ns-desk-pane")) {
+    if (a && a.href && document.documentElement.classList.contains("ns-desk-apps")) {
         const to = window.nsAppDoor(macUrl(a.href));
         try {
             if (new URL(to, location.href).origin !== location.origin) {
@@ -2373,6 +2375,7 @@ function doneGlyph(n) {
 function labelText(n, color) {
     const L = n.lab;
     if (!L) return;
+    if (BARE && n.type !== "hub" && !(FULL.e[n.id] && FULL.e[n.id].det && FULL.e[n.id].det.visibility === "public")) return;
     ctx.font = fontOf(n);
     ctx.textAlign = L.al;
     ctx.textBaseline = "top";
@@ -2849,7 +2852,7 @@ const herOn = id => PUBLIC ? !!(DATA.activity && DATA.activity.her || {})[id] : 
 window.herOn = herOn;
 
 function herMark(n, t) {
-    if (!herOn(n.id) || STILL && n.type === "child") return;
+    if (BARE || !herOn(n.id) || STILL && n.type === "child") return;
     const R = n.r + 12 + Math.sin(t * 1.6) * 1.5;
     ctx.save();
     ctx.strokeStyle = "#000";
@@ -4607,7 +4610,7 @@ document.addEventListener("visibilitychange", () => {
 const slotKind = () => !SLOT ? "wait" : SLOT.slot === "now" ? SLOT.now ? "now" : "none" : "calendar";
 
 function saverCalOn() {
-    return saver && !PUBLIC && !STILL && !WALL && !MINI && !isMobile() && W >= 900 && [ "calendar", "now" ].includes(slotKind());
+    return saver && !BARE && !PUBLIC && !STILL && !WALL && !MINI && !isMobile() && W >= 900 && [ "calendar", "now" ].includes(slotKind());
 }
 
 function saverCalW() {
@@ -4695,7 +4698,7 @@ setInterval(() => {
     const el = document.getElementById("saverSub"), s = situation();
     const full = `<div class="sit-line">${esc(situationLine())}</div>${s.needs.length ? `<ul class="sit-needs">${needsHtml(s.needs, isMobile() ? 8 : 4)}</ul>` : ""}${progressHtml(s, 2)}`;
     const chip = `<button class="sit-chip" id="sitMore" title="what needs you"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 9.5 3.6 3h8.8L14 9.5V13H2z"/><path d="M2 9.5h3.5l1 1.5h3l1-1.5H14"/></svg>${s.needs.length ? `<b>${s.needs.length}</b> need you` : "all clear"}</button>`;
-    const html = PUBLIC ? `<div class="sit-line">${esc(situationLine())}</div>` : saverBigHtml(s) + (isMobile() ? `${chip}<div class="sit-full">${full}</div>` : "");
+    const html = BARE ? "" : PUBLIC ? `<div class="sit-line">${esc(situationLine())}</div>` : saverBigHtml(s) + (isMobile() ? `${chip}<div class="sit-full">${full}</div>` : "");
     if (el.dataset.sig !== html) {
         el.dataset.sig = html;
         const open = el.classList.contains("sit-open");
@@ -5100,7 +5103,7 @@ loop();
     };
     const quiet = () => Date.now() - lastActive > 12e4 && (!window.nsVoice || !window.nsVoice.isOpen()) && !panelNode && !LEAFMAP;
     const showChip = () => {
-        if (chip || STILL || MINI || WALL) return;
+        if (chip || STILL || MINI || WALL || BARE) return;
         chip = document.createElement("button");
         chip.type = "button";
         chip.id = "nsNewVer";
