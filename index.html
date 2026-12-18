@@ -695,6 +695,14 @@ body.saver .askbar, body:has(.panel.open) .askbar { opacity:0; pointer-events:no
 .sit-prog { font-size:11.5px; color:var(--text-muted); margin-top:6px; } .sit-prog span { font-family:var(--mono); font-size:10px; text-transform:uppercase; letter-spacing:.8px; margin-right:4px; }
 .sit-prog b { color:var(--text-secondary); font-weight:600; }
 .legend .dot.planned { width:9px; height:9px; }
+/* map-status-1 (her 8:48 pm 12/17): researching = a dashed ring; a new result = a black badge with its count (map.js resultBadge) */
+.legend .dot.research { background:#FFF; border:1.4px dashed #000; width:9px; height:9px; }
+.legend .dot.newres { background:#000; color:#FFF; width:13px; height:13px; font:700 8px/13px Inter, sans-serif; text-align:center; }
+.res-tip { position:fixed; z-index:40; width:236px; background:#FFF; border:1px solid var(--border,#E5E5E5); border-radius:12px; box-shadow:0 8px 28px rgba(0,0,0,.12); padding:8px; pointer-events:none; display:none; }
+.res-tip img { display:block; width:100%; height:132px; object-fit:cover; border-radius:8px; background:#F4F4F4; margin-bottom:7px; }
+.res-tip .rt-k { font:700 9.5px var(--mono,'JetBrains Mono',monospace); letter-spacing:.04em; color:#000; }
+.res-tip .rt-t { font:500 12.5px/1.35 Inter, sans-serif; color:#111; margin-top:3px; }
+.res-tip .rt-o { font:500 11px Inter, sans-serif; color:var(--text-muted,#777); margin-top:5px; }
 .legend .dot.her { background:#fff; box-shadow:0 0 0 1.5px #000, 0 0 0 3px #fff, 0 0 0 4.5px #000; }   /* T2238: her own mark (map.js herMark) */
 /* Plan made, not acted on (stage:"plan"): a blueprint dot -- double ring, drafting grid. */
 .dot.plan { width:9px; height:9px; background:repeating-linear-gradient(0deg, transparent 0 2px, rgba(0,0,0,.3) 2px 2.6px), repeating-linear-gradient(90deg, transparent 0 2px, rgba(0,0,0,.3) 2px 2.6px), #FFF; border:1px solid #000; box-shadow:0 0 0 1.5px #FFF, 0 0 0 2.3px #000; margin:0 1px; }
@@ -921,6 +929,8 @@ body.saver .leaf-cap, body.still .leaf-cap { display:none !important; }
 
 <div class="legend">
   <div><span class="dot working"></span> agent working</div>
+  <div><span class="dot research"></span> researching · finding out</div>
+  <div><span class="dot newres">1</span> new result · not opened yet</div>
   <div><span class="dot her"></span> Susanna is here</div>
   <div id="legendNeeds"><span class="dot needs-you"></span> needs you</div>
   <div><span class="dot done"></span> shipped / idle</div>
@@ -1015,7 +1025,7 @@ body.saver .leaf-cap, body.still .leaf-cap { display:none !important; }
 <script src="js/search-rank.js?v=20261122t9172"></script>
 <script src="js/map-fold.js?v=h1a9525b1"></script>
 <script src="js/public-live.js"></script>
-<script src="js/map.js?v=hbce8e27b"></script>
+<script src="js/map.js?v=h5dd42a20"></script>
 <script src="js/flow.js?v=20261014lazy"></script>
 <script src="js/public-time.js?v=20261022changes" defer="defer"></script>
 <script src="js/live.js?v=h3f7804b9"></script>

@@ -433,7 +433,7 @@ function resolveOpen(id) {
     if (!(e.type === "child" && !e.owned)) PENDING_LEAF = id;
 }
 
-function setRoot(id) {
+function setRoot(id, opts) {
     if (id === FULL.hub || id && !canRoot(id)) id = null;
     const changed = id !== ROOT;
     setDrawer(false);
@@ -461,7 +461,9 @@ function setRoot(id) {
         userCam = 0;
         fitAll();
         if (SEARCH.q) runSearch(SEARCH.q);
-        if (id && byId[id] && !MINI && !PUBLIC && !isMobile()) openPanel(byId[id], "status");
+        if (id && byId[id] && !MINI && !PUBLIC && !isMobile() && !(opts && opts.quiet)) {
+            if (DOT_ONE) openDotOne(id); else openPanel(byId[id], "status");
+        }
     }
     renderCrumbs();
     syncURL();
@@ -474,6 +476,19 @@ function clickDot(n) {
     if (MINI) return miniGo(n.id);
     if (isOverlay(n)) return openPanel(n);
     if (n.type === "hub") return toggleDrawer(n);
+    resultSeen(n.id);
+    if (DOT_ONE && !PUBLIC) {
+        let id = (agentsAt()[n.id] || []).length ? litTarget(n.id) : n.id;
+        if (n.type === "child" && n.into && FULL.e[n.into] && n.into !== n.id) id = n.into;
+        const e = FULL.e[id];
+        if (e && e.type !== "hub") {
+            const root = canRoot(id) ? id : e.up && e.up !== FULL.hub && canRoot(e.up) ? e.up : null;
+            if (root !== ROOT) setRoot(root, {
+                quiet: true
+            }); else if (LEAF) closeLeaf();
+            return openDotOne(id);
+        }
+    }
     if (!PUBLIC && (agentsAt()[n.id] || []).length) return openBig(litTarget(n.id));
     if (n.type === "child" && n.into && FULL.e[n.into] && n.into !== n.id) return n.into === ROOT && byId[ROOT] ? openPanel(byId[ROOT], "status") : openDot(n.into);
     if (n.type === "project" && ((n.kids || []).length || (n.subs || []).length || canRoot(n.id))) return setRoot(n.id);
@@ -677,6 +692,36 @@ function docPane(on) {
         fitAll();
     }
 }
+
+const DOT_ONE = !/[?&]dotone=0(&|$)/.test(location.search);
+
+const DOT_ONE_LOAD = DOT_ONE && !/[?&]embed=1(&|$)/.test(location.search);
+
+function openDotOne(id) {
+    const el = document.getElementById("docPane"), e = FULL.e[id];
+    if (!el || !e) return;
+    const src = "/dot-one.html?dot=" + encodeURIComponent(id) + "&embed=1", fr = el.querySelector("iframe");
+    if (el.dataset.src !== src) {
+        el.dataset.src = src;
+        fr.src = macUrl(src);
+    }
+    el.querySelector(".doc-title").textContent = e.label || id;
+    el.querySelector(".doc-cap").textContent = "goal, how it is judged, progress, what it stands on";
+    el.querySelector(".doc-full").href = macUrl("/dot-one.html?dot=" + encodeURIComponent(id));
+    if (panel.classList.contains("open")) setDrawer(false);
+    const was = DOC;
+    DOC = ROOT || id;
+    el.classList.add("open");
+    el.classList.add("dot-one");
+    document.body.classList.add("doc-open");
+    if (was !== DOC) {
+        setGravity();
+        userCam = 0;
+        fitAll();
+    }
+}
+
+window.nsOpenDotOne = openDotOne;
 
 function renderDocFab() {
     const fab = document.getElementById("docFab");
@@ -1365,7 +1410,7 @@ function buildGraph(full) {
     fitAll();
     if (buildGraph.openNow && ROOT && byId[ROOT] && !MINI && !PUBLIC && !isMobile()) {
         buildGraph.openNow = false;
-        setTimeout(() => openPanel(byId[ROOT], "status"), 0);
+        setTimeout(() => DOT_ONE_LOAD ? openDotOne(ROOT) : openPanel(byId[ROOT], "status"), 0);
     }
     if (BIG_WANT && !PUBLIC && !MINI) {
         const id = BIG_WANT;
@@ -1374,6 +1419,7 @@ function buildGraph(full) {
         PENDING_LEAF = null;
         let k = 0;
         const go = () => {
+            if (DOT_ONE_LOAD) return openDotOne(id);
             if (LEAF === id && BIG && focusOpen()) return;
             if (LEAF && LEAF !== id) return;
             openBig(id);
@@ -1385,6 +1431,7 @@ function buildGraph(full) {
         const id = PENDING_LEAF;
         PENDING_LEAF = null;
         setTimeout(() => {
+            if (DOT_ONE_LOAD && !PUBLIC) return openDotOne(id);
             if (byId[id]) openLeaf(byId[id]);
         }, 400);
     }
@@ -1896,6 +1943,17 @@ async function loadData() {
     if (DATA.cloud) tick(`<b>north-star</b> · from the Mac ${ago(DATA.cloud.pushedAt)}`);
     buildGraph(DATA);
     renderChrome();
+    if (!PUBLIC && !CLOUD) {
+        loadResults();
+        const live = () => {
+            renderChrome();
+            loadResults();
+        };
+        if (window.nsPulse) nsPulse([ "state" ], live, {
+            minGapMs: 2e4,
+            fallbackMs: 6e4
+        }); else setInterval(live, 6e4);
+    }
     window.nsReady = true;
     window.nsMapData = () => DATA;
 }
@@ -2568,7 +2626,8 @@ function draw() {
             if (n.type === "intent" && /^(done|dismissed|closed)$/.test(n.status || "")) return;
             window.drawOverlayNode(ctx, n, t, dim);
         } else if (n.type === "project" || n.owned) {
-            if (working(n) && n.activity === "research") {
+            const lw = liveWord(n, LIVEAT[n.id]), st = statusNow(n, LIVEAT[n.id]);
+            if (lw === "research") {
                 ctx.save();
                 ctx.strokeStyle = "#000";
                 ctx.lineWidth = 1.4;
@@ -2578,7 +2637,7 @@ function draw() {
                 ctx.arc(n.x, n.y, n.r + 5, 0, 7);
                 ctx.stroke();
                 ctx.restore();
-            } else if (working(n)) {
+            } else if (lw) {
                 const p = (Math.sin(t * 2.4 + n.x) + 1) / 2;
                 ctx.strokeStyle = `rgba(0,0,0,${.25 * (1 - p)})`;
                 ctx.lineWidth = 2;
@@ -2657,8 +2716,8 @@ function draw() {
                 ctx.stroke();
             }
             if (n.live && DATA.location && DATA.location.fresh) youAreHere(n, t);
-            if (done && n.status !== "working") doneGlyph(n); else if (plan && ![ "working", "needs-you", "waiting" ].includes(n.status)) planGlyph(n); else if (n.status === "waiting" && !dormant) waitGlyph(n, a0); else if (n.status === "queued" && !dormant) queueGlyph(n, a0); else if (n.status && !dormant) {
-                const dc = n.status === "working" ? "#000" : n.status === "needs-you" ? css("--red") || "#D32F2F" : n.status === "done" ? "#999" : "#CCC";
+            if (done && st !== "working") doneGlyph(n); else if (plan && ![ "working", "needs-you", "waiting" ].includes(st)) planGlyph(n); else if (st === "waiting" && !dormant) waitGlyph(n, a0); else if (st === "queued" && !dormant) queueGlyph(n, a0); else if (st && !dormant) {
+                const dc = st === "working" ? "#000" : st === "needs-you" ? css("--red") || "#D32F2F" : st === "done" ? "#999" : "#CCC";
                 const dr = n.type === "project" ? 5.2 : n.minor ? 3.2 : 4;
                 ctx.fillStyle = dc;
                 ctx.beginPath();
@@ -2707,6 +2766,23 @@ function draw() {
         }
         ctx.globalAlpha = 1;
     });
+    if (!BARE) {
+        const RA = PUBLIC ? {} : resAt();
+        PILLS = [];
+        const pri = n => LIVEAT[n.id] ? 0 : n === hoverNode ? 0 : statusNow(n) === "needs-you" ? 1 : RA[n.id] ? 2 : 3;
+        for (const n of nodes.filter(n => (n.type === "project" || n.owned) && !isOverlay(n)).sort((a, b) => pri(a) - pri(b))) {
+            const va = vaOf(n);
+            if (va < .5) continue;
+            const a = (dimOn && !near.has(n.id) ? .22 : 1) * va, rows = LIVEAT[n.id], lw = liveWord(n, rows), st = statusNow(n, rows), rc = RA[n.id];
+            const hov = hoverNode === n, dormant = n.status === "dormant";
+            if (rc) resultBadge(n, rc, t, a);
+            if (lw) statePill(n, lw, lw === "research" ? "research" : "dark", a); else if (st === "needs-you" && !dormant) statePill(n, "needs you", "red", a); else if (rc) statePill(n, "new", "dark", a); else if (hov) {
+                const w = n.stage === "plan" && !dormant && ![ "needs-you", "waiting" ].includes(st) ? "plan" : n.done ? "done" : STATE_WORD[st] || "idle";
+                statePill(n, w, w === "waiting" ? "amber" : "light", a);
+            }
+        }
+        resTip(hoverNode && !dragNode ? hoverNode : null);
+    }
     drawFlashes();
     const lf = LEAFMAP && byId[LEAF];
     if (lf && vaOf(lf) > .3) {
@@ -2844,6 +2920,211 @@ setInterval(() => {
     atSig = "";
     atT = 0;
 }, 1e3);
+
+const RESEARCH_RE = /\b(research|find out|look (it )?up|compare|investigat\w*|figure out|sources?|papers?|landscape|options for|survey)\b/i;
+
+function liveWord(n, rows) {
+    if (!rows || !rows.length) return null;
+    return n.activity === "research" || rows.every(x => RESEARCH_RE.test(String(x.label || ""))) ? "research" : "working";
+}
+
+function statusNow(n, rows) {
+    if (rows && rows.length) return "working";
+    if (n.status === "working" && STATE_LIVE && !n.live && !PUBLIC) return n.stage === "done" ? "done" : "idle";
+    return n.status;
+}
+
+const STATE_WORD = {
+    plan: "plan",
+    planned: "planned",
+    waiting: "waiting",
+    queued: "queued",
+    done: "done",
+    dormant: "parked",
+    "needs-you": "needs you",
+    idle: "idle"
+};
+
+let PILLS = [];
+
+function statePill(n, word, kind, a, k) {
+    const fs = (n.type === "project" && !n.minor ? 8.6 : 7.6) / Math.min(1, Math.max(.55, cam.k)), T = String(word).toUpperCase();
+    ctx.save();
+    ctx.globalAlpha = a;
+    ctx.setLineDash([]);
+    ctx.font = `700 ${fs}px JetBrains Mono, monospace`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    const w = ctx.measureText(T).width + fs * 1.3, h = fs * 1.75, x = n.x - w / 2;
+    const clear = (l, t) => {
+        const B = {
+            l: l - 2,
+            r: l + w + 2,
+            t: t - 2,
+            b: t + h + 2
+        };
+        for (const q of nodes) {
+            if (isOverlay(q) || vaOf(q) < .3) continue;
+            if (q !== n && B.r > q.x - q.r && B.l < q.x + q.r && B.b > q.y - q.r && B.t < q.y + q.r) return false;
+            const L = q.lab;
+            if (L && q.lw) {
+                const X = q.x + L.dx, ll = L.al === "left" ? X : L.al === "right" ? X - q.lw : X - q.lw / 2, lh = fontPx(q) * 1.18;
+                if (B.r > ll && B.l < ll + q.lw && B.b > q.y + L.dy && B.t < q.y + L.dy + lh) return false;
+            }
+        }
+        for (const P of PILLS) if (B.r > P.l && B.l < P.r && B.b > P.t && B.t < P.b) return false;
+        return true;
+    };
+    const spots = [ [ x, n.y - n.r - 9 - h - (k || 0) ], [ x, n.y + n.r + 7 ], [ n.x + n.r + 8, n.y - h / 2 ], [ n.x - n.r - 8 - w, n.y - h / 2 ] ];
+    const at = spots.find(([l, t]) => clear(l, t)) || (hoverNode === n ? spots[0] : null);
+    if (!at) {
+        ctx.restore();
+        return;
+    }
+    const y = at[1], cx = at[0] + w / 2;
+    PILLS.push({
+        l: at[0],
+        r: at[0] + w,
+        t: y,
+        b: y + h
+    });
+    ctx.beginPath();
+    if (ctx.roundRect) ctx.roundRect(at[0], y, w, h, h / 2); else ctx.rect(at[0], y, w, h);
+    const red = css("--red") || "#D32F2F";
+    ctx.fillStyle = kind === "dark" ? "#000" : kind === "red" ? red : "#FFF";
+    ctx.fill();
+    if (kind === "light" || kind === "amber" || kind === "research") {
+        ctx.strokeStyle = kind === "amber" ? WAIT_C : kind === "research" ? "#000" : "#9A9A9A";
+        ctx.lineWidth = 1;
+        if (kind === "research") ctx.setLineDash([ 2, 2 ]);
+        ctx.stroke();
+        ctx.setLineDash([]);
+    }
+    ctx.fillStyle = kind === "dark" || kind === "red" ? "#FFF" : kind === "amber" ? WAIT_C : kind === "light" ? "#555" : "#000";
+    ctx.fillText(T, cx, y + h / 2 + .5);
+    ctx.restore();
+}
+
+let RES_RAW = {}, RES_AT = {}, resSig = "";
+
+function resAt() {
+    const sig = Object.keys(RES_RAW).join("|") + "#" + Object.keys(byId).length + (ROOT || "");
+    if (sig === resSig) return RES_AT;
+    resSig = sig;
+    RES_AT = {};
+    for (const [dot, r] of Object.entries(RES_RAW)) {
+        const id = byId[dot] ? dot : drawnUp(dot);
+        if (!id || byId[id] && byId[id].type === "hub") continue;
+        const c = RES_AT[id] ||= {
+            n: 0,
+            at: "",
+            dots: []
+        };
+        c.n += r.n || 1;
+        c.dots.push(dot);
+        if (String(r.at) > c.at) Object.assign(c, {
+            at: r.at,
+            title: r.title,
+            thumb: r.thumb,
+            owner: r.owner
+        });
+    }
+    return RES_AT;
+}
+
+async function loadResults() {
+    if (PUBLIC || CLOUD) return;
+    try {
+        const r = await api("/api/map/results", {
+            cache: "no-store"
+        });
+        if (r.ok) {
+            RES_RAW = (await r.json()).dots || {};
+            resSig = "";
+        }
+    } catch {}
+}
+
+function resultSeen(id) {
+    if (PUBLIC || CLOUD || !id) return;
+    const hit = resAt()[id], dots = hit ? hit.dots : RES_RAW[id] ? [ id ] : [];
+    for (const d of dots) {
+        delete RES_RAW[d];
+        api("/api/map/results", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                dot: d
+            })
+        }).catch(() => {});
+    }
+    if (dots.length) {
+        resSig = "";
+        resTip(null);
+    }
+}
+
+function resultBadge(n, c, t, a) {
+    const s = n.type === "project" && !n.minor ? 1.15 : .9, bx = n.x - n.r * .78, by = n.y + n.r * .78, br = 6.4 * s;
+    ctx.save();
+    ctx.globalAlpha = a;
+    ctx.setLineDash([]);
+    if (!CALM) {
+        const p = (t * .45 + n.x * .001) % 1;
+        if (p < .5) {
+            ctx.strokeStyle = `rgba(0,0,0,${.5 * (1 - p * 2)})`;
+            ctx.lineWidth = 1.4;
+            ctx.beginPath();
+            ctx.arc(bx, by, br + p * 16, 0, 7);
+            ctx.stroke();
+        }
+    }
+    ctx.fillStyle = "#000";
+    ctx.beginPath();
+    ctx.arc(bx, by, br, 0, 7);
+    ctx.fill();
+    ctx.strokeStyle = "#FFF";
+    ctx.lineWidth = 1.4;
+    ctx.stroke();
+    ctx.fillStyle = "#FFF";
+    ctx.font = `700 ${7.6 * s}px Inter, sans-serif`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(c.n > 9 ? "9+" : String(c.n), bx, by + .4);
+    ctx.restore();
+}
+
+let RES_TIP_EL = null, resTipFor = null;
+
+function resTip(n) {
+    const c = n && resAt()[n.id];
+    if (!c) {
+        if (RES_TIP_EL && resTipFor) {
+            RES_TIP_EL.style.display = "none";
+            resTipFor = null;
+        }
+        return;
+    }
+    if (!RES_TIP_EL) {
+        RES_TIP_EL = document.createElement("div");
+        RES_TIP_EL.className = "res-tip";
+        document.body.appendChild(RES_TIP_EL);
+    }
+    if (resTipFor !== n.id + c.at) {
+        resTipFor = n.id + c.at;
+        const ago = (() => {
+            const m = Math.round((Date.now() - Date.parse(c.at)) / 6e4);
+            return m < 60 ? `${Math.max(1, m)} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} d ago`;
+        })();
+        RES_TIP_EL.innerHTML = `${c.thumb ? `<img src="${esc(c.thumb)}" alt="">` : ""}<div class="rt-k">NEW RESULT${c.n > 1 ? " · " + c.n : ""} · ${esc(ago)}</div><div class="rt-t">${esc(String(c.title || "").slice(0, 120))}</div><div class="rt-o">Click the dot to open it</div>`;
+    }
+    const sx = W / 2 + cam.x + n.x * cam.k, sy = H / 2 + cam.y + n.y * cam.k, r = n.r * cam.k, left = sx + r + 14 + 236 > W ? sx - r - 14 - 236 : sx + r + 14;
+    RES_TIP_EL.style.display = "block";
+    RES_TIP_EL.style.left = Math.max(6, left) + "px";
+    RES_TIP_EL.style.top = Math.max(60, Math.min(H - 220, sy - 60)) + "px";
+}
 
 window.agentsOn = id => agentsAt()[id] || [];
 
@@ -4024,13 +4305,19 @@ function workerNames(workers, n) {
 
 const LIVE_KINDS = new Set([ "owner", "worker", "session" ]);
 
+let STATE_OWNERS = null;
+
 async function stateRuns() {
     try {
         const r = await api("/api/state", {
             cache: "no-store"
         });
         if (!r.ok) return [];
-        const rows = ((await r.json()).rows || []).filter(x => x.state === "working" && LIVE_KINDS.has(x.kind));
+        const all = (await r.json()).rows || [], rows = all.filter(x => x.state === "working" && LIVE_KINDS.has(x.kind));
+        STATE_OWNERS = {
+            owners: all.filter(x => x.kind === "owner"),
+            macs: all.filter(x => x.kind === "machine")
+        };
         STATE_LIVE = rows;
         window.NS_LIVE_WORKING = rows.length;
         window.dispatchEvent(new CustomEvent("ns:live", {
@@ -4162,9 +4449,15 @@ function openLivePanel() {
     }[k] || k);
     const row = x => `<div class="agent-row"${x.dot ? ` style="cursor:pointer" data-dot="${esc(x.dot)}"` : ""}>\n      <div class="agent-top"><b>${esc(String(x.title || x.label || x.id).slice(0, 80))}</b><span class="agent-kind">${esc(kind(x.kind))}${x.place && x.place.mac ? " · " + esc(x.place.mac) : ""}${x.clock && x.clock.in ? " · " + esc(since(x.clock.in)) : ""}</span></div>\n      <div class="agent-now">${esc(String(x.doing || "working").slice(0, 160))}${x.dot && FULL.e[x.dot] ? " · " + esc(FULL.e[x.dot].label) : ""}</div></div>`;
     const fl = window.NSFleet ? NSFleet.html(FLEET) : "";
+    const own = ownersByMacHtml();
     const pb = document.getElementById("pBody");
-    pb.innerHTML = (R.length ? R.map(row).join("") : '<div class="agent-empty">Nothing is running right now.</div>') + fl;
-    pb.querySelectorAll(".agent-row[data-dot]").forEach(el => {
+    pb.innerHTML = (R.length ? R.map(row).join("") : '<div class="agent-empty">Nothing is running right now.</div>') + own + fl;
+    pb.querySelectorAll(".own-row[data-dot]").forEach(el => {
+        el.onclick = () => {
+            location.href = "/item.html?id=dot:" + encodeURIComponent(el.dataset.dot);
+        };
+    });
+    pb.querySelectorAll(".agent-row[data-dot]:not(.own-row)").forEach(el => {
         el.onclick = () => {
             const d = el.dataset.dot, e = FULL.e[d];
             if (e && e.type !== "hub") return openBig(d);
@@ -4172,6 +4465,42 @@ function openLivePanel() {
             if (n) openPanel(n);
         };
     });
+}
+
+const NO_IDS = t => String(t || "").replace(/\s*\((?:[^()]*\b(?:[TVRQD]\d{3,}|R\d{8,}\w*)\b[^()]*)\)/g, "").replace(/\b(?:task |raise |card )?(?:[TVQD]\d{3,}|R\d{8,}\w*)\b[,:]?\s*/g, "").replace(/\s{2,}/g, " ").trim();
+
+function ownersByMacHtml() {
+    const S = STATE_OWNERS;
+    if (!S || !S.owners.length) return "";
+    const seatName = id => ((FLEET && FLEET.seats || []).find(x => x.id === id) || {}).name || {
+        icloud: "iCloud",
+        mac: "this Mac's login"
+    }[id] || id;
+    const word = x => x.status && x.status !== "live" ? x.status : {
+        working: "working now",
+        waiting: "waiting",
+        idle: "resting",
+        blocked: "blocked",
+        held: "held",
+        unknown: "quiet"
+    }[x.state] || x.state || "quiet";
+    const nameOf = n => {
+        const o = S.owners.find(y => y.name === n);
+        return o && o.title ? o.title : n.replace(/-owner$/, "").replace(/-/g, " ");
+    };
+    const clean = t => NO_IDS(t).replace(/\b([a-z][a-z0-9]*(?:-[a-z0-9]+)*-owner)\b/gi, (m, n) => nameOf(n.toLowerCase())).replace(/\s*->\s*/g, " to ");
+    const cut = (t, n) => t.length <= n ? t : t.slice(0, n).replace(/\s+\S*$/, "") + "...";
+    const sameAs = (a, b) => String(b || "").toLowerCase().startsWith(String(a || "").toLowerCase());
+    const macs = [ ...new Set(S.owners.map(x => x.place && x.place.mac || "home")) ];
+    const macTitle = k => ((S.macs.find(m => m.id === "mac:" + k) || {}).title || k).replace(/^home Mac$/, "Home Mac");
+    const one = x => `<div class="agent-row own-row"${x.dot ? ` style="cursor:pointer" data-dot="${esc(x.dot)}"` : ""} title="Open its goal, progress, how it works and where it runs">\n      <div class="agent-top"><b>${esc(clean(x.title || x.name))}</b><span class="agent-kind">${esc(word(x))}${x.place && x.place.seat ? " · seat " + esc(seatName(x.place.seat)) : ""}</span></div>\n      ${x.role && !sameAs(x.title, x.role) ? `<div class="agent-now">${esc(cut(clean(x.role), 150))}</div>` : ""}\n      ${x.doing && x.state !== "unknown" ? `<div class="agent-now" style="color:var(--text-muted,#999)">Now: ${esc(cut(clean(x.doing), 140))}</div>` : ""}</div>`;
+    const order = x => ({
+        working: 0,
+        waiting: 1,
+        blocked: 1,
+        idle: 2
+    }[x.state] ?? 3);
+    return `<div class="ud-sec"><div class="ud-h">OWNERS ON EACH MAC · ${S.owners.length}</div><div class="agent-now">Every owner registers itself when it starts. Tap one for its goal, progress, how it works and its Mac.</div>` + macs.map(k => `<div class="ud-h" style="margin-top:10px">${esc(macTitle(k))}</div>` + S.owners.filter(x => (x.place && x.place.mac || "home") === k).sort((a, b) => order(a) - order(b) || String(a.title).localeCompare(String(b.title))).map(one).join("")).join("") + "</div>";
 }
 
 const UD_ICO = '<svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="2.5" y="4.5" width="11" height="7" rx="1.5"/><path d="M6 13.5h4M8 11.5v2"/></svg>';
