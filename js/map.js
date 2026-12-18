@@ -699,7 +699,7 @@ const DOT_ONE_LOAD = DOT_ONE && !/[?&]embed=1(&|$)/.test(location.search);
 
 const typePage = (id, e) => {
     const k = e && (e.kind || e.det && e.det.kind) || "";
-    return /^osg-ow-/.test(id) && id !== "osg-owners" || /^(about-me|who-[\w-]+|life-[\w-]+)$/.test(id) || /^(person|contact|place)$/.test(k) ? "dot-type" : "dot-one";
+    return /^osg-ow-/.test(id) && id !== "osg-owners" || /^(about-me|who-[\w-]+|life-[\w-]+)$/.test(id) || /^(person|contact|place)$/.test(k) || ALL_UP[id] === "about-me" || e && e.up === "about-me" ? "dot-type" : "dot-one";
 };
 
 function openDotOne(id) {
@@ -2600,6 +2600,7 @@ function draw() {
         ring: RING(1),
         cam: cam,
         drawnUp: drawnUp,
+        root: ROOT,
         hub: nodes.find(n => n.type === "hub"),
         clear: boxClear
     }) : null;

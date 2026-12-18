@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-18T06:04:55.819Z",
+ "generatedAt": "2026-12-18T10:08:26.100Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -142,15 +142,11 @@
       },
       {
        "t": "2026-12-18",
-       "v": 39
+       "v": 38
       }
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-18",
       "v": "unmeasured"
@@ -317,7 +313,7 @@
         },
         {
          "t": "2026-12-18",
-         "v": 32
+         "v": 31
         }
        ]
       },
@@ -461,7 +457,7 @@
         },
         {
          "t": "2026-12-18",
-         "v": 25
+         "v": 24
         }
        ]
       },
@@ -588,6 +584,222 @@
    "parked": false,
    "children": [],
    "embedCaption": "case study"
+  },
+  {
+   "id": "susu-map",
+   "label": "SUSU MAP",
+   "status": "idle",
+   "why": "Community hyper-local resources -- the free city, mapped for everyone.",
+   "statusLine": "planned",
+   "caption": "Community hyper-local resources -- the free city, mapped for everyone.",
+   "stage": "plan",
+   "planned": true,
+   "embed": "pages/susu-map.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "score",
+     "label": "improve-loop score",
+     "points": [
+      {
+       "t": "2026-11-19",
+       "v": 38
+      },
+      {
+       "t": "2026-11-20",
+       "v": 38
+      },
+      {
+       "t": "2026-11-21",
+       "v": 38
+      },
+      {
+       "t": "2026-11-22",
+       "v": 38
+      },
+      {
+       "t": "2026-11-23",
+       "v": 38
+      },
+      {
+       "t": "2026-11-24",
+       "v": 38
+      },
+      {
+       "t": "2026-11-25",
+       "v": 38
+      },
+      {
+       "t": "2026-11-26",
+       "v": 37
+      },
+      {
+       "t": "2026-11-27",
+       "v": 35
+      },
+      {
+       "t": "2026-11-28",
+       "v": 32
+      },
+      {
+       "t": "2026-11-29",
+       "v": 30
+      },
+      {
+       "t": "2026-11-30",
+       "v": 28
+      },
+      {
+       "t": "2026-12-01",
+       "v": 26
+      },
+      {
+       "t": "2026-12-02",
+       "v": 25
+      },
+      {
+       "t": "2026-12-03",
+       "v": 23
+      },
+      {
+       "t": "2026-12-04",
+       "v": 37
+      },
+      {
+       "t": "2026-12-05",
+       "v": 37
+      },
+      {
+       "t": "2026-12-06",
+       "v": 37
+      },
+      {
+       "t": "2026-12-07",
+       "v": 37
+      },
+      {
+       "t": "2026-12-08",
+       "v": 35
+      },
+      {
+       "t": "2026-12-09",
+       "v": 33
+      },
+      {
+       "t": "2026-12-10",
+       "v": 32
+      },
+      {
+       "t": "2026-12-11",
+       "v": 30
+      },
+      {
+       "t": "2026-12-12",
+       "v": 28
+      },
+      {
+       "t": "2026-12-13",
+       "v": 26
+      },
+      {
+       "t": "2026-12-14",
+       "v": 24
+      },
+      {
+       "t": "2026-12-15",
+       "v": 22
+      },
+      {
+       "t": "2026-12-16",
+       "v": 21
+      },
+      {
+       "t": "2026-12-17",
+       "v": 19
+      },
+      {
+       "t": "2026-12-18",
+       "v": 18
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-19",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-19",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-21",
+      "v": "unmeasured"
+     }
+    ],
+    "stage": {
+     "at": 1,
+     "round": 1
+    }
+   },
+   "codeRepos": [
+    {
+     "vis": "public",
+     "name": "susu-map-display",
+     "url": "https://github.com/SusannaShu/susu-map-display"
+    },
+    {
+     "vis": "private"
+    }
+   ],
+   "links": [
+    "gospel-channels",
+    "watch-content"
+   ],
+   "parked": false,
+   "children": [
+    {
+     "id": "feature-crowd-check",
+     "label": "CROWD CHECK",
+     "status": "idle",
+     "why": "Before I head out, an agent checks how busy a place looks so I can decide whether to go now or later.",
+     "statusLine": "built · map chip sketched",
+     "caption": "Before I head out, an agent checks how busy a place looks so I can decide whether to go now or later.",
+     "stage": "active",
+     "embed": "pages/feature-crowd-check.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
   },
   {
    "id": "marketing",
@@ -722,7 +934,7 @@
       },
       {
        "t": "2026-12-18",
-       "v": 12
+       "v": 11
       }
      ]
     },
@@ -860,253 +1072,6 @@
    "parked": false,
    "children": [],
    "_parent": "marketing"
-  },
-  {
-   "id": "susu-map",
-   "label": "SUSU MAP",
-   "status": "idle",
-   "why": "Community hyper-local resources -- the free city, mapped for everyone.",
-   "statusLine": "planned",
-   "caption": "Community hyper-local resources -- the free city, mapped for everyone.",
-   "stage": "plan",
-   "planned": true,
-   "embed": "pages/susu-map.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "score",
-     "label": "improve-loop score",
-     "points": [
-      {
-       "t": "2026-11-19",
-       "v": 38
-      },
-      {
-       "t": "2026-11-20",
-       "v": 38
-      },
-      {
-       "t": "2026-11-21",
-       "v": 38
-      },
-      {
-       "t": "2026-11-22",
-       "v": 38
-      },
-      {
-       "t": "2026-11-23",
-       "v": 38
-      },
-      {
-       "t": "2026-11-24",
-       "v": 38
-      },
-      {
-       "t": "2026-11-25",
-       "v": 38
-      },
-      {
-       "t": "2026-11-26",
-       "v": 37
-      },
-      {
-       "t": "2026-11-27",
-       "v": 35
-      },
-      {
-       "t": "2026-11-28",
-       "v": 32
-      },
-      {
-       "t": "2026-11-29",
-       "v": 30
-      },
-      {
-       "t": "2026-11-30",
-       "v": 28
-      },
-      {
-       "t": "2026-12-01",
-       "v": 26
-      },
-      {
-       "t": "2026-12-02",
-       "v": 25
-      },
-      {
-       "t": "2026-12-03",
-       "v": 23
-      },
-      {
-       "t": "2026-12-04",
-       "v": 37
-      },
-      {
-       "t": "2026-12-05",
-       "v": 37
-      },
-      {
-       "t": "2026-12-06",
-       "v": 37
-      },
-      {
-       "t": "2026-12-07",
-       "v": 37
-      },
-      {
-       "t": "2026-12-08",
-       "v": 35
-      },
-      {
-       "t": "2026-12-09",
-       "v": 33
-      },
-      {
-       "t": "2026-12-10",
-       "v": 32
-      },
-      {
-       "t": "2026-12-11",
-       "v": 30
-      },
-      {
-       "t": "2026-12-12",
-       "v": 28
-      },
-      {
-       "t": "2026-12-13",
-       "v": 26
-      },
-      {
-       "t": "2026-12-14",
-       "v": 24
-      },
-      {
-       "t": "2026-12-15",
-       "v": 22
-      },
-      {
-       "t": "2026-12-16",
-       "v": 21
-      },
-      {
-       "t": "2026-12-17",
-       "v": 19
-      },
-      {
-       "t": "2026-12-18",
-       "v": 19
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-21",
-      "v": "unmeasured"
-     }
-    ],
-    "stage": {
-     "at": 1,
-     "round": 1
-    }
-   },
-   "codeRepos": [
-    {
-     "vis": "public",
-     "name": "susu-map-display",
-     "url": "https://github.com/SusannaShu/susu-map-display"
-    },
-    {
-     "vis": "private"
-    }
-   ],
-   "links": [
-    "gospel-channels",
-    "watch-content"
-   ],
-   "parked": false,
-   "children": [
-    {
-     "id": "feature-crowd-check",
-     "label": "CROWD CHECK",
-     "status": "idle",
-     "why": "Before I head out, an agent checks how busy a place looks so I can decide whether to go now or later.",
-     "statusLine": "built · map chip sketched",
-     "caption": "Before I head out, an agent checks how busy a place looks so I can decide whether to go now or later.",
-     "stage": "active",
-     "embed": "pages/feature-crowd-check.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "mittens-daily",
-   "label": "DAY & CALENDAR",
-   "status": "idle",
-   "why": "Mittens as the direct interface: talk to it out loud, it keeps the calendar and acts only on a yes.",
-   "statusLine": "active",
-   "caption": "Mittens as the direct interface:",
-   "stage": "active",
-   "embed": "pages/mittens-daily.html",
-   "visibility": "public",
-   "links": [
-    "mittens"
-   ],
-   "parent": "mittens",
-   "parked": false,
-   "children": [
-    {
-     "id": "meeting-notes",
-     "label": "MEETING NOTES",
-     "status": "idle",
-     "why": "\"Start recording\" on the glasses: the phone on the table hears the room, and the note lands on the right dot.",
-     "statusLine": "built · in use",
-     "caption": "\"Start recording\" on the glasses:",
-     "stage": "done",
-     "embed": "pages/meeting-notes.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
   },
   {
    "id": "content-references",
@@ -1320,497 +1285,6 @@
     }
    ],
    "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "mittens",
-   "label": "MITTENS",
-   "status": "idle",
-   "why": "All my bots, digital and physical: an assistant that talks, wearables that see and hear, and a soft robot that holds.",
-   "statusLine": "active · in use",
-   "caption": "All my bots, digital and physical:",
-   "stage": "active",
-   "embed": "pages/mittens.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "vision",
-     "label": "repeats of the vision, per week",
-     "points": [
-      {
-       "t": "2026-10-05",
-       "v": 1
-      },
-      {
-       "t": "2026-10-12",
-       "v": 8
-      },
-      {
-       "t": "2026-10-19",
-       "v": 26
-      },
-      {
-       "t": "2026-10-26",
-       "v": 13
-      },
-      {
-       "t": "2026-11-02",
-       "v": 45
-      },
-      {
-       "t": "2026-11-09",
-       "v": 146
-      },
-      {
-       "t": "2026-11-16",
-       "v": 108
-      },
-      {
-       "t": "2026-11-23",
-       "v": 23
-      },
-      {
-       "t": "2026-11-30",
-       "v": 7
-      },
-      {
-       "t": "2026-12-07",
-       "v": 5
-      },
-      {
-       "t": "2026-12-14",
-       "v": 26
-      }
-     ],
-     "partial": "2026-12-14",
-     "note": "Talk counted from 10-09, typed chat from 11-03: earlier weeks undercount",
-     "perPoint": [
-      {
-       "text": "Mittens is her cyborg extension: it sees what she sees on every screen, device and wearable, and knows where she is and what is planned.",
-       "weekly": [
-        0,
-        3,
-        0,
-        0,
-        4,
-        24,
-        12,
-        1,
-        0,
-        0,
-        5
-       ]
-      },
-      {
-       "text": "Health is half of Mittens: it plans her days for a healthy life (meals, sun, movement, rest) by itself, with life-design methods as the reference.",
-       "weekly": [
-        0,
-        1,
-        4,
-        2,
-        2,
-        17,
-        4,
-        1,
-        1,
-        1,
-        8
-       ]
-      },
-      {
-       "text": "Mittens acts first: knows when to call, when to show and when to hang up, without waiting to be asked.",
-       "weekly": [
-        0,
-        4,
-        12,
-        1,
-        17,
-        40,
-        58,
-        12,
-        3,
-        2,
-        9
-       ]
-      },
-      {
-       "text": "Mittens is reliable: every claim it makes is backed by a source and current.",
-       "weekly": [
-        0,
-        0,
-        6,
-        9,
-        20,
-        51,
-        30,
-        6,
-        2,
-        0,
-        1
-       ]
-      },
-      {
-       "text": "Mittens takes the software, correspondence and errands off her so her time goes to the soft robot and alignment.",
-       "weekly": [
-        1,
-        0,
-        4,
-        1,
-        2,
-        14,
-        4,
-        3,
-        1,
-        2,
-        3
-       ]
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-21",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-21",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-22",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-11-22",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-22",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-22",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-22",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-22",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-23",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-23",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-25",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-25",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-25",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-25",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-25",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-27",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-27",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-27",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-28",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-28",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-03",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-05",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-05",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-09",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-10",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-10",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-10",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-10",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-10",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-10",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-13",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-16",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-16",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-16",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-17",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-17",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-17",
-      "v": "unmeasured"
-     }
-    ],
-    "stage": {
-     "at": 0,
-     "round": 3
-    }
-   },
-   "codeRepos": [
-    {
-     "vis": "public",
-     "name": "mittens-open",
-     "url": "https://github.com/SusannaShu/mittens-open"
-    },
-    {
-     "vis": "public",
-     "name": "omi",
-     "url": "https://github.com/BasedHardware/omi"
-    },
-    {
-     "vis": "private"
-    }
-   ],
-   "parked": false,
-   "children": [],
-   "embedCaption": "case study"
   },
   {
    "id": "robot-skin",
@@ -2393,7 +1867,7 @@
       },
       {
        "t": "2026-12-18",
-       "v": 32
+       "v": 31
       }
      ]
     },
@@ -2551,7 +2025,7 @@
       },
       {
        "t": "2026-12-18",
-       "v": 19
+       "v": 18
       }
      ]
     },
@@ -2794,6 +2268,768 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "mittens",
+   "label": "MITTENS",
+   "status": "idle",
+   "why": "All my bots, digital and physical: an assistant that talks, wearables that see and hear, and a soft robot that holds.",
+   "statusLine": "active · in use",
+   "caption": "All my bots, digital and physical:",
+   "stage": "active",
+   "embed": "pages/mittens.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "vision",
+     "label": "repeats of the vision, per week",
+     "points": [
+      {
+       "t": "2026-10-05",
+       "v": 1
+      },
+      {
+       "t": "2026-10-12",
+       "v": 8
+      },
+      {
+       "t": "2026-10-19",
+       "v": 26
+      },
+      {
+       "t": "2026-10-26",
+       "v": 13
+      },
+      {
+       "t": "2026-11-02",
+       "v": 45
+      },
+      {
+       "t": "2026-11-09",
+       "v": 146
+      },
+      {
+       "t": "2026-11-16",
+       "v": 108
+      },
+      {
+       "t": "2026-11-23",
+       "v": 23
+      },
+      {
+       "t": "2026-11-30",
+       "v": 7
+      },
+      {
+       "t": "2026-12-07",
+       "v": 5
+      },
+      {
+       "t": "2026-12-14",
+       "v": 26
+      }
+     ],
+     "partial": "2026-12-14",
+     "note": "Talk counted from 10-09, typed chat from 11-03: earlier weeks undercount",
+     "perPoint": [
+      {
+       "text": "Mittens is her cyborg extension: it sees what she sees on every screen, device and wearable, and knows where she is and what is planned.",
+       "weekly": [
+        0,
+        3,
+        0,
+        0,
+        4,
+        24,
+        12,
+        1,
+        0,
+        0,
+        5
+       ]
+      },
+      {
+       "text": "Health is half of Mittens: it plans her days for a healthy life (meals, sun, movement, rest) by itself, with life-design methods as the reference.",
+       "weekly": [
+        0,
+        1,
+        4,
+        2,
+        2,
+        17,
+        4,
+        1,
+        1,
+        1,
+        8
+       ]
+      },
+      {
+       "text": "Mittens acts first: knows when to call, when to show and when to hang up, without waiting to be asked.",
+       "weekly": [
+        0,
+        4,
+        12,
+        1,
+        17,
+        40,
+        58,
+        12,
+        3,
+        2,
+        9
+       ]
+      },
+      {
+       "text": "Mittens is reliable: every claim it makes is backed by a source and current.",
+       "weekly": [
+        0,
+        0,
+        6,
+        9,
+        20,
+        51,
+        30,
+        6,
+        2,
+        0,
+        1
+       ]
+      },
+      {
+       "text": "Mittens takes the software, correspondence and errands off her so her time goes to the soft robot and alignment.",
+       "weekly": [
+        1,
+        0,
+        4,
+        1,
+        2,
+        14,
+        4,
+        3,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-21",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-21",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-22",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-11-22",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-22",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-22",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-22",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-22",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-23",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-23",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-24",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-24",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-24",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-24",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-11-24",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-24",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-24",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-24",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-24",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-11-24",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-25",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-25",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-25",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-25",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-25",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-27",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-27",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-27",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-28",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-28",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-03",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-09",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-10",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-10",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-10",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-10",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-10",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-10",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-13",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-16",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-16",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-16",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-17",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-17",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-17",
+      "v": "unmeasured"
+     }
+    ],
+    "stage": {
+     "at": 0,
+     "round": 3
+    }
+   },
+   "codeRepos": [
+    {
+     "vis": "public",
+     "name": "mittens-open",
+     "url": "https://github.com/SusannaShu/mittens-open"
+    },
+    {
+     "vis": "public",
+     "name": "omi",
+     "url": "https://github.com/BasedHardware/omi"
+    },
+    {
+     "vis": "private"
+    }
+   ],
+   "parked": false,
+   "children": [],
+   "embedCaption": "case study"
+  },
+  {
+   "id": "mittens-digital",
+   "label": "APP & DEVICES",
+   "status": "idle",
+   "why": "The digital half of Mittens: the assistant on the phone and Mac, the agents that act, and Talk -- the voice I think out loud to.",
+   "statusLine": "active",
+   "caption": "The digital half of Mittens:",
+   "stage": "active",
+   "embed": "pages/mittens-digital.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "score",
+     "label": "improve-loop score",
+     "points": [
+      {
+       "t": "2026-11-19",
+       "v": 69
+      },
+      {
+       "t": "2026-11-20",
+       "v": 69
+      },
+      {
+       "t": "2026-11-21",
+       "v": 69
+      },
+      {
+       "t": "2026-11-22",
+       "v": 68
+      },
+      {
+       "t": "2026-11-23",
+       "v": 65
+      },
+      {
+       "t": "2026-11-24",
+       "v": 63
+      },
+      {
+       "t": "2026-11-25",
+       "v": 63
+      },
+      {
+       "t": "2026-11-26",
+       "v": 61
+      },
+      {
+       "t": "2026-11-27",
+       "v": 67
+      },
+      {
+       "t": "2026-11-28",
+       "v": 66
+      },
+      {
+       "t": "2026-11-29",
+       "v": 64
+      },
+      {
+       "t": "2026-11-30",
+       "v": 65
+      },
+      {
+       "t": "2026-12-01",
+       "v": 65
+      },
+      {
+       "t": "2026-12-02",
+       "v": 67
+      },
+      {
+       "t": "2026-12-03",
+       "v": 65
+      },
+      {
+       "t": "2026-12-04",
+       "v": 61
+      },
+      {
+       "t": "2026-12-05",
+       "v": 60
+      },
+      {
+       "t": "2026-12-06",
+       "v": 60
+      },
+      {
+       "t": "2026-12-07",
+       "v": 60
+      },
+      {
+       "t": "2026-12-08",
+       "v": 60
+      },
+      {
+       "t": "2026-12-09",
+       "v": 59
+      },
+      {
+       "t": "2026-12-10",
+       "v": 57
+      },
+      {
+       "t": "2026-12-11",
+       "v": 56
+      },
+      {
+       "t": "2026-12-12",
+       "v": 54
+      },
+      {
+       "t": "2026-12-13",
+       "v": 49
+      },
+      {
+       "t": "2026-12-14",
+       "v": 47
+      },
+      {
+       "t": "2026-12-15",
+       "v": 45
+      },
+      {
+       "t": "2026-12-16",
+       "v": 44
+      },
+      {
+       "t": "2026-12-17",
+       "v": 42
+      },
+      {
+       "t": "2026-12-18",
+       "v": 41
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-18",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-19",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-28",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-30",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     }
+    ],
+    "stage": {
+     "at": 4,
+     "round": 1
+    }
+   },
+   "codeRepos": [
+    {
+     "vis": "public",
+     "name": "mittens-open",
+     "url": "https://github.com/SusannaShu/mittens-open"
+    },
+    {
+     "vis": "private"
+    }
+   ],
+   "parent": "mittens",
+   "parked": false,
+   "children": [
+    {
+     "id": "mittens-workstation",
+     "label": "MITTENS WORKSTATION",
+     "status": "done",
+     "why": "A narrow Mittens column beside the map on the desktop: today, chat, workers and the action tree at a glance.",
+     "statusLine": "done",
+     "caption": "A narrow Mittens column beside the map on the desktop:",
+     "stage": "done",
+     "embed": "pages/mittens-workstation.html",
+     "visibility": "public",
+     "links": [
+      "mittens-desktop",
+      "action-tree"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "mittens-ask-guard",
+     "label": "EVERY ASK BECOMES A TASK",
+     "status": "idle",
+     "why": "Every question or idea I say should turn into a task with work already started, without me having to remind anyone. A guard checks each thing I said once the turn ends and files anything that was missed.",
+     "statusLine": "restored · live",
+     "caption": "Every question or idea I say should turn into a task with work already started, without me having to remind anyone.",
+     "stage": "active",
+     "embed": "pages/mittens-ask-guard.html",
+     "visibility": "public",
+     "links": [
+      "mittens-self-improve",
+      "mittens-chat-threads"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "mittens-daily",
+   "label": "DAY & CALENDAR",
+   "status": "idle",
+   "why": "Mittens as the direct interface: talk to it out loud, it keeps the calendar and acts only on a yes.",
+   "statusLine": "active",
+   "caption": "Mittens as the direct interface:",
+   "stage": "active",
+   "embed": "pages/mittens-daily.html",
+   "visibility": "public",
+   "links": [
+    "mittens"
+   ],
+   "parent": "mittens",
+   "parked": false,
+   "children": [
+    {
+     "id": "meeting-notes",
+     "label": "MEETING NOTES",
+     "status": "idle",
+     "why": "\"Start recording\" on the glasses: the phone on the table hears the room, and the note lands on the right dot.",
+     "statusLine": "built · in use",
+     "caption": "\"Start recording\" on the glasses:",
+     "stage": "done",
+     "embed": "pages/meeting-notes.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "housekeeping",
    "label": "HOUSEKEEPING",
    "status": "idle",
@@ -2968,246 +3204,6 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "mittens-digital",
-   "label": "APP & DEVICES",
-   "status": "idle",
-   "why": "The digital half of Mittens: the assistant on the phone and Mac, the agents that act, and Talk -- the voice I think out loud to.",
-   "statusLine": "active",
-   "caption": "The digital half of Mittens:",
-   "stage": "active",
-   "embed": "pages/mittens-digital.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "score",
-     "label": "improve-loop score",
-     "points": [
-      {
-       "t": "2026-11-19",
-       "v": 69
-      },
-      {
-       "t": "2026-11-20",
-       "v": 69
-      },
-      {
-       "t": "2026-11-21",
-       "v": 69
-      },
-      {
-       "t": "2026-11-22",
-       "v": 68
-      },
-      {
-       "t": "2026-11-23",
-       "v": 65
-      },
-      {
-       "t": "2026-11-24",
-       "v": 63
-      },
-      {
-       "t": "2026-11-25",
-       "v": 63
-      },
-      {
-       "t": "2026-11-26",
-       "v": 61
-      },
-      {
-       "t": "2026-11-27",
-       "v": 67
-      },
-      {
-       "t": "2026-11-28",
-       "v": 66
-      },
-      {
-       "t": "2026-11-29",
-       "v": 64
-      },
-      {
-       "t": "2026-11-30",
-       "v": 65
-      },
-      {
-       "t": "2026-12-01",
-       "v": 65
-      },
-      {
-       "t": "2026-12-02",
-       "v": 67
-      },
-      {
-       "t": "2026-12-03",
-       "v": 65
-      },
-      {
-       "t": "2026-12-04",
-       "v": 61
-      },
-      {
-       "t": "2026-12-05",
-       "v": 60
-      },
-      {
-       "t": "2026-12-06",
-       "v": 60
-      },
-      {
-       "t": "2026-12-07",
-       "v": 60
-      },
-      {
-       "t": "2026-12-08",
-       "v": 60
-      },
-      {
-       "t": "2026-12-09",
-       "v": 59
-      },
-      {
-       "t": "2026-12-10",
-       "v": 57
-      },
-      {
-       "t": "2026-12-11",
-       "v": 56
-      },
-      {
-       "t": "2026-12-12",
-       "v": 54
-      },
-      {
-       "t": "2026-12-13",
-       "v": 49
-      },
-      {
-       "t": "2026-12-14",
-       "v": 47
-      },
-      {
-       "t": "2026-12-15",
-       "v": 45
-      },
-      {
-       "t": "2026-12-16",
-       "v": 44
-      },
-      {
-       "t": "2026-12-17",
-       "v": 42
-      },
-      {
-       "t": "2026-12-18",
-       "v": 42
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-28",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-30",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     }
-    ],
-    "stage": {
-     "at": 4,
-     "round": 1
-    }
-   },
-   "codeRepos": [
-    {
-     "vis": "public",
-     "name": "mittens-open",
-     "url": "https://github.com/SusannaShu/mittens-open"
-    },
-    {
-     "vis": "private"
-    }
-   ],
-   "parent": "mittens",
-   "parked": false,
-   "children": [
-    {
-     "id": "mittens-workstation",
-     "label": "MITTENS WORKSTATION",
-     "status": "done",
-     "why": "A narrow Mittens column beside the map on the desktop: today, chat, workers and the action tree at a glance.",
-     "statusLine": "done",
-     "caption": "A narrow Mittens column beside the map on the desktop:",
-     "stage": "done",
-     "embed": "pages/mittens-workstation.html",
-     "visibility": "public",
-     "links": [
-      "mittens-desktop",
-      "action-tree"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "mittens-ask-guard",
-     "label": "EVERY ASK BECOMES A TASK",
-     "status": "idle",
-     "why": "Every question or idea I say should turn into a task with work already started, without me having to remind anyone. A guard checks each thing I said once the turn ends and files anything that was missed.",
-     "statusLine": "restored · live",
-     "caption": "Every question or idea I say should turn into a task with work already started, without me having to remind anyone.",
-     "stage": "active",
-     "embed": "pages/mittens-ask-guard.html",
-     "visibility": "public",
-     "links": [
-      "mittens-self-improve",
-      "mittens-chat-threads"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "lab-partnerships",
    "label": "LAB PARTNERSHIPS",
    "status": "idle",
@@ -3240,7 +3236,7 @@
      "points": [
       {
        "t": "2026-12-18",
-       "v": 164
+       "v": 171
       }
      ]
     },
@@ -3780,6 +3776,553 @@
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "research-watch",
+   "label": "RESEARCH WATCH",
+   "status": "idle",
+   "why": "Every day my system pulls new papers and preprints on soft robots, robot skin and personal AI, and it writes up only the serious work that matters to my projects.",
+   "statusLine": "live · every day",
+   "caption": "Every day my system pulls new papers and preprints on soft robots, robot skin and personal AI, and it writes up only the serious work that matters to my projects.",
+   "stage": "active",
+   "embed": "pages/research-watch.html",
+   "visibility": "public",
+   "links": [
+    "soft-robot",
+    "robot-skin",
+    "mittens",
+    "actuation",
+    "electrofluidic",
+    "skin-build",
+    "lab-access",
+    "bench-or-cleanroom",
+    "biohybrid-muscle",
+    "muscle-recipe",
+    "skin-research",
+    "cuddle-bot-paper",
+    "mittens-speaker",
+    "lab-partnerships",
+    "context-graph",
+    "mittens-architecture",
+    "mittens-vision",
+    "northstar",
+    "nightly-reflection",
+    "mittens-knows",
+    "mittens-proactive",
+    "mittens-daily",
+    "need-her-once",
+    "action-tree",
+    "morning-brief",
+    "mittens-hw",
+    "go-anywhere",
+    "mittens-digital",
+    "mittens-desktop",
+    "smart-glasses",
+    "glasses-mittens",
+    "wearables",
+    "meeting-notes",
+    "mw-blind",
+    "mittens-tutor",
+    "pendant",
+    "omi",
+    "neural-band-cursor",
+    "aurora",
+    "aurora-market",
+    "ns-talk",
+    "mw-call-voice",
+    "mittens-barge-in",
+    "mw-calls",
+    "mittens-app",
+    "fit-data",
+    "susu-closet",
+    "sheyou",
+    "fashion",
+    "designers",
+    "viral-machine",
+    "daily-content",
+    "marketing",
+    "agentic-marketing",
+    "marketing-analytics",
+    "influencers",
+    "outreach",
+    "susu-map",
+    "portfolio",
+    "guardian-angel"
+   ],
+   "parent": "mittens-hw",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "local-watch",
+   "label": "LOCAL EVENTS WATCH",
+   "status": "idle",
+   "why": "Free city events -- food, coffee, fashion, art -- read before I wake and whenever I ask; good ones can become SUSU Map posts.",
+   "statusLine": "live · checks on demand",
+   "caption": "Free city events -- food, coffee, fashion, art -- read before I wake and whenever I ask; good ones can become SUSU Map posts.",
+   "stage": "active",
+   "embed": "pages/local-watch.html",
+   "visibility": "public",
+   "links": [
+    "morning-brief"
+   ],
+   "parent": "mittens-hw",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "aurora",
+   "label": "AURORA",
+   "status": "idle",
+   "why": "A voice layer so an agent stops sounding like AI: a small open model rewrites the agent's draft in my own voice, one voice per context.",
+   "statusLine": "plan ready · in review",
+   "caption": "A voice layer so an agent stops sounding like AI:",
+   "stage": "active",
+   "embed": "pages/aurora.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "score",
+     "label": "improve-loop score",
+     "points": [
+      {
+       "t": "2026-11-19",
+       "v": 55
+      },
+      {
+       "t": "2026-11-20",
+       "v": 53
+      },
+      {
+       "t": "2026-11-21",
+       "v": 51
+      },
+      {
+       "t": "2026-11-22",
+       "v": 49
+      },
+      {
+       "t": "2026-11-23",
+       "v": 48
+      },
+      {
+       "t": "2026-11-24",
+       "v": 46
+      },
+      {
+       "t": "2026-11-25",
+       "v": 64
+      },
+      {
+       "t": "2026-11-26",
+       "v": 62
+      },
+      {
+       "t": "2026-11-27",
+       "v": 60
+      },
+      {
+       "t": "2026-11-28",
+       "v": 59
+      },
+      {
+       "t": "2026-11-29",
+       "v": 57
+      },
+      {
+       "t": "2026-11-30",
+       "v": 26
+      },
+      {
+       "t": "2026-12-01",
+       "v": 26
+      },
+      {
+       "t": "2026-12-02",
+       "v": 26
+      },
+      {
+       "t": "2026-12-03",
+       "v": 26
+      },
+      {
+       "t": "2026-12-04",
+       "v": 46
+      },
+      {
+       "t": "2026-12-05",
+       "v": 46
+      },
+      {
+       "t": "2026-12-06",
+       "v": 46
+      },
+      {
+       "t": "2026-12-07",
+       "v": 46
+      },
+      {
+       "t": "2026-12-08",
+       "v": 44
+      },
+      {
+       "t": "2026-12-09",
+       "v": 42
+      },
+      {
+       "t": "2026-12-10",
+       "v": 41
+      },
+      {
+       "t": "2026-12-11",
+       "v": 39
+      },
+      {
+       "t": "2026-12-12",
+       "v": 37
+      },
+      {
+       "t": "2026-12-13",
+       "v": 35
+      },
+      {
+       "t": "2026-12-14",
+       "v": 33
+      },
+      {
+       "t": "2026-12-15",
+       "v": 31
+      },
+      {
+       "t": "2026-12-16",
+       "v": 30
+      },
+      {
+       "t": "2026-12-17",
+       "v": 28
+      },
+      {
+       "t": "2026-12-18",
+       "v": 27
+      }
+     ]
+    },
+    "tries": [],
+    "stage": {
+     "at": 3,
+     "round": 2
+    }
+   },
+   "links": [
+    "ns-talk",
+    "omi",
+    "gospel"
+   ],
+   "parent": "ns-talk",
+   "parked": false,
+   "children": [
+    {
+     "id": "aurora-market",
+     "label": "WHO ELSE DOES THIS",
+     "status": "done",
+     "why": "About twenty products learn to write like you, each keeping the voice inside its own app. The gap: separate voices per context, callable by any agent, passing a blind test.",
+     "statusLine": "research done",
+     "caption": "About twenty products learn to write like you, each keeping the voice inside its own app.",
+     "stage": "done",
+     "embed": "pages/aurora-market.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "nudge-review",
+     "label": "NUDGE REVIEW",
+     "status": "idle",
+     "why": "Every night my agents read back where I had to nudge, correct or repeat myself, group those moments by root cause, and fix them on their own. In the morning I only see the decisions that are really mine.",
+     "statusLine": "live · every night",
+     "caption": "Every night my agents read back where I had to nudge, correct or repeat myself, group those moments by root cause, and fix them on their own.",
+     "stage": "active",
+     "embed": "pages/nudge-review.html",
+     "visibility": "public",
+     "links": [
+      "mittens-self-improve"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "watch-picks",
+   "label": "WATCH PICKS",
+   "status": "idle",
+   "why": "The watch is judged on its picks, not volume: real breakthroughs for my projects, scored and tested, instead of general news.",
+   "statusLine": "being tuned",
+   "caption": "The watch is judged on its picks, not volume:",
+   "stage": "active",
+   "embed": "pages/watch-picks.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-12-18",
+       "v": 0
+      }
+     ]
+    },
+    "tries": [],
+    "stage": null
+   },
+   "links": [
+    "research-watch",
+    "local-watch",
+    "soft-robot",
+    "smart-glasses",
+    "northstar",
+    "susu-closet",
+    "fashion"
+   ],
+   "parent": "mittens-hw",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "smart-glasses",
+   "label": "GLASSES",
+   "status": "idle",
+   "why": "Meta Ray-Ban Display glasses: how I talk with Mittens day to day. Mittens draws its own cards on the lens.",
+   "statusLine": "in daily use",
+   "caption": "Meta Ray-Ban Display glasses:",
+   "stage": "active",
+   "embed": "pages/smart-glasses.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "score",
+     "label": "improve-loop score",
+     "points": [
+      {
+       "t": "2026-11-19",
+       "v": 51
+      },
+      {
+       "t": "2026-11-20",
+       "v": 51
+      },
+      {
+       "t": "2026-11-21",
+       "v": 49
+      },
+      {
+       "t": "2026-11-22",
+       "v": 47
+      },
+      {
+       "t": "2026-11-23",
+       "v": 45
+      },
+      {
+       "t": "2026-11-24",
+       "v": 43
+      },
+      {
+       "t": "2026-11-25",
+       "v": 41
+      },
+      {
+       "t": "2026-11-26",
+       "v": 42
+      },
+      {
+       "t": "2026-11-27",
+       "v": 38
+      },
+      {
+       "t": "2026-11-28",
+       "v": 32
+      },
+      {
+       "t": "2026-11-29",
+       "v": 26
+      },
+      {
+       "t": "2026-11-30",
+       "v": 24
+      },
+      {
+       "t": "2026-12-01",
+       "v": 23
+      },
+      {
+       "t": "2026-12-02",
+       "v": 23
+      },
+      {
+       "t": "2026-12-03",
+       "v": 23
+      },
+      {
+       "t": "2026-12-04",
+       "v": 41
+      },
+      {
+       "t": "2026-12-05",
+       "v": 41
+      },
+      {
+       "t": "2026-12-06",
+       "v": 41
+      },
+      {
+       "t": "2026-12-07",
+       "v": 41
+      },
+      {
+       "t": "2026-12-08",
+       "v": 39
+      },
+      {
+       "t": "2026-12-09",
+       "v": 37
+      },
+      {
+       "t": "2026-12-10",
+       "v": 36
+      },
+      {
+       "t": "2026-12-11",
+       "v": 34
+      },
+      {
+       "t": "2026-12-12",
+       "v": 32
+      },
+      {
+       "t": "2026-12-13",
+       "v": 30
+      },
+      {
+       "t": "2026-12-14",
+       "v": 28
+      },
+      {
+       "t": "2026-12-15",
+       "v": 26
+      },
+      {
+       "t": "2026-12-16",
+       "v": 25
+      },
+      {
+       "t": "2026-12-17",
+       "v": 23
+      },
+      {
+       "t": "2026-12-18",
+       "v": 22
+      }
+     ]
+    },
+    "tries": [],
+    "stage": {
+     "at": 2,
+     "round": 1
+    }
+   },
+   "links": [
+    "man-glasses"
+   ],
+   "parent": "wearables",
+   "parked": false,
+   "children": [
+    {
+     "id": "glasses-launch",
+     "label": "LAUNCH FROM THE GLASSES",
+     "status": "idle",
+     "why": "Open Mittens from the glasses' own app grid, not only from the phone.",
+     "statusLine": "built · first install next",
+     "caption": "Open Mittens from the glasses' own app grid, not only from the phone.",
+     "stage": "active",
+     "embed": "pages/glasses-launch.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "neural-band-cursor",
+     "label": "CURSOR CONTROL",
+     "status": "idle",
+     "why": "Move the desktop cursor with hand motion and click with a pinch, hands-free -- the wristband drives it, the lens shows the pointer.",
+     "statusLine": "works",
+     "caption": "Move the desktop cursor with hand motion and click with a pinch, hands-free -- the wristband drives it, the lens shows the pointer.",
+     "stage": "active",
+     "embed": "pages/neural-band-cursor.html",
+     "visibility": "public",
+     "goalStory": {
+      "metric": {
+       "kind": "values",
+       "label": "measured result",
+       "points": [
+        {
+         "t": "2026-12-18",
+         "v": 22
+        }
+       ]
+      },
+      "tries": [],
+      "stage": null
+     },
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "mini-app-navigation",
+     "label": "GLASSES APP NAVIGATION",
+     "status": "done",
+     "why": "Making it easy to move around the small app on the smart glasses.",
+     "statusLine": "done · filed with the project",
+     "caption": "Making it easy to move around the small app on the smart glasses.",
+     "stage": "done",
+     "embed": "pages/mini-app-navigation.html",
+     "visibility": "public",
+     "links": [
+      "glasses-mittens",
+      "smart-glasses"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-band-tap-exit-gesture",
+     "label": "CALL SCREEN AUTO EXIT",
+     "status": "idle",
+     "why": "When I start talking with my assistant on the glasses, it closes the stock call screen by itself so I only ever see our own interface.",
+     "statusLine": "building",
+     "caption": "When I start talking with my assistant on the glasses, it closes the stock call screen by itself so I only ever see our own interface.",
+     "stage": "active",
+     "embed": "pages/feature-band-tap-exit-gesture.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "watch-redesign",
+   "label": "WATCH REDESIGN",
+   "status": "done",
+   "why": "My watch board had started to read like an admin log, and it made me want to scroll somewhere else. I rebuilt it to show more of the world and the people I follow.",
+   "statusLine": "redesigned",
+   "caption": "My watch board had started to read like an admin log, and it made me want to scroll somewhere else.",
+   "stage": "done",
+   "embed": "pages/watch-redesign.html",
+   "visibility": "public",
+   "parent": "watch-picks",
+   "parked": false,
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -4569,577 +5112,6 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "aurora",
-   "label": "AURORA",
-   "status": "idle",
-   "why": "A voice layer so an agent stops sounding like AI: a small open model rewrites the agent's draft in my own voice, one voice per context.",
-   "statusLine": "plan ready · in review",
-   "caption": "A voice layer so an agent stops sounding like AI:",
-   "stage": "active",
-   "embed": "pages/aurora.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "score",
-     "label": "improve-loop score",
-     "points": [
-      {
-       "t": "2026-11-19",
-       "v": 55
-      },
-      {
-       "t": "2026-11-20",
-       "v": 53
-      },
-      {
-       "t": "2026-11-21",
-       "v": 51
-      },
-      {
-       "t": "2026-11-22",
-       "v": 49
-      },
-      {
-       "t": "2026-11-23",
-       "v": 48
-      },
-      {
-       "t": "2026-11-24",
-       "v": 46
-      },
-      {
-       "t": "2026-11-25",
-       "v": 64
-      },
-      {
-       "t": "2026-11-26",
-       "v": 62
-      },
-      {
-       "t": "2026-11-27",
-       "v": 60
-      },
-      {
-       "t": "2026-11-28",
-       "v": 59
-      },
-      {
-       "t": "2026-11-29",
-       "v": 57
-      },
-      {
-       "t": "2026-11-30",
-       "v": 26
-      },
-      {
-       "t": "2026-12-01",
-       "v": 26
-      },
-      {
-       "t": "2026-12-02",
-       "v": 26
-      },
-      {
-       "t": "2026-12-03",
-       "v": 26
-      },
-      {
-       "t": "2026-12-04",
-       "v": 46
-      },
-      {
-       "t": "2026-12-05",
-       "v": 46
-      },
-      {
-       "t": "2026-12-06",
-       "v": 46
-      },
-      {
-       "t": "2026-12-07",
-       "v": 46
-      },
-      {
-       "t": "2026-12-08",
-       "v": 44
-      },
-      {
-       "t": "2026-12-09",
-       "v": 42
-      },
-      {
-       "t": "2026-12-10",
-       "v": 41
-      },
-      {
-       "t": "2026-12-11",
-       "v": 39
-      },
-      {
-       "t": "2026-12-12",
-       "v": 37
-      },
-      {
-       "t": "2026-12-13",
-       "v": 35
-      },
-      {
-       "t": "2026-12-14",
-       "v": 33
-      },
-      {
-       "t": "2026-12-15",
-       "v": 31
-      },
-      {
-       "t": "2026-12-16",
-       "v": 30
-      },
-      {
-       "t": "2026-12-17",
-       "v": 28
-      },
-      {
-       "t": "2026-12-18",
-       "v": 28
-      }
-     ]
-    },
-    "tries": [],
-    "stage": {
-     "at": 3,
-     "round": 2
-    }
-   },
-   "links": [
-    "ns-talk",
-    "omi",
-    "gospel"
-   ],
-   "parent": "ns-talk",
-   "parked": false,
-   "children": [
-    {
-     "id": "aurora-market",
-     "label": "WHO ELSE DOES THIS",
-     "status": "done",
-     "why": "About twenty products learn to write like you, each keeping the voice inside its own app. The gap: separate voices per context, callable by any agent, passing a blind test.",
-     "statusLine": "research done",
-     "caption": "About twenty products learn to write like you, each keeping the voice inside its own app.",
-     "stage": "done",
-     "embed": "pages/aurora-market.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "nudge-review",
-     "label": "NUDGE REVIEW",
-     "status": "idle",
-     "why": "Every night my agents read back where I had to nudge, correct or repeat myself, group those moments by root cause, and fix them on their own. In the morning I only see the decisions that are really mine.",
-     "statusLine": "live · every night",
-     "caption": "Every night my agents read back where I had to nudge, correct or repeat myself, group those moments by root cause, and fix them on their own.",
-     "stage": "active",
-     "embed": "pages/nudge-review.html",
-     "visibility": "public",
-     "links": [
-      "mittens-self-improve"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "research-watch",
-   "label": "RESEARCH WATCH",
-   "status": "idle",
-   "why": "Every day my system pulls new papers and preprints on soft robots, robot skin and personal AI, and it writes up only the serious work that matters to my projects.",
-   "statusLine": "live · every day",
-   "caption": "Every day my system pulls new papers and preprints on soft robots, robot skin and personal AI, and it writes up only the serious work that matters to my projects.",
-   "stage": "active",
-   "embed": "pages/research-watch.html",
-   "visibility": "public",
-   "links": [
-    "soft-robot",
-    "robot-skin",
-    "mittens",
-    "actuation",
-    "electrofluidic",
-    "skin-build",
-    "lab-access",
-    "bench-or-cleanroom",
-    "biohybrid-muscle",
-    "muscle-recipe",
-    "skin-research",
-    "cuddle-bot-paper",
-    "mittens-speaker",
-    "lab-partnerships",
-    "context-graph",
-    "mittens-architecture",
-    "mittens-vision",
-    "northstar",
-    "nightly-reflection",
-    "mittens-knows",
-    "mittens-proactive",
-    "mittens-daily",
-    "need-her-once",
-    "action-tree",
-    "morning-brief",
-    "mittens-hw",
-    "go-anywhere",
-    "mittens-digital",
-    "mittens-desktop",
-    "smart-glasses",
-    "glasses-mittens",
-    "wearables",
-    "meeting-notes",
-    "mw-blind",
-    "mittens-tutor",
-    "pendant",
-    "omi",
-    "neural-band-cursor",
-    "aurora",
-    "aurora-market",
-    "ns-talk",
-    "mw-call-voice",
-    "mittens-barge-in",
-    "mw-calls",
-    "mittens-app",
-    "fit-data",
-    "susu-closet",
-    "sheyou",
-    "fashion",
-    "designers",
-    "viral-machine",
-    "daily-content",
-    "marketing",
-    "agentic-marketing",
-    "marketing-analytics",
-    "influencers",
-    "outreach",
-    "susu-map",
-    "portfolio",
-    "guardian-angel"
-   ],
-   "parent": "mittens-hw",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "local-watch",
-   "label": "LOCAL EVENTS WATCH",
-   "status": "idle",
-   "why": "Free city events -- food, coffee, fashion, art -- read before I wake and whenever I ask; good ones can become SUSU Map posts.",
-   "statusLine": "live · checks on demand",
-   "caption": "Free city events -- food, coffee, fashion, art -- read before I wake and whenever I ask; good ones can become SUSU Map posts.",
-   "stage": "active",
-   "embed": "pages/local-watch.html",
-   "visibility": "public",
-   "links": [
-    "morning-brief"
-   ],
-   "parent": "mittens-hw",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "watch-picks",
-   "label": "WATCH PICKS",
-   "status": "idle",
-   "why": "The watch is judged on its picks, not volume: real breakthroughs for my projects, scored and tested, instead of general news.",
-   "statusLine": "being tuned",
-   "caption": "The watch is judged on its picks, not volume:",
-   "stage": "active",
-   "embed": "pages/watch-picks.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-12-18",
-       "v": 0
-      }
-     ]
-    },
-    "tries": [],
-    "stage": null
-   },
-   "links": [
-    "research-watch",
-    "local-watch",
-    "soft-robot",
-    "smart-glasses",
-    "northstar",
-    "susu-closet",
-    "fashion"
-   ],
-   "parent": "mittens-hw",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "smart-glasses",
-   "label": "GLASSES",
-   "status": "idle",
-   "why": "Meta Ray-Ban Display glasses: how I talk with Mittens day to day. Mittens draws its own cards on the lens.",
-   "statusLine": "in daily use",
-   "caption": "Meta Ray-Ban Display glasses:",
-   "stage": "active",
-   "embed": "pages/smart-glasses.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "score",
-     "label": "improve-loop score",
-     "points": [
-      {
-       "t": "2026-11-19",
-       "v": 51
-      },
-      {
-       "t": "2026-11-20",
-       "v": 51
-      },
-      {
-       "t": "2026-11-21",
-       "v": 49
-      },
-      {
-       "t": "2026-11-22",
-       "v": 47
-      },
-      {
-       "t": "2026-11-23",
-       "v": 45
-      },
-      {
-       "t": "2026-11-24",
-       "v": 43
-      },
-      {
-       "t": "2026-11-25",
-       "v": 41
-      },
-      {
-       "t": "2026-11-26",
-       "v": 42
-      },
-      {
-       "t": "2026-11-27",
-       "v": 38
-      },
-      {
-       "t": "2026-11-28",
-       "v": 32
-      },
-      {
-       "t": "2026-11-29",
-       "v": 26
-      },
-      {
-       "t": "2026-11-30",
-       "v": 24
-      },
-      {
-       "t": "2026-12-01",
-       "v": 23
-      },
-      {
-       "t": "2026-12-02",
-       "v": 23
-      },
-      {
-       "t": "2026-12-03",
-       "v": 23
-      },
-      {
-       "t": "2026-12-04",
-       "v": 41
-      },
-      {
-       "t": "2026-12-05",
-       "v": 41
-      },
-      {
-       "t": "2026-12-06",
-       "v": 41
-      },
-      {
-       "t": "2026-12-07",
-       "v": 41
-      },
-      {
-       "t": "2026-12-08",
-       "v": 39
-      },
-      {
-       "t": "2026-12-09",
-       "v": 37
-      },
-      {
-       "t": "2026-12-10",
-       "v": 36
-      },
-      {
-       "t": "2026-12-11",
-       "v": 34
-      },
-      {
-       "t": "2026-12-12",
-       "v": 32
-      },
-      {
-       "t": "2026-12-13",
-       "v": 30
-      },
-      {
-       "t": "2026-12-14",
-       "v": 28
-      },
-      {
-       "t": "2026-12-15",
-       "v": 26
-      },
-      {
-       "t": "2026-12-16",
-       "v": 25
-      },
-      {
-       "t": "2026-12-17",
-       "v": 23
-      },
-      {
-       "t": "2026-12-18",
-       "v": 23
-      }
-     ]
-    },
-    "tries": [],
-    "stage": {
-     "at": 2,
-     "round": 1
-    }
-   },
-   "links": [
-    "man-glasses"
-   ],
-   "parent": "wearables",
-   "parked": false,
-   "children": [
-    {
-     "id": "glasses-launch",
-     "label": "LAUNCH FROM THE GLASSES",
-     "status": "idle",
-     "why": "Open Mittens from the glasses' own app grid, not only from the phone.",
-     "statusLine": "built · first install next",
-     "caption": "Open Mittens from the glasses' own app grid, not only from the phone.",
-     "stage": "active",
-     "embed": "pages/glasses-launch.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "neural-band-cursor",
-     "label": "CURSOR CONTROL",
-     "status": "idle",
-     "why": "Move the desktop cursor with hand motion and click with a pinch, hands-free -- the wristband drives it, the lens shows the pointer.",
-     "statusLine": "works",
-     "caption": "Move the desktop cursor with hand motion and click with a pinch, hands-free -- the wristband drives it, the lens shows the pointer.",
-     "stage": "active",
-     "embed": "pages/neural-band-cursor.html",
-     "visibility": "public",
-     "goalStory": {
-      "metric": {
-       "kind": "values",
-       "label": "measured result",
-       "points": [
-        {
-         "t": "2026-12-18",
-         "v": 18
-        }
-       ]
-      },
-      "tries": [
-       {
-        "d": "2026-11-18",
-        "v": "unmeasured"
-       }
-      ],
-      "stage": null
-     },
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "mini-app-navigation",
-     "label": "GLASSES APP NAVIGATION",
-     "status": "done",
-     "why": "Making it easy to move around the small app on the smart glasses.",
-     "statusLine": "done · filed with the project",
-     "caption": "Making it easy to move around the small app on the smart glasses.",
-     "stage": "done",
-     "embed": "pages/mini-app-navigation.html",
-     "visibility": "public",
-     "links": [
-      "glasses-mittens",
-      "smart-glasses"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-band-tap-exit-gesture",
-     "label": "CALL SCREEN AUTO EXIT",
-     "status": "idle",
-     "why": "When I start talking with my assistant on the glasses, it closes the stock call screen by itself so I only ever see our own interface.",
-     "statusLine": "building",
-     "caption": "When I start talking with my assistant on the glasses, it closes the stock call screen by itself so I only ever see our own interface.",
-     "stage": "active",
-     "embed": "pages/feature-band-tap-exit-gesture.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "watch-redesign",
-   "label": "WATCH REDESIGN",
-   "status": "done",
-   "why": "My watch board had started to read like an admin log, and it made me want to scroll somewhere else. I rebuilt it to show more of the world and the people I follow.",
-   "statusLine": "redesigned",
-   "caption": "My watch board had started to read like an admin log, and it made me want to scroll somewhere else.",
-   "stage": "done",
-   "embed": "pages/watch-redesign.html",
-   "visibility": "public",
-   "parent": "watch-picks",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "mittens-scenarios",
-   "label": "SCENARIOS",
-   "status": "idle",
-   "why": "One table decides how Mittens behaves in each situation -- working, in a meeting, biking, with friends, at home: which device leads, what is said out loud, what waits.",
-   "statusLine": "built · rules per situation",
-   "caption": "One table decides how Mittens behaves in each situation -- working, in a meeting, biking, with friends, at home:",
-   "stage": "active",
-   "embed": "pages/mittens-scenarios.html",
-   "visibility": "public",
-   "links": [
-    "mittens",
-    "mittens-digital"
-   ],
-   "parent": "mittens-knows",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "learn-with-mittens",
    "label": "LEARN WITH MITTENS",
    "status": "idle",
@@ -5387,219 +5359,6 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
-   "id": "ns-talk",
-   "label": "TALK & CALLS",
-   "status": "idle",
-   "why": "The map keeps itself current. Every channel (texts, email, chats, calls), where I am, the photos I take and each agent's work update the right dot and thread the moment they arrive -- talking to it is one way in, not the only one.",
-   "statusLine": "live",
-   "caption": "The map keeps itself current.",
-   "stage": "active",
-   "embed": "pages/ns-talk.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "score",
-     "label": "improve-loop score",
-     "points": [
-      {
-       "t": "2026-11-19",
-       "v": 61
-      },
-      {
-       "t": "2026-11-20",
-       "v": 61
-      },
-      {
-       "t": "2026-11-21",
-       "v": 62
-      },
-      {
-       "t": "2026-11-22",
-       "v": 62
-      },
-      {
-       "t": "2026-11-23",
-       "v": 61
-      },
-      {
-       "t": "2026-11-24",
-       "v": 63
-      },
-      {
-       "t": "2026-11-25",
-       "v": 64
-      },
-      {
-       "t": "2026-11-26",
-       "v": 65
-      },
-      {
-       "t": "2026-11-27",
-       "v": 66
-      },
-      {
-       "t": "2026-11-28",
-       "v": 64
-      },
-      {
-       "t": "2026-11-29",
-       "v": 60
-      },
-      {
-       "t": "2026-11-30",
-       "v": 58
-      },
-      {
-       "t": "2026-12-01",
-       "v": 58
-      },
-      {
-       "t": "2026-12-02",
-       "v": 53
-      },
-      {
-       "t": "2026-12-03",
-       "v": 54
-      },
-      {
-       "t": "2026-12-04",
-       "v": 63
-      },
-      {
-       "t": "2026-12-05",
-       "v": 57
-      },
-      {
-       "t": "2026-12-06",
-       "v": 57
-      },
-      {
-       "t": "2026-12-07",
-       "v": 57
-      },
-      {
-       "t": "2026-12-08",
-       "v": 57
-      },
-      {
-       "t": "2026-12-09",
-       "v": 55
-      },
-      {
-       "t": "2026-12-10",
-       "v": 53
-      },
-      {
-       "t": "2026-12-11",
-       "v": 52
-      },
-      {
-       "t": "2026-12-12",
-       "v": 50
-      },
-      {
-       "t": "2026-12-13",
-       "v": 48
-      },
-      {
-       "t": "2026-12-14",
-       "v": 46
-      },
-      {
-       "t": "2026-12-15",
-       "v": 44
-      },
-      {
-       "t": "2026-12-16",
-       "v": 57
-      },
-      {
-       "t": "2026-12-17",
-       "v": 57
-      },
-      {
-       "t": "2026-12-18",
-       "v": 57
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-21",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-25",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-16",
-      "v": "unmeasured"
-     }
-    ],
-    "stage": {
-     "at": 4,
-     "round": 1
-    }
-   },
-   "codeRepos": [
-    {
-     "vis": "private"
-    }
-   ],
-   "links": [
-    "northstar"
-   ],
-   "parent": "mittens",
-   "parked": false,
-   "children": [
-    {
-     "id": "why-is-it-being-overloaded",
-     "label": "WORKER OVERLOAD FIX",
-     "status": "idle",
-     "why": "The main machine was overloaded by our own repeat jobs, not by leftovers. I fixed that and the load came down.",
-     "statusLine": "fixed · still watching memory",
-     "caption": "The main machine was overloaded by our own repeat jobs, not by leftovers.",
-     "stage": "active",
-     "embed": "pages/why-is-it-being-overloaded.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "man-glasses",
    "label": "GLASSES MANUAL",
    "status": "idle",
@@ -5703,6 +5462,25 @@
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "mittens-scenarios",
+   "label": "SCENARIOS",
+   "status": "idle",
+   "why": "One table decides how Mittens behaves in each situation -- working, in a meeting, biking, with friends, at home: which device leads, what is said out loud, what waits.",
+   "statusLine": "built · rules per situation",
+   "caption": "One table decides how Mittens behaves in each situation -- working, in a meeting, biking, with friends, at home:",
+   "stage": "active",
+   "embed": "pages/mittens-scenarios.html",
+   "visibility": "public",
+   "links": [
+    "mittens",
+    "mittens-digital"
+   ],
+   "parent": "mittens-knows",
+   "parked": false,
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -6060,7 +5838,7 @@
       },
       {
        "t": "2026-12-18",
-       "v": 12
+       "v": 11
       }
      ]
     },
@@ -6484,6 +6262,219 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "ns-talk",
+   "label": "TALK & CALLS",
+   "status": "idle",
+   "why": "The map keeps itself current. Every channel (texts, email, chats, calls), where I am, the photos I take and each agent's work update the right dot and thread the moment they arrive -- talking to it is one way in, not the only one.",
+   "statusLine": "live",
+   "caption": "The map keeps itself current.",
+   "stage": "active",
+   "embed": "pages/ns-talk.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "score",
+     "label": "improve-loop score",
+     "points": [
+      {
+       "t": "2026-11-19",
+       "v": 61
+      },
+      {
+       "t": "2026-11-20",
+       "v": 61
+      },
+      {
+       "t": "2026-11-21",
+       "v": 62
+      },
+      {
+       "t": "2026-11-22",
+       "v": 62
+      },
+      {
+       "t": "2026-11-23",
+       "v": 61
+      },
+      {
+       "t": "2026-11-24",
+       "v": 63
+      },
+      {
+       "t": "2026-11-25",
+       "v": 64
+      },
+      {
+       "t": "2026-11-26",
+       "v": 65
+      },
+      {
+       "t": "2026-11-27",
+       "v": 66
+      },
+      {
+       "t": "2026-11-28",
+       "v": 64
+      },
+      {
+       "t": "2026-11-29",
+       "v": 60
+      },
+      {
+       "t": "2026-11-30",
+       "v": 58
+      },
+      {
+       "t": "2026-12-01",
+       "v": 58
+      },
+      {
+       "t": "2026-12-02",
+       "v": 53
+      },
+      {
+       "t": "2026-12-03",
+       "v": 54
+      },
+      {
+       "t": "2026-12-04",
+       "v": 63
+      },
+      {
+       "t": "2026-12-05",
+       "v": 57
+      },
+      {
+       "t": "2026-12-06",
+       "v": 57
+      },
+      {
+       "t": "2026-12-07",
+       "v": 57
+      },
+      {
+       "t": "2026-12-08",
+       "v": 57
+      },
+      {
+       "t": "2026-12-09",
+       "v": 55
+      },
+      {
+       "t": "2026-12-10",
+       "v": 53
+      },
+      {
+       "t": "2026-12-11",
+       "v": 52
+      },
+      {
+       "t": "2026-12-12",
+       "v": 50
+      },
+      {
+       "t": "2026-12-13",
+       "v": 48
+      },
+      {
+       "t": "2026-12-14",
+       "v": 46
+      },
+      {
+       "t": "2026-12-15",
+       "v": 44
+      },
+      {
+       "t": "2026-12-16",
+       "v": 57
+      },
+      {
+       "t": "2026-12-17",
+       "v": 57
+      },
+      {
+       "t": "2026-12-18",
+       "v": 57
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-19",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-19",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-21",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-24",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-24",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-25",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-16",
+      "v": "unmeasured"
+     }
+    ],
+    "stage": {
+     "at": 4,
+     "round": 1
+    }
+   },
+   "codeRepos": [
+    {
+     "vis": "private"
+    }
+   ],
+   "links": [
+    "northstar"
+   ],
+   "parent": "mittens",
+   "parked": false,
+   "children": [
+    {
+     "id": "why-is-it-being-overloaded",
+     "label": "WORKER OVERLOAD FIX",
+     "status": "idle",
+     "why": "The main machine was overloaded by our own repeat jobs, not by leftovers. I fixed that and the load came down.",
+     "statusLine": "fixed · still watching memory",
+     "caption": "The main machine was overloaded by our own repeat jobs, not by leftovers.",
+     "stage": "active",
+     "embed": "pages/why-is-it-being-overloaded.html",
+     "visibility": "public",
+     "links": [
+      "ns-talk"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "ns-public",
    "label": "NORTH STAR PUBLIC",
    "status": "idle",
@@ -6794,7 +6785,7 @@
       },
       {
        "t": "2026-12-18",
-       "v": 39
+       "v": 38
       }
      ]
     },
@@ -6919,7 +6910,7 @@
      "points": [
       {
        "t": "2026-12-18",
-       "v": 2
+       "v": 28
       }
      ]
     },
@@ -7240,7 +7231,7 @@
       },
       {
        "t": "2026-12-18",
-       "v": 23
+       "v": 22
       }
      ]
     },
@@ -7331,6 +7322,209 @@
       "scheduling-screen-like-messages-and",
       "mittens-daily"
      ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "mittens-chat-threads",
+   "label": "CHAT THREADS",
+   "status": "idle",
+   "why": "Chat as topic threads instead of one long scroll; answered threads go grey on their own.",
+   "statusLine": "built · more events into threads",
+   "caption": "Chat as topic threads instead of one long scroll; answered threads go grey on their own.",
+   "stage": "active",
+   "embed": "pages/mittens-chat-threads.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "score",
+     "label": "improve-loop score",
+     "points": [
+      {
+       "t": "2026-11-19",
+       "v": 80
+      },
+      {
+       "t": "2026-11-20",
+       "v": 80
+      },
+      {
+       "t": "2026-11-21",
+       "v": 78
+      },
+      {
+       "t": "2026-11-22",
+       "v": 77
+      },
+      {
+       "t": "2026-11-23",
+       "v": 75
+      },
+      {
+       "t": "2026-11-24",
+       "v": 73
+      },
+      {
+       "t": "2026-11-25",
+       "v": 73
+      },
+      {
+       "t": "2026-11-26",
+       "v": 71
+      },
+      {
+       "t": "2026-11-27",
+       "v": 81
+      },
+      {
+       "t": "2026-11-28",
+       "v": 79
+      },
+      {
+       "t": "2026-11-29",
+       "v": 77
+      },
+      {
+       "t": "2026-11-30",
+       "v": 75
+      },
+      {
+       "t": "2026-12-01",
+       "v": 43
+      },
+      {
+       "t": "2026-12-02",
+       "v": 43
+      },
+      {
+       "t": "2026-12-03",
+       "v": 43
+      },
+      {
+       "t": "2026-12-04",
+       "v": 61
+      },
+      {
+       "t": "2026-12-05",
+       "v": 61
+      },
+      {
+       "t": "2026-12-06",
+       "v": 61
+      },
+      {
+       "t": "2026-12-07",
+       "v": 61
+      },
+      {
+       "t": "2026-12-08",
+       "v": 59
+      },
+      {
+       "t": "2026-12-09",
+       "v": 57
+      },
+      {
+       "t": "2026-12-10",
+       "v": 56
+      },
+      {
+       "t": "2026-12-11",
+       "v": 54
+      },
+      {
+       "t": "2026-12-12",
+       "v": 52
+      },
+      {
+       "t": "2026-12-13",
+       "v": 50
+      },
+      {
+       "t": "2026-12-14",
+       "v": 48
+      },
+      {
+       "t": "2026-12-15",
+       "v": 46
+      },
+      {
+       "t": "2026-12-16",
+       "v": 45
+      },
+      {
+       "t": "2026-12-17",
+       "v": 43
+      },
+      {
+       "t": "2026-12-18",
+       "v": 42
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     }
+    ],
+    "stage": {
+     "at": 5,
+     "round": 1
+    }
+   },
+   "links": [
+    "mittens-app",
+    "thread-architecture"
+   ],
+   "parent": "mittens-digital",
+   "parked": false,
+   "children": [
+    {
+     "id": "feature-me-agent-all-filter",
+     "label": "CHAT THREAD FILTER",
+     "status": "idle",
+     "why": "I want to filter my chat threads to show only me, only the agents, or everyone, and also by planned, done or cared about.",
+     "statusLine": "plan written · awaits approval",
+     "caption": "I want to filter my chat threads to show only me, only the agents, or everyone, and also by planned, done or cared about.",
+     "stage": "plan",
+     "planned": true,
+     "embed": "pages/feature-me-agent-all-filter.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-card-yes-skip-buttons",
+     "label": "CARD YES SKIP BUTTONS",
+     "status": "idle",
+     "why": "Yes-or-no cards in chat now have Yes and Skip buttons, so I can answer without opening the thread.",
+     "statusLine": "built · phone check pending",
+     "caption": "Yes-or-no cards in chat now have Yes and Skip buttons, so I can answer without opening the thread.",
+     "stage": "active",
+     "embed": "pages/feature-card-yes-skip-buttons.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "feature-send-proof-screenshot",
+     "label": "SCREENSHOT AS PROOF",
+     "status": "idle",
+     "why": "When an agent finishes an action, it proves it with a screenshot instead of reading the result back to me. That turns a long check into an instant one.",
+     "statusLine": "built · review pending",
+     "caption": "When an agent finishes an action, it proves it with a screenshot instead of reading the result back to me.",
+     "stage": "active",
+     "embed": "pages/feature-send-proof-screenshot.html",
+     "visibility": "public",
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -7487,7 +7681,7 @@
       },
       {
        "t": "2026-12-18",
-       "v": 25
+       "v": 24
       }
      ]
     },
@@ -7558,209 +7752,6 @@
     }
    ],
    "embedCaption": "case study"
-  },
-  {
-   "id": "mittens-chat-threads",
-   "label": "CHAT THREADS",
-   "status": "idle",
-   "why": "Chat as topic threads instead of one long scroll; answered threads go grey on their own.",
-   "statusLine": "built · more events into threads",
-   "caption": "Chat as topic threads instead of one long scroll; answered threads go grey on their own.",
-   "stage": "active",
-   "embed": "pages/mittens-chat-threads.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "score",
-     "label": "improve-loop score",
-     "points": [
-      {
-       "t": "2026-11-19",
-       "v": 80
-      },
-      {
-       "t": "2026-11-20",
-       "v": 80
-      },
-      {
-       "t": "2026-11-21",
-       "v": 78
-      },
-      {
-       "t": "2026-11-22",
-       "v": 77
-      },
-      {
-       "t": "2026-11-23",
-       "v": 75
-      },
-      {
-       "t": "2026-11-24",
-       "v": 73
-      },
-      {
-       "t": "2026-11-25",
-       "v": 73
-      },
-      {
-       "t": "2026-11-26",
-       "v": 71
-      },
-      {
-       "t": "2026-11-27",
-       "v": 81
-      },
-      {
-       "t": "2026-11-28",
-       "v": 79
-      },
-      {
-       "t": "2026-11-29",
-       "v": 77
-      },
-      {
-       "t": "2026-11-30",
-       "v": 75
-      },
-      {
-       "t": "2026-12-01",
-       "v": 43
-      },
-      {
-       "t": "2026-12-02",
-       "v": 43
-      },
-      {
-       "t": "2026-12-03",
-       "v": 43
-      },
-      {
-       "t": "2026-12-04",
-       "v": 61
-      },
-      {
-       "t": "2026-12-05",
-       "v": 61
-      },
-      {
-       "t": "2026-12-06",
-       "v": 61
-      },
-      {
-       "t": "2026-12-07",
-       "v": 61
-      },
-      {
-       "t": "2026-12-08",
-       "v": 59
-      },
-      {
-       "t": "2026-12-09",
-       "v": 57
-      },
-      {
-       "t": "2026-12-10",
-       "v": 56
-      },
-      {
-       "t": "2026-12-11",
-       "v": 54
-      },
-      {
-       "t": "2026-12-12",
-       "v": 52
-      },
-      {
-       "t": "2026-12-13",
-       "v": 50
-      },
-      {
-       "t": "2026-12-14",
-       "v": 48
-      },
-      {
-       "t": "2026-12-15",
-       "v": 46
-      },
-      {
-       "t": "2026-12-16",
-       "v": 45
-      },
-      {
-       "t": "2026-12-17",
-       "v": 43
-      },
-      {
-       "t": "2026-12-18",
-       "v": 43
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     }
-    ],
-    "stage": {
-     "at": 5,
-     "round": 1
-    }
-   },
-   "links": [
-    "mittens-app",
-    "thread-architecture"
-   ],
-   "parent": "mittens-digital",
-   "parked": false,
-   "children": [
-    {
-     "id": "feature-me-agent-all-filter",
-     "label": "CHAT THREAD FILTER",
-     "status": "idle",
-     "why": "I want to filter my chat threads to show only me, only the agents, or everyone, and also by planned, done or cared about.",
-     "statusLine": "plan written · awaits approval",
-     "caption": "I want to filter my chat threads to show only me, only the agents, or everyone, and also by planned, done or cared about.",
-     "stage": "plan",
-     "planned": true,
-     "embed": "pages/feature-me-agent-all-filter.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-card-yes-skip-buttons",
-     "label": "CARD YES SKIP BUTTONS",
-     "status": "idle",
-     "why": "Yes-or-no cards in chat now have Yes and Skip buttons, so I can answer without opening the thread.",
-     "statusLine": "built · phone check pending",
-     "caption": "Yes-or-no cards in chat now have Yes and Skip buttons, so I can answer without opening the thread.",
-     "stage": "active",
-     "embed": "pages/feature-card-yes-skip-buttons.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "feature-send-proof-screenshot",
-     "label": "SCREENSHOT AS PROOF",
-     "status": "idle",
-     "why": "When an agent finishes an action, it proves it with a screenshot instead of reading the result back to me. That turns a long check into an instant one.",
-     "statusLine": "built · review pending",
-     "caption": "When an agent finishes an action, it proves it with a screenshot instead of reading the result back to me.",
-     "stage": "active",
-     "embed": "pages/feature-send-proof-screenshot.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
   },
   {
    "id": "wake-report",
@@ -7887,7 +7878,7 @@
      "points": [
       {
        "t": "2026-12-18",
-       "v": 18
+       "v": 22
       }
      ]
     },
@@ -7920,7 +7911,7 @@
      "points": [
       {
        "t": "2026-12-18",
-       "v": 18
+       "v": 22
       }
      ]
     },
@@ -8037,7 +8028,7 @@
      "points": [
       {
        "t": "2026-12-18",
-       "v": 1
+       "v": 0
       }
      ]
     },
@@ -9146,7 +9137,7 @@
       },
       {
        "t": "2026-12-18",
-       "v": 10
+       "v": 9
       }
      ]
     },
@@ -9205,7 +9196,7 @@
        "points": [
         {
          "t": "2026-12-18",
-         "v": 2
+         "v": 28
         }
        ]
       },
@@ -9268,10 +9259,6 @@
        ]
       },
       "tries": [
-       {
-        "d": "2026-11-18",
-        "v": "helped"
-       },
        {
         "d": "2026-11-19",
         "v": "no effect"
@@ -9397,10 +9384,6 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
-       "v": 25
-      },
-      {
        "t": "2026-12-05",
        "v": 23
       },
@@ -9453,27 +9436,31 @@
        "v": 14
       },
       {
-       "t": "2026-12-17",
+       "t": "2026-12-18",
        "v": 14
       },
       {
-       "t": "2026-12-17",
+       "t": "2026-12-18",
        "v": 14
       },
       {
-       "t": "2026-12-17",
+       "t": "2026-12-18",
        "v": 14
       },
       {
-       "t": "2026-12-17",
+       "t": "2026-12-18",
        "v": 14
       },
       {
-       "t": "2026-12-17",
+       "t": "2026-12-18",
        "v": 14
       },
       {
-       "t": "2026-12-17",
+       "t": "2026-12-18",
+       "v": 14
+      },
+      {
+       "t": "2026-12-18",
        "v": 14
       }
      ]
@@ -9540,27 +9527,31 @@
       "v": "no effect"
      },
      {
-      "d": "2026-12-17",
+      "d": "2026-12-18",
       "v": "no effect"
      },
      {
-      "d": "2026-12-17",
+      "d": "2026-12-18",
       "v": "no effect"
      },
      {
-      "d": "2026-12-17",
+      "d": "2026-12-18",
       "v": "no effect"
      },
      {
-      "d": "2026-12-17",
+      "d": "2026-12-18",
       "v": "no effect"
      },
      {
-      "d": "2026-12-17",
+      "d": "2026-12-18",
       "v": "no effect"
      },
      {
-      "d": "2026-12-17",
+      "d": "2026-12-18",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-18",
       "v": "no effect"
      }
     ],
@@ -9618,7 +9609,7 @@
      "points": [
       {
        "t": "2026-12-18",
-       "v": 2
+       "v": 28
       }
      ]
     },
@@ -9866,10 +9857,6 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-04",
-       "v": 0
-      },
-      {
        "t": "2026-12-05",
        "v": 0
       },
@@ -9922,36 +9909,36 @@
        "v": 0
       },
       {
-       "t": "2026-12-17",
+       "t": "2026-12-18",
        "v": 0
       },
       {
-       "t": "2026-12-17",
+       "t": "2026-12-18",
        "v": 0
       },
       {
-       "t": "2026-12-17",
+       "t": "2026-12-18",
        "v": 0
       },
       {
-       "t": "2026-12-17",
+       "t": "2026-12-18",
        "v": 0
       },
       {
-       "t": "2026-12-17",
+       "t": "2026-12-18",
        "v": 0
       },
       {
-       "t": "2026-12-17",
+       "t": "2026-12-18",
+       "v": 0
+      },
+      {
+       "t": "2026-12-18",
        "v": 0
       }
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-21",
-      "v": "helped"
-     },
      {
       "d": "2026-11-21",
       "v": "helped"
@@ -10245,27 +10232,31 @@
       "v": "no effect"
      },
      {
-      "d": "2026-12-17",
+      "d": "2026-12-18",
       "v": "no effect"
      },
      {
-      "d": "2026-12-17",
+      "d": "2026-12-18",
       "v": "no effect"
      },
      {
-      "d": "2026-12-17",
+      "d": "2026-12-18",
       "v": "no effect"
      },
      {
-      "d": "2026-12-17",
+      "d": "2026-12-18",
       "v": "no effect"
      },
      {
-      "d": "2026-12-17",
+      "d": "2026-12-18",
       "v": "no effect"
      },
      {
-      "d": "2026-12-17",
+      "d": "2026-12-18",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-18",
       "v": "no effect"
      }
     ],
@@ -10314,7 +10305,7 @@
        "points": [
         {
          "t": "2026-12-18",
-         "v": 18
+         "v": 22
         }
        ]
       },
@@ -10415,6 +10406,24 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "grand-threads",
+   "label": "GRAND THREADS",
+   "status": "idle",
+   "why": "Each dot on my map is now a chat thread. The map gives every task its context, and each task's progress flows back onto its dot so the public map can pick it up.",
+   "statusLine": "built · chat threads tied to dots",
+   "caption": "Each dot on my map is now a chat thread.",
+   "stage": "active",
+   "embed": "pages/grand-threads.html",
+   "visibility": "public",
+   "links": [
+    "work-in-threads"
+   ],
+   "parent": "brain-context-flow",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "map-upkeep",
    "label": "MAP UPKEEP",
    "status": "idle",
@@ -10428,24 +10437,6 @@
     "context-graph",
     "howto-map-organizing",
     "northstar"
-   ],
-   "parent": "brain-context-flow",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "grand-threads",
-   "label": "GRAND THREADS",
-   "status": "idle",
-   "why": "Each dot on my map is now a chat thread. The map gives every task its context, and each task's progress flows back onto its dot so the public map can pick it up.",
-   "statusLine": "built · chat threads tied to dots",
-   "caption": "Each dot on my map is now a chat thread.",
-   "stage": "active",
-   "embed": "pages/grand-threads.html",
-   "visibility": "public",
-   "links": [
-    "work-in-threads"
    ],
    "parent": "brain-context-flow",
    "parked": false,
@@ -10674,7 +10665,7 @@
      "points": [
       {
        "t": "2026-12-18",
-       "v": 36
+       "v": 39
       }
      ]
     },
