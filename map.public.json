@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-18T11:12:30.901Z",
+ "generatedAt": "2026-12-18T20:09:07.379Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -1945,18 +1945,6 @@
     },
     "tries": [
      {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
-     {
       "d": "2026-11-19",
       "v": "unmeasured"
      },
@@ -2016,10 +2004,6 @@
     },
     "tries": [
      {
-      "d": "2026-11-18",
-      "v": "helped"
-     },
-     {
       "d": "2026-11-20",
       "v": "unmeasured"
      },
@@ -2069,6 +2053,766 @@
      "visibility": "public",
      "links": [
       "northstar"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "mittens-digital",
+   "label": "APP & DEVICES",
+   "status": "idle",
+   "why": "The digital half of Mittens: the assistant on the phone and Mac, the agents that act, and Talk -- the voice I think out loud to.",
+   "statusLine": "active",
+   "caption": "The digital half of Mittens:",
+   "stage": "active",
+   "embed": "pages/mittens-digital.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "score",
+     "label": "improve-loop score",
+     "points": [
+      {
+       "t": "2026-11-19",
+       "v": 69
+      },
+      {
+       "t": "2026-11-20",
+       "v": 69
+      },
+      {
+       "t": "2026-11-21",
+       "v": 69
+      },
+      {
+       "t": "2026-11-22",
+       "v": 68
+      },
+      {
+       "t": "2026-11-23",
+       "v": 65
+      },
+      {
+       "t": "2026-11-24",
+       "v": 63
+      },
+      {
+       "t": "2026-11-25",
+       "v": 63
+      },
+      {
+       "t": "2026-11-26",
+       "v": 61
+      },
+      {
+       "t": "2026-11-27",
+       "v": 67
+      },
+      {
+       "t": "2026-11-28",
+       "v": 66
+      },
+      {
+       "t": "2026-11-29",
+       "v": 64
+      },
+      {
+       "t": "2026-11-30",
+       "v": 65
+      },
+      {
+       "t": "2026-12-01",
+       "v": 65
+      },
+      {
+       "t": "2026-12-02",
+       "v": 67
+      },
+      {
+       "t": "2026-12-03",
+       "v": 65
+      },
+      {
+       "t": "2026-12-04",
+       "v": 61
+      },
+      {
+       "t": "2026-12-05",
+       "v": 60
+      },
+      {
+       "t": "2026-12-06",
+       "v": 60
+      },
+      {
+       "t": "2026-12-07",
+       "v": 60
+      },
+      {
+       "t": "2026-12-08",
+       "v": 60
+      },
+      {
+       "t": "2026-12-09",
+       "v": 59
+      },
+      {
+       "t": "2026-12-10",
+       "v": 57
+      },
+      {
+       "t": "2026-12-11",
+       "v": 56
+      },
+      {
+       "t": "2026-12-12",
+       "v": 54
+      },
+      {
+       "t": "2026-12-13",
+       "v": 49
+      },
+      {
+       "t": "2026-12-14",
+       "v": 47
+      },
+      {
+       "t": "2026-12-15",
+       "v": 45
+      },
+      {
+       "t": "2026-12-16",
+       "v": 44
+      },
+      {
+       "t": "2026-12-17",
+       "v": 42
+      },
+      {
+       "t": "2026-12-18",
+       "v": 41
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-18",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-19",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-28",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-30",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     }
+    ],
+    "stage": {
+     "at": 4,
+     "round": 1
+    }
+   },
+   "codeRepos": [
+    {
+     "vis": "public",
+     "name": "mittens-open",
+     "url": "https://github.com/SusannaShu/mittens-open"
+    },
+    {
+     "vis": "private"
+    }
+   ],
+   "parent": "mittens",
+   "parked": false,
+   "children": [
+    {
+     "id": "mittens-workstation",
+     "label": "MITTENS WORKSTATION",
+     "status": "done",
+     "why": "A narrow Mittens column beside the map on the desktop: today, chat, workers and the action tree at a glance.",
+     "statusLine": "done",
+     "caption": "A narrow Mittens column beside the map on the desktop:",
+     "stage": "done",
+     "embed": "pages/mittens-workstation.html",
+     "visibility": "public",
+     "links": [
+      "mittens-desktop",
+      "action-tree"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "mittens-ask-guard",
+     "label": "EVERY ASK BECOMES A TASK",
+     "status": "idle",
+     "why": "Every question or idea I say should turn into a task with work already started, without me having to remind anyone. A guard checks each thing I said once the turn ends and files anything that was missed.",
+     "statusLine": "restored · live",
+     "caption": "Every question or idea I say should turn into a task with work already started, without me having to remind anyone.",
+     "stage": "active",
+     "embed": "pages/mittens-ask-guard.html",
+     "visibility": "public",
+     "links": [
+      "mittens-self-improve",
+      "mittens-chat-threads"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "portfolio",
+   "label": "PORTFOLIO",
+   "status": "idle",
+   "why": "Where the work shows itself.",
+   "statusLine": "live · updated this week",
+   "caption": "Where the work shows itself.",
+   "embed": "pages/portfolio.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "score",
+     "label": "improve-loop score",
+     "points": [
+      {
+       "t": "2026-11-19",
+       "v": 37
+      },
+      {
+       "t": "2026-11-20",
+       "v": 36
+      },
+      {
+       "t": "2026-11-21",
+       "v": 37
+      },
+      {
+       "t": "2026-11-22",
+       "v": 37
+      },
+      {
+       "t": "2026-11-23",
+       "v": 37
+      },
+      {
+       "t": "2026-11-24",
+       "v": 37
+      },
+      {
+       "t": "2026-11-25",
+       "v": 38
+      },
+      {
+       "t": "2026-11-26",
+       "v": 40
+      },
+      {
+       "t": "2026-11-27",
+       "v": 41
+      },
+      {
+       "t": "2026-11-28",
+       "v": 40
+      },
+      {
+       "t": "2026-11-29",
+       "v": 39
+      },
+      {
+       "t": "2026-11-30",
+       "v": 40
+      },
+      {
+       "t": "2026-12-01",
+       "v": 43
+      },
+      {
+       "t": "2026-12-02",
+       "v": 45
+      },
+      {
+       "t": "2026-12-03",
+       "v": 45
+      },
+      {
+       "t": "2026-12-04",
+       "v": 45
+      },
+      {
+       "t": "2026-12-05",
+       "v": 42
+      },
+      {
+       "t": "2026-12-06",
+       "v": 35
+      },
+      {
+       "t": "2026-12-07",
+       "v": 34
+      },
+      {
+       "t": "2026-12-08",
+       "v": 34
+      },
+      {
+       "t": "2026-12-09",
+       "v": 34
+      },
+      {
+       "t": "2026-12-10",
+       "v": 30
+      },
+      {
+       "t": "2026-12-11",
+       "v": 27
+      },
+      {
+       "t": "2026-12-12",
+       "v": 25
+      },
+      {
+       "t": "2026-12-13",
+       "v": 24
+      },
+      {
+       "t": "2026-12-14",
+       "v": 22
+      },
+      {
+       "t": "2026-12-15",
+       "v": 20
+      },
+      {
+       "t": "2026-12-16",
+       "v": 18
+      },
+      {
+       "t": "2026-12-17",
+       "v": 16
+      },
+      {
+       "t": "2026-12-18",
+       "v": 15
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-20",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-21",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-26",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-26",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-26",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-26",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-27",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-07",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-07",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-07",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-07",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-07",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-07",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-07",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-07",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-07",
+      "v": "unmeasured"
+     }
+    ],
+    "stage": {
+     "at": 0,
+     "round": 2
+    }
+   },
+   "codeRepos": [
+    {
+     "vis": "private"
+    }
+   ],
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "mittens-daily",
+   "label": "DAY & CALENDAR",
+   "status": "idle",
+   "why": "Mittens as the direct interface: talk to it out loud, it keeps the calendar and acts only on a yes.",
+   "statusLine": "active",
+   "caption": "Mittens as the direct interface:",
+   "stage": "active",
+   "embed": "pages/mittens-daily.html",
+   "visibility": "public",
+   "links": [
+    "mittens"
+   ],
+   "parent": "mittens",
+   "parked": false,
+   "children": [
+    {
+     "id": "meeting-notes",
+     "label": "MEETING NOTES",
+     "status": "idle",
+     "why": "\"Start recording\" on the glasses: the phone on the table hears the room, and the note lands on the right dot.",
+     "statusLine": "built · in use",
+     "caption": "\"Start recording\" on the glasses:",
+     "stage": "done",
+     "embed": "pages/meeting-notes.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "lab-partnerships",
+   "label": "LAB PARTNERSHIPS",
+   "status": "idle",
+   "why": "A university textiles lab whose knitting machines could make the soft robot's body instead of making it by hand.",
+   "statusLine": "exploring",
+   "caption": "A university textiles lab whose knitting machines could make the soft robot's body instead of making it by hand.",
+   "embed": "pages/lab-partnerships.html",
+   "visibility": "public",
+   "links": [
+    "robot-skin"
+   ],
+   "parent": "soft-robot",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "man-rules",
+   "label": "RULES",
+   "status": "idle",
+   "why": "How every agent starts, where things go on the map, which models.",
+   "caption": "How every agent starts, where things go on the map, which models.",
+   "stage": "active",
+   "embed": "pages/man-rules.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-12-18",
+       "v": 171
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-21",
+      "v": "helped"
+     }
+    ],
+    "stage": null
+   },
+   "parent": "man-g-agents",
+   "parked": false,
+   "children": [
+    {
+     "id": "rules-audit",
+     "label": "RULES AUDIT",
+     "status": "idle",
+     "why": "I kept adding rules and the assistant took every one at face value, even when two of them disagreed. I had it find the conflicts and repeats, I picked which to keep, and now it checks for duplicates before saving a new rule.",
+     "statusLine": "done · rules merged and trimmed",
+     "caption": "I kept adding rules and the assistant took every one at face value, even when two of them disagreed.",
+     "stage": "done",
+     "embed": "pages/rules-audit.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-start-here",
+     "label": "START HERE",
+     "status": "idle",
+     "why": "The first page every agent reads: the map for context, the manual for how, then the repo.",
+     "caption": "The first page every agent reads:",
+     "stage": "active",
+     "embed": "pages/howto-start-here.html",
+     "visibility": "public",
+     "links": [
+      "devhub",
+      "context-graph"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-map-organizing",
+     "label": "WHERE THINGS GO",
+     "status": "idle",
+     "why": "The sorting rules: what she says lands on the right dot.",
+     "caption": "The sorting rules:",
+     "stage": "active",
+     "embed": "pages/howto-map-organizing.html",
+     "visibility": "public",
+     "links": [
+      "northstar",
+      "context-graph"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-models",
+     "label": "MODELS",
+     "status": "idle",
+     "why": "Which model does what: the strongest for anything she talks to, smaller ones for background routines.",
+     "caption": "Which model does what:",
+     "stage": "active",
+     "embed": "pages/howto-models.html",
+     "visibility": "public",
+     "links": [
+      "devhub",
+      "ns-talk"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-proactive",
+     "label": "PROACTIVE HOW-TO",
+     "status": "idle",
+     "why": "How Mittens decides when to speak first.",
+     "caption": "How Mittens decides when to speak first.",
+     "stage": "active",
+     "embed": "pages/howto-proactive.html",
+     "visibility": "public",
+     "links": [
+      "mittens-daily",
+      "map-upkeep",
+      "context-graph",
+      "ns-talk",
+      "mittens",
+      "mittens-digital",
+      "wearables"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-action-tree",
+     "label": "ACTION TREE",
+     "status": "idle",
+     "why": "There is one source of truth for what is still open: a ranked list that my agent reads from and reports from.",
+     "statusLine": "live",
+     "caption": "There is one source of truth for what is still open:",
+     "stage": "active",
+     "embed": "pages/howto-action-tree.html",
+     "visibility": "public",
+     "links": [
+      "action-tree",
+      "mittens",
+      "ns-talk",
+      "northstar",
+      "mittens-architecture",
+      "mittens-digital"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "remind-me-cards-after-lost",
+     "label": "REMIND-ME CARDS",
+     "status": "done",
+     "why": "When a quick request gets lost, my agent now turns it into a reminder card so it doesn't slip again.",
+     "statusLine": "done · filed as a rule",
+     "caption": "When a quick request gets lost, my agent now turns it into a reminder card so it doesn't slip again.",
+     "stage": "done",
+     "embed": "pages/remind-me-cards-after-lost.html",
+     "visibility": "public",
+     "links": [
+      "triggers",
+      "man-rules"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "man-browsers",
+   "label": "BROWSERS + MCP",
+   "status": "idle",
+   "why": "Which browser lane for which task, and the tool servers agents use.",
+   "statusLine": "manual written",
+   "caption": "Which browser lane for which task, and the tool servers agents use.",
+   "stage": "active",
+   "embed": "pages/man-browsers.html",
+   "visibility": "public",
+   "parent": "man-g-machines",
+   "parked": false,
+   "children": [
+    {
+     "id": "howto-browsers",
+     "label": "BROWSER LANES",
+     "status": "idle",
+     "why": "One browser profile per task, one at a time, closed after use.",
+     "caption": "One browser profile per task, one at a time, closed after use.",
+     "stage": "active",
+     "embed": "pages/howto-browsers.html",
+     "visibility": "public",
+     "links": [
+      "devhub",
+      "marketing"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-mcp",
+     "label": "MCP SERVERS",
+     "status": "idle",
+     "why": "Every tool server agents can call.",
+     "caption": "Every tool server agents can call.",
+     "stage": "active",
+     "embed": "pages/howto-mcp.html",
+     "visibility": "public",
+     "links": [
+      "devhub"
      ],
      "embedCaption": "what it is · how it works · where it sits"
     }
@@ -2221,18 +2965,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-21",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-21",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-22",
-      "v": "no effect"
-     },
      {
       "d": "2026-11-22",
       "v": "unmeasured"
@@ -2540,6 +3272,18 @@
      {
       "d": "2026-12-17",
       "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-18",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-18",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-18",
+      "v": "unmeasured"
      }
     ],
     "stage": {
@@ -2565,836 +3309,6 @@
    "parked": false,
    "children": [],
    "embedCaption": "case study"
-  },
-  {
-   "id": "mittens-digital",
-   "label": "APP & DEVICES",
-   "status": "idle",
-   "why": "The digital half of Mittens: the assistant on the phone and Mac, the agents that act, and Talk -- the voice I think out loud to.",
-   "statusLine": "active",
-   "caption": "The digital half of Mittens:",
-   "stage": "active",
-   "embed": "pages/mittens-digital.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "score",
-     "label": "improve-loop score",
-     "points": [
-      {
-       "t": "2026-11-19",
-       "v": 69
-      },
-      {
-       "t": "2026-11-20",
-       "v": 69
-      },
-      {
-       "t": "2026-11-21",
-       "v": 69
-      },
-      {
-       "t": "2026-11-22",
-       "v": 68
-      },
-      {
-       "t": "2026-11-23",
-       "v": 65
-      },
-      {
-       "t": "2026-11-24",
-       "v": 63
-      },
-      {
-       "t": "2026-11-25",
-       "v": 63
-      },
-      {
-       "t": "2026-11-26",
-       "v": 61
-      },
-      {
-       "t": "2026-11-27",
-       "v": 67
-      },
-      {
-       "t": "2026-11-28",
-       "v": 66
-      },
-      {
-       "t": "2026-11-29",
-       "v": 64
-      },
-      {
-       "t": "2026-11-30",
-       "v": 65
-      },
-      {
-       "t": "2026-12-01",
-       "v": 65
-      },
-      {
-       "t": "2026-12-02",
-       "v": 67
-      },
-      {
-       "t": "2026-12-03",
-       "v": 65
-      },
-      {
-       "t": "2026-12-04",
-       "v": 61
-      },
-      {
-       "t": "2026-12-05",
-       "v": 60
-      },
-      {
-       "t": "2026-12-06",
-       "v": 60
-      },
-      {
-       "t": "2026-12-07",
-       "v": 60
-      },
-      {
-       "t": "2026-12-08",
-       "v": 60
-      },
-      {
-       "t": "2026-12-09",
-       "v": 59
-      },
-      {
-       "t": "2026-12-10",
-       "v": 57
-      },
-      {
-       "t": "2026-12-11",
-       "v": 56
-      },
-      {
-       "t": "2026-12-12",
-       "v": 54
-      },
-      {
-       "t": "2026-12-13",
-       "v": 49
-      },
-      {
-       "t": "2026-12-14",
-       "v": 47
-      },
-      {
-       "t": "2026-12-15",
-       "v": 45
-      },
-      {
-       "t": "2026-12-16",
-       "v": 44
-      },
-      {
-       "t": "2026-12-17",
-       "v": 42
-      },
-      {
-       "t": "2026-12-18",
-       "v": 41
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-28",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-30",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     }
-    ],
-    "stage": {
-     "at": 4,
-     "round": 1
-    }
-   },
-   "codeRepos": [
-    {
-     "vis": "public",
-     "name": "mittens-open",
-     "url": "https://github.com/SusannaShu/mittens-open"
-    },
-    {
-     "vis": "private"
-    }
-   ],
-   "parent": "mittens",
-   "parked": false,
-   "children": [
-    {
-     "id": "mittens-workstation",
-     "label": "MITTENS WORKSTATION",
-     "status": "done",
-     "why": "A narrow Mittens column beside the map on the desktop: today, chat, workers and the action tree at a glance.",
-     "statusLine": "done",
-     "caption": "A narrow Mittens column beside the map on the desktop:",
-     "stage": "done",
-     "embed": "pages/mittens-workstation.html",
-     "visibility": "public",
-     "links": [
-      "mittens-desktop",
-      "action-tree"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "mittens-ask-guard",
-     "label": "EVERY ASK BECOMES A TASK",
-     "status": "idle",
-     "why": "Every question or idea I say should turn into a task with work already started, without me having to remind anyone. A guard checks each thing I said once the turn ends and files anything that was missed.",
-     "statusLine": "restored · live",
-     "caption": "Every question or idea I say should turn into a task with work already started, without me having to remind anyone.",
-     "stage": "active",
-     "embed": "pages/mittens-ask-guard.html",
-     "visibility": "public",
-     "links": [
-      "mittens-self-improve",
-      "mittens-chat-threads"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "portfolio",
-   "label": "PORTFOLIO",
-   "status": "idle",
-   "why": "Where the work shows itself.",
-   "statusLine": "live · updated this week",
-   "caption": "Where the work shows itself.",
-   "embed": "pages/portfolio.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-11-18",
-       "v": 2
-      },
-      {
-       "t": "2026-11-26",
-       "v": 8.24
-      },
-      {
-       "t": "2026-11-26",
-       "v": 10
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-20",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-21",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-26",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-26",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-26",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-26",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-27",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-05",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-05",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-07",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-07",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-07",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-07",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-07",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-07",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-07",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-07",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-07",
-      "v": "unmeasured"
-     }
-    ],
-    "stage": {
-     "at": 0,
-     "round": 2
-    }
-   },
-   "codeRepos": [
-    {
-     "vis": "private"
-    }
-   ],
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "mittens-daily",
-   "label": "DAY & CALENDAR",
-   "status": "idle",
-   "why": "Mittens as the direct interface: talk to it out loud, it keeps the calendar and acts only on a yes.",
-   "statusLine": "active",
-   "caption": "Mittens as the direct interface:",
-   "stage": "active",
-   "embed": "pages/mittens-daily.html",
-   "visibility": "public",
-   "links": [
-    "mittens"
-   ],
-   "parent": "mittens",
-   "parked": false,
-   "children": [
-    {
-     "id": "meeting-notes",
-     "label": "MEETING NOTES",
-     "status": "idle",
-     "why": "\"Start recording\" on the glasses: the phone on the table hears the room, and the note lands on the right dot.",
-     "statusLine": "built · in use",
-     "caption": "\"Start recording\" on the glasses:",
-     "stage": "done",
-     "embed": "pages/meeting-notes.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "housekeeping",
-   "label": "HOUSEKEEPING",
-   "status": "idle",
-   "why": "Every agent leaves the machine as it found it; every folder that grows has a retention rule and is swept nightly to the Trash.",
-   "statusLine": "nightly cleanup running",
-   "caption": "Every agent leaves the machine as it found it; every folder that grows has a retention rule and is swept nightly to the Trash.",
-   "stage": "active",
-   "embed": "pages/housekeeping.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "score",
-     "label": "improve-loop score",
-     "points": [
-      {
-       "t": "2026-11-19",
-       "v": 51
-      },
-      {
-       "t": "2026-11-20",
-       "v": 51
-      },
-      {
-       "t": "2026-11-21",
-       "v": 53
-      },
-      {
-       "t": "2026-11-22",
-       "v": 53
-      },
-      {
-       "t": "2026-11-23",
-       "v": 55
-      },
-      {
-       "t": "2026-11-24",
-       "v": 52
-      },
-      {
-       "t": "2026-11-25",
-       "v": 49
-      },
-      {
-       "t": "2026-11-26",
-       "v": 50
-      },
-      {
-       "t": "2026-11-27",
-       "v": 51
-      },
-      {
-       "t": "2026-11-28",
-       "v": 49
-      },
-      {
-       "t": "2026-11-29",
-       "v": 62
-      },
-      {
-       "t": "2026-11-30",
-       "v": 60
-      },
-      {
-       "t": "2026-12-01",
-       "v": 59
-      },
-      {
-       "t": "2026-12-02",
-       "v": 56
-      },
-      {
-       "t": "2026-12-03",
-       "v": 56
-      },
-      {
-       "t": "2026-12-04",
-       "v": 56
-      },
-      {
-       "t": "2026-12-05",
-       "v": 40
-      },
-      {
-       "t": "2026-12-06",
-       "v": 39
-      },
-      {
-       "t": "2026-12-07",
-       "v": 37
-      },
-      {
-       "t": "2026-12-08",
-       "v": 35
-      },
-      {
-       "t": "2026-12-09",
-       "v": 33
-      },
-      {
-       "t": "2026-12-10",
-       "v": 31
-      },
-      {
-       "t": "2026-12-11",
-       "v": 29
-      },
-      {
-       "t": "2026-12-12",
-       "v": 28
-      },
-      {
-       "t": "2026-12-13",
-       "v": 26
-      },
-      {
-       "t": "2026-12-14",
-       "v": 24
-      },
-      {
-       "t": "2026-12-15",
-       "v": 22
-      },
-      {
-       "t": "2026-12-16",
-       "v": 21
-      },
-      {
-       "t": "2026-12-17",
-       "v": 21
-      },
-      {
-       "t": "2026-12-18",
-       "v": 21
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-21",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-02",
-      "v": "unmeasured"
-     }
-    ],
-    "stage": {
-     "at": 2,
-     "round": 1
-    }
-   },
-   "links": [
-    "howto-cleanup",
-    "context-graph"
-   ],
-   "parent": "devhub",
-   "parked": false,
-   "children": [
-    {
-     "id": "disk",
-     "label": "DISK CLEANUP",
-     "status": "idle",
-     "why": "I wanted to know what takes up space on the agents' computer and get it back. The agents measure every folder, clear old models and caches, and ask me before removing anything big.",
-     "statusLine": "cleared · more waits on my yes",
-     "caption": "I wanted to know what takes up space on the agents' computer and get it back.",
-     "stage": "active",
-     "embed": "pages/disk.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "lab-partnerships",
-   "label": "LAB PARTNERSHIPS",
-   "status": "idle",
-   "why": "A university textiles lab whose knitting machines could make the soft robot's body instead of making it by hand.",
-   "statusLine": "exploring",
-   "caption": "A university textiles lab whose knitting machines could make the soft robot's body instead of making it by hand.",
-   "embed": "pages/lab-partnerships.html",
-   "visibility": "public",
-   "links": [
-    "robot-skin"
-   ],
-   "parent": "soft-robot",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "man-rules",
-   "label": "RULES",
-   "status": "idle",
-   "why": "How every agent starts, where things go on the map, which models.",
-   "caption": "How every agent starts, where things go on the map, which models.",
-   "stage": "active",
-   "embed": "pages/man-rules.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-12-18",
-       "v": 171
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-21",
-      "v": "helped"
-     }
-    ],
-    "stage": null
-   },
-   "parent": "man-g-agents",
-   "parked": false,
-   "children": [
-    {
-     "id": "rules-audit",
-     "label": "RULES AUDIT",
-     "status": "idle",
-     "why": "I kept adding rules and the assistant took every one at face value, even when two of them disagreed. I had it find the conflicts and repeats, I picked which to keep, and now it checks for duplicates before saving a new rule.",
-     "statusLine": "done · rules merged and trimmed",
-     "caption": "I kept adding rules and the assistant took every one at face value, even when two of them disagreed.",
-     "stage": "done",
-     "embed": "pages/rules-audit.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-start-here",
-     "label": "START HERE",
-     "status": "idle",
-     "why": "The first page every agent reads: the map for context, the manual for how, then the repo.",
-     "caption": "The first page every agent reads:",
-     "stage": "active",
-     "embed": "pages/howto-start-here.html",
-     "visibility": "public",
-     "links": [
-      "devhub",
-      "context-graph"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-map-organizing",
-     "label": "WHERE THINGS GO",
-     "status": "idle",
-     "why": "The sorting rules: what she says lands on the right dot.",
-     "caption": "The sorting rules:",
-     "stage": "active",
-     "embed": "pages/howto-map-organizing.html",
-     "visibility": "public",
-     "links": [
-      "northstar",
-      "context-graph"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-models",
-     "label": "MODELS",
-     "status": "idle",
-     "why": "Which model does what: the strongest for anything she talks to, smaller ones for background routines.",
-     "caption": "Which model does what:",
-     "stage": "active",
-     "embed": "pages/howto-models.html",
-     "visibility": "public",
-     "links": [
-      "devhub",
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-proactive",
-     "label": "PROACTIVE HOW-TO",
-     "status": "idle",
-     "why": "How Mittens decides when to speak first.",
-     "caption": "How Mittens decides when to speak first.",
-     "stage": "active",
-     "embed": "pages/howto-proactive.html",
-     "visibility": "public",
-     "links": [
-      "mittens-daily",
-      "map-upkeep",
-      "context-graph",
-      "ns-talk",
-      "mittens",
-      "mittens-digital",
-      "wearables"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-action-tree",
-     "label": "ACTION TREE",
-     "status": "idle",
-     "why": "There is one source of truth for what is still open: a ranked list that my agent reads from and reports from.",
-     "statusLine": "live",
-     "caption": "There is one source of truth for what is still open:",
-     "stage": "active",
-     "embed": "pages/howto-action-tree.html",
-     "visibility": "public",
-     "links": [
-      "action-tree",
-      "mittens",
-      "ns-talk",
-      "northstar",
-      "mittens-architecture",
-      "mittens-digital"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "remind-me-cards-after-lost",
-     "label": "REMIND-ME CARDS",
-     "status": "done",
-     "why": "When a quick request gets lost, my agent now turns it into a reminder card so it doesn't slip again.",
-     "statusLine": "done · filed as a rule",
-     "caption": "When a quick request gets lost, my agent now turns it into a reminder card so it doesn't slip again.",
-     "stage": "done",
-     "embed": "pages/remind-me-cards-after-lost.html",
-     "visibility": "public",
-     "links": [
-      "triggers",
-      "man-rules"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "man-browsers",
-   "label": "BROWSERS + MCP",
-   "status": "idle",
-   "why": "Which browser lane for which task, and the tool servers agents use.",
-   "statusLine": "manual written",
-   "caption": "Which browser lane for which task, and the tool servers agents use.",
-   "stage": "active",
-   "embed": "pages/man-browsers.html",
-   "visibility": "public",
-   "parent": "man-g-machines",
-   "parked": false,
-   "children": [
-    {
-     "id": "howto-browsers",
-     "label": "BROWSER LANES",
-     "status": "idle",
-     "why": "One browser profile per task, one at a time, closed after use.",
-     "caption": "One browser profile per task, one at a time, closed after use.",
-     "stage": "active",
-     "embed": "pages/howto-browsers.html",
-     "visibility": "public",
-     "links": [
-      "devhub",
-      "marketing"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-mcp",
-     "label": "MCP SERVERS",
-     "status": "idle",
-     "why": "Every tool server agents can call.",
-     "caption": "Every tool server agents can call.",
-     "stage": "active",
-     "embed": "pages/howto-mcp.html",
-     "visibility": "public",
-     "links": [
-      "devhub"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
   },
   {
    "id": "man-devices",
@@ -3763,6 +3677,180 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "housekeeping",
+   "label": "HOUSEKEEPING",
+   "status": "idle",
+   "why": "Every agent leaves the machine as it found it; every folder that grows has a retention rule and is swept nightly to the Trash.",
+   "statusLine": "nightly cleanup running",
+   "caption": "Every agent leaves the machine as it found it; every folder that grows has a retention rule and is swept nightly to the Trash.",
+   "stage": "active",
+   "embed": "pages/housekeeping.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "score",
+     "label": "improve-loop score",
+     "points": [
+      {
+       "t": "2026-11-19",
+       "v": 51
+      },
+      {
+       "t": "2026-11-20",
+       "v": 51
+      },
+      {
+       "t": "2026-11-21",
+       "v": 53
+      },
+      {
+       "t": "2026-11-22",
+       "v": 53
+      },
+      {
+       "t": "2026-11-23",
+       "v": 55
+      },
+      {
+       "t": "2026-11-24",
+       "v": 52
+      },
+      {
+       "t": "2026-11-25",
+       "v": 49
+      },
+      {
+       "t": "2026-11-26",
+       "v": 50
+      },
+      {
+       "t": "2026-11-27",
+       "v": 51
+      },
+      {
+       "t": "2026-11-28",
+       "v": 49
+      },
+      {
+       "t": "2026-11-29",
+       "v": 62
+      },
+      {
+       "t": "2026-11-30",
+       "v": 60
+      },
+      {
+       "t": "2026-12-01",
+       "v": 59
+      },
+      {
+       "t": "2026-12-02",
+       "v": 56
+      },
+      {
+       "t": "2026-12-03",
+       "v": 56
+      },
+      {
+       "t": "2026-12-04",
+       "v": 56
+      },
+      {
+       "t": "2026-12-05",
+       "v": 40
+      },
+      {
+       "t": "2026-12-06",
+       "v": 39
+      },
+      {
+       "t": "2026-12-07",
+       "v": 37
+      },
+      {
+       "t": "2026-12-08",
+       "v": 35
+      },
+      {
+       "t": "2026-12-09",
+       "v": 33
+      },
+      {
+       "t": "2026-12-10",
+       "v": 31
+      },
+      {
+       "t": "2026-12-11",
+       "v": 29
+      },
+      {
+       "t": "2026-12-12",
+       "v": 28
+      },
+      {
+       "t": "2026-12-13",
+       "v": 26
+      },
+      {
+       "t": "2026-12-14",
+       "v": 24
+      },
+      {
+       "t": "2026-12-15",
+       "v": 22
+      },
+      {
+       "t": "2026-12-16",
+       "v": 21
+      },
+      {
+       "t": "2026-12-17",
+       "v": 21
+      },
+      {
+       "t": "2026-12-18",
+       "v": 21
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-21",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-02",
+      "v": "unmeasured"
+     }
+    ],
+    "stage": {
+     "at": 2,
+     "round": 1
+    }
+   },
+   "links": [
+    "howto-cleanup",
+    "context-graph"
+   ],
+   "parent": "devhub",
+   "parked": false,
+   "children": [
+    {
+     "id": "disk",
+     "label": "DISK CLEANUP",
+     "status": "idle",
+     "why": "I wanted to know what takes up space on the agents' computer and get it back. The agents measure every folder, clear old models and caches, and ask me before removing anything big.",
+     "statusLine": "cleared · more waits on my yes",
+     "caption": "I wanted to know what takes up space on the agents' computer and get it back.",
+     "stage": "active",
+     "embed": "pages/disk.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "research-watch",
    "label": "RESEARCH WATCH",
    "status": "idle",
@@ -3855,187 +3943,6 @@
    "parent": "mittens-hw",
    "parked": false,
    "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "aurora",
-   "label": "AURORA",
-   "status": "idle",
-   "why": "A voice layer so an agent stops sounding like AI: a small open model rewrites the agent's draft in my own voice, one voice per context.",
-   "statusLine": "plan ready · in review",
-   "caption": "A voice layer so an agent stops sounding like AI:",
-   "stage": "active",
-   "embed": "pages/aurora.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "score",
-     "label": "improve-loop score",
-     "points": [
-      {
-       "t": "2026-11-19",
-       "v": 55
-      },
-      {
-       "t": "2026-11-20",
-       "v": 53
-      },
-      {
-       "t": "2026-11-21",
-       "v": 51
-      },
-      {
-       "t": "2026-11-22",
-       "v": 49
-      },
-      {
-       "t": "2026-11-23",
-       "v": 48
-      },
-      {
-       "t": "2026-11-24",
-       "v": 46
-      },
-      {
-       "t": "2026-11-25",
-       "v": 64
-      },
-      {
-       "t": "2026-11-26",
-       "v": 62
-      },
-      {
-       "t": "2026-11-27",
-       "v": 60
-      },
-      {
-       "t": "2026-11-28",
-       "v": 59
-      },
-      {
-       "t": "2026-11-29",
-       "v": 57
-      },
-      {
-       "t": "2026-11-30",
-       "v": 26
-      },
-      {
-       "t": "2026-12-01",
-       "v": 26
-      },
-      {
-       "t": "2026-12-02",
-       "v": 26
-      },
-      {
-       "t": "2026-12-03",
-       "v": 26
-      },
-      {
-       "t": "2026-12-04",
-       "v": 46
-      },
-      {
-       "t": "2026-12-05",
-       "v": 46
-      },
-      {
-       "t": "2026-12-06",
-       "v": 46
-      },
-      {
-       "t": "2026-12-07",
-       "v": 46
-      },
-      {
-       "t": "2026-12-08",
-       "v": 44
-      },
-      {
-       "t": "2026-12-09",
-       "v": 42
-      },
-      {
-       "t": "2026-12-10",
-       "v": 41
-      },
-      {
-       "t": "2026-12-11",
-       "v": 39
-      },
-      {
-       "t": "2026-12-12",
-       "v": 37
-      },
-      {
-       "t": "2026-12-13",
-       "v": 35
-      },
-      {
-       "t": "2026-12-14",
-       "v": 33
-      },
-      {
-       "t": "2026-12-15",
-       "v": 31
-      },
-      {
-       "t": "2026-12-16",
-       "v": 30
-      },
-      {
-       "t": "2026-12-17",
-       "v": 28
-      },
-      {
-       "t": "2026-12-18",
-       "v": 27
-      }
-     ]
-    },
-    "tries": [],
-    "stage": {
-     "at": 3,
-     "round": 2
-    }
-   },
-   "links": [
-    "ns-talk",
-    "omi",
-    "gospel"
-   ],
-   "parent": "ns-talk",
-   "parked": false,
-   "children": [
-    {
-     "id": "aurora-market",
-     "label": "WHO ELSE DOES THIS",
-     "status": "done",
-     "why": "About twenty products learn to write like you, each keeping the voice inside its own app. The gap: separate voices per context, callable by any agent, passing a blind test.",
-     "statusLine": "research done",
-     "caption": "About twenty products learn to write like you, each keeping the voice inside its own app.",
-     "stage": "done",
-     "embed": "pages/aurora-market.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "nudge-review",
-     "label": "NUDGE REVIEW",
-     "status": "idle",
-     "why": "Every night my agents read back where I had to nudge, correct or repeat myself, group those moments by root cause, and fix them on their own. In the morning I only see the decisions that are really mine.",
-     "statusLine": "live · every night",
-     "caption": "Every night my agents read back where I had to nudge, correct or repeat myself, group those moments by root cause, and fix them on their own.",
-     "stage": "active",
-     "embed": "pages/nudge-review.html",
-     "visibility": "public",
-     "links": [
-      "mittens-self-improve"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -4307,6 +4214,187 @@
    "parent": "watch-picks",
    "parked": false,
    "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "aurora",
+   "label": "AURORA",
+   "status": "idle",
+   "why": "A voice layer so an agent stops sounding like AI: a small open model rewrites the agent's draft in my own voice, one voice per context.",
+   "statusLine": "plan ready · in review",
+   "caption": "A voice layer so an agent stops sounding like AI:",
+   "stage": "active",
+   "embed": "pages/aurora.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "score",
+     "label": "improve-loop score",
+     "points": [
+      {
+       "t": "2026-11-19",
+       "v": 55
+      },
+      {
+       "t": "2026-11-20",
+       "v": 53
+      },
+      {
+       "t": "2026-11-21",
+       "v": 51
+      },
+      {
+       "t": "2026-11-22",
+       "v": 49
+      },
+      {
+       "t": "2026-11-23",
+       "v": 48
+      },
+      {
+       "t": "2026-11-24",
+       "v": 46
+      },
+      {
+       "t": "2026-11-25",
+       "v": 64
+      },
+      {
+       "t": "2026-11-26",
+       "v": 62
+      },
+      {
+       "t": "2026-11-27",
+       "v": 60
+      },
+      {
+       "t": "2026-11-28",
+       "v": 59
+      },
+      {
+       "t": "2026-11-29",
+       "v": 57
+      },
+      {
+       "t": "2026-11-30",
+       "v": 26
+      },
+      {
+       "t": "2026-12-01",
+       "v": 26
+      },
+      {
+       "t": "2026-12-02",
+       "v": 26
+      },
+      {
+       "t": "2026-12-03",
+       "v": 26
+      },
+      {
+       "t": "2026-12-04",
+       "v": 46
+      },
+      {
+       "t": "2026-12-05",
+       "v": 46
+      },
+      {
+       "t": "2026-12-06",
+       "v": 46
+      },
+      {
+       "t": "2026-12-07",
+       "v": 46
+      },
+      {
+       "t": "2026-12-08",
+       "v": 44
+      },
+      {
+       "t": "2026-12-09",
+       "v": 42
+      },
+      {
+       "t": "2026-12-10",
+       "v": 41
+      },
+      {
+       "t": "2026-12-11",
+       "v": 39
+      },
+      {
+       "t": "2026-12-12",
+       "v": 37
+      },
+      {
+       "t": "2026-12-13",
+       "v": 35
+      },
+      {
+       "t": "2026-12-14",
+       "v": 33
+      },
+      {
+       "t": "2026-12-15",
+       "v": 31
+      },
+      {
+       "t": "2026-12-16",
+       "v": 30
+      },
+      {
+       "t": "2026-12-17",
+       "v": 28
+      },
+      {
+       "t": "2026-12-18",
+       "v": 27
+      }
+     ]
+    },
+    "tries": [],
+    "stage": {
+     "at": 3,
+     "round": 2
+    }
+   },
+   "links": [
+    "ns-talk",
+    "omi",
+    "gospel"
+   ],
+   "parent": "ns-talk",
+   "parked": false,
+   "children": [
+    {
+     "id": "aurora-market",
+     "label": "WHO ELSE DOES THIS",
+     "status": "done",
+     "why": "About twenty products learn to write like you, each keeping the voice inside its own app. The gap: separate voices per context, callable by any agent, passing a blind test.",
+     "statusLine": "research done",
+     "caption": "About twenty products learn to write like you, each keeping the voice inside its own app.",
+     "stage": "done",
+     "embed": "pages/aurora-market.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "nudge-review",
+     "label": "NUDGE REVIEW",
+     "status": "idle",
+     "why": "Every night my agents read back where I had to nudge, correct or repeat myself, group those moments by root cause, and fix them on their own. In the morning I only see the decisions that are really mine.",
+     "statusLine": "live · every night",
+     "caption": "Every night my agents read back where I had to nudge, correct or repeat myself, group those moments by root cause, and fix them on their own.",
+     "stage": "active",
+     "embed": "pages/nudge-review.html",
+     "visibility": "public",
+     "links": [
+      "mittens-self-improve"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -4732,10 +4820,6 @@
        "kind": "values",
        "label": "measured result",
        "points": [
-        {
-         "t": "2026-11-18",
-         "v": 0
-        },
         {
          "t": "2026-11-19",
          "v": 25
@@ -5952,18 +6036,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-18",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-18",
       "v": "helped"
@@ -8327,6 +8399,57 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "nothing-ran-didn-t-hear",
+   "label": "LOST SPEECH FIX",
+   "status": "idle",
+   "why": "The phone was cutting off voice conversations when they reopened, and my words were lost. I fixed it so recovered speech is kept.",
+   "statusLine": "fixed",
+   "caption": "The phone was cutting off voice conversations when they reopened, and my words were lost.",
+   "stage": "done",
+   "embed": "pages/nothing-ran-didn-t-hear.html",
+   "visibility": "public",
+   "links": [
+    "ns-talk"
+   ],
+   "parent": "talk-phone-calls",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "man-g-agents",
+   "label": "HOW AGENTS WORK",
+   "status": "idle",
+   "why": "The rules my agents follow and the manual for talking with them.",
+   "statusLine": "noted this week",
+   "caption": "The rules my agents follow and the manual for talking with them.",
+   "stage": "active",
+   "embed": "pages/man-g-agents.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "score",
+     "label": "improve-loop score",
+     "points": [
+      {
+       "t": "2026-12-17",
+       "v": 28
+      },
+      {
+       "t": "2026-12-18",
+       "v": 28
+      }
+     ]
+    },
+    "tries": [],
+    "stage": null
+   },
+   "parent": "manual-map",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "brain-context-flow",
    "label": "HOW CONTEXT FLOWS",
    "status": "idle",
@@ -8488,57 +8611,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "nothing-ran-didn-t-hear",
-   "label": "LOST SPEECH FIX",
-   "status": "idle",
-   "why": "The phone was cutting off voice conversations when they reopened, and my words were lost. I fixed it so recovered speech is kept.",
-   "statusLine": "fixed",
-   "caption": "The phone was cutting off voice conversations when they reopened, and my words were lost.",
-   "stage": "done",
-   "embed": "pages/nothing-ran-didn-t-hear.html",
-   "visibility": "public",
-   "links": [
-    "ns-talk"
-   ],
-   "parent": "talk-phone-calls",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "man-g-agents",
-   "label": "HOW AGENTS WORK",
-   "status": "idle",
-   "why": "The rules my agents follow and the manual for talking with them.",
-   "statusLine": "noted this week",
-   "caption": "The rules my agents follow and the manual for talking with them.",
-   "stage": "active",
-   "embed": "pages/man-g-agents.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "score",
-     "label": "improve-loop score",
-     "points": [
-      {
-       "t": "2026-12-17",
-       "v": 28
-      },
-      {
-       "t": "2026-12-18",
-       "v": 28
-      }
-     ]
-    },
-    "tries": [],
-    "stage": null
-   },
-   "parent": "manual-map",
-   "parked": false,
-   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -8985,6 +9057,334 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "architect",
+   "label": "ARCHITECT LOOP",
+   "status": "idle",
+   "why": "An agent loop that looks at how my apps and devices fit together and proposes cleaner designs.",
+   "statusLine": "plan written",
+   "caption": "An agent loop that looks at how my apps and devices fit together and proposes cleaner designs.",
+   "stage": "plan",
+   "planned": true,
+   "embed": "pages/architect.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-12-18",
+       "v": 34
+      }
+     ]
+    },
+    "tries": [],
+    "stage": null
+   },
+   "parent": "mittens-self-improve",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "sheyou-recreations",
+   "label": "CREDITED RECREATIONS",
+   "status": "idle",
+   "why": "I want people to remake a designer's work, with everyone in the chain credited and paid. Much of the record keeping already exists, and the rest is planned.",
+   "statusLine": "plan ready · not built",
+   "caption": "I want people to remake a designer's work, with everyone in the chain credited and paid.",
+   "stage": "plan",
+   "planned": true,
+   "embed": "pages/sheyou-recreations.html",
+   "visibility": "public",
+   "links": [
+    "sheyou",
+    "designers"
+   ],
+   "parent": "sheyou",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "feature-lock-screen",
+   "label": "CALENDAR FIRST SCREEN",
+   "status": "idle",
+   "why": "The first thing I see on my phone, locked or unlocked, should be my own calendar, plus a route when there is one. It replaces the default widgets.",
+   "statusLine": "plan · nothing yet",
+   "caption": "The first thing I see on my phone, locked or unlocked, should be my own calendar, plus a route when there is one.",
+   "stage": "plan",
+   "planned": true,
+   "embed": "pages/feature-lock-screen.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-12-18",
+       "v": 28
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-27",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-28",
+      "v": "helped"
+     }
+    ],
+    "stage": null
+   },
+   "parent": "ux-maxer",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "owner-decides",
+   "label": "THE OWNER DECIDES",
+   "status": "idle",
+   "why": "Each project's owner agent should make decisions from context, data and the goal instead of asking me. It should only bother me when it truly cannot act.",
+   "statusLine": "built · being tuned",
+   "caption": "Each project's owner agent should make decisions from context, data and the goal instead of asking me.",
+   "stage": "active",
+   "embed": "pages/owner-decides.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-12-05",
+       "v": 23
+      },
+      {
+       "t": "2026-12-06",
+       "v": 23
+      },
+      {
+       "t": "2026-12-07",
+       "v": 23
+      },
+      {
+       "t": "2026-12-08",
+       "v": 23
+      },
+      {
+       "t": "2026-12-09",
+       "v": 22
+      },
+      {
+       "t": "2026-12-10",
+       "v": 22
+      },
+      {
+       "t": "2026-12-11",
+       "v": 22
+      },
+      {
+       "t": "2026-12-12",
+       "v": 23
+      },
+      {
+       "t": "2026-12-13",
+       "v": 14
+      },
+      {
+       "t": "2026-12-14",
+       "v": 14
+      },
+      {
+       "t": "2026-12-15",
+       "v": 14
+      },
+      {
+       "t": "2026-12-16",
+       "v": 14
+      },
+      {
+       "t": "2026-12-17",
+       "v": 14
+      },
+      {
+       "t": "2026-12-18",
+       "v": 14
+      },
+      {
+       "t": "2026-12-18",
+       "v": 14
+      },
+      {
+       "t": "2026-12-18",
+       "v": 14
+      },
+      {
+       "t": "2026-12-18",
+       "v": 14
+      },
+      {
+       "t": "2026-12-18",
+       "v": 14
+      },
+      {
+       "t": "2026-12-18",
+       "v": 14
+      },
+      {
+       "t": "2026-12-18",
+       "v": 14
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-22",
+      "v": "helped"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-05",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-07",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-08",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-09",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-10",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-11",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-12",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-13",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-14",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-15",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-16",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-17",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-18",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-18",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-18",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-18",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-18",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-18",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-18",
+      "v": "no effect"
+     }
+    ],
+    "stage": null
+   },
+   "links": [
+    "need-her-once",
+    "mittens-self-improve"
+   ],
+   "parent": "need-her-once",
+   "parked": false,
+   "children": [
+    {
+     "id": "rg-her-words-reach-goal",
+     "label": "MY WORDS REACH DOTS",
+     "status": "idle",
+     "why": "Everything I say about a project should land on the right dot of the map within a day. A rule became a measurable goal that the system checks by itself.",
+     "statusLine": "nearly met · a few lines waiting",
+     "caption": "Everything I say about a project should land on the right dot of the map within a day.",
+     "stage": "active",
+     "embed": "pages/rg-her-words-reach-goal.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "rg-no-dot-parked-on-her",
+     "label": "NOTHING WAITS ON ME",
+     "status": "idle",
+     "why": "No piece of work should stall while waiting for my taste call. The agents decide by a clear standard and keep moving.",
+     "statusLine": "nearly met · one dot waiting",
+     "caption": "No piece of work should stall while waiting for my taste call.",
+     "stage": "active",
+     "embed": "pages/rg-no-dot-parked-on-her.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "ux-teaching",
+   "label": "TEACHING UX",
+   "status": "dormant",
+   "why": "What I see and hear in teaching mode should keep me engaged and help lessons stick. Success means I learn as much as possible.",
+   "statusLine": "plan · nothing yet",
+   "caption": "What I see and hear in teaching mode should keep me engaged and help lessons stick.",
+   "stage": "plan",
+   "planned": true,
+   "embed": "pages/ux-teaching.html",
+   "visibility": "public",
+   "parent": "ux-maxer",
+   "parked": true,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "ui-experience",
    "label": "UI EXPERIENCE",
    "status": "idle",
@@ -9296,334 +9696,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "architect",
-   "label": "ARCHITECT LOOP",
-   "status": "idle",
-   "why": "An agent loop that looks at how my apps and devices fit together and proposes cleaner designs.",
-   "statusLine": "plan written",
-   "caption": "An agent loop that looks at how my apps and devices fit together and proposes cleaner designs.",
-   "stage": "plan",
-   "planned": true,
-   "embed": "pages/architect.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-12-18",
-       "v": 34
-      }
-     ]
-    },
-    "tries": [],
-    "stage": null
-   },
-   "parent": "mittens-self-improve",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "sheyou-recreations",
-   "label": "CREDITED RECREATIONS",
-   "status": "idle",
-   "why": "I want people to remake a designer's work, with everyone in the chain credited and paid. Much of the record keeping already exists, and the rest is planned.",
-   "statusLine": "plan ready · not built",
-   "caption": "I want people to remake a designer's work, with everyone in the chain credited and paid.",
-   "stage": "plan",
-   "planned": true,
-   "embed": "pages/sheyou-recreations.html",
-   "visibility": "public",
-   "links": [
-    "sheyou",
-    "designers"
-   ],
-   "parent": "sheyou",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "owner-decides",
-   "label": "THE OWNER DECIDES",
-   "status": "idle",
-   "why": "Each project's owner agent should make decisions from context, data and the goal instead of asking me. It should only bother me when it truly cannot act.",
-   "statusLine": "built · being tuned",
-   "caption": "Each project's owner agent should make decisions from context, data and the goal instead of asking me.",
-   "stage": "active",
-   "embed": "pages/owner-decides.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-12-05",
-       "v": 23
-      },
-      {
-       "t": "2026-12-06",
-       "v": 23
-      },
-      {
-       "t": "2026-12-07",
-       "v": 23
-      },
-      {
-       "t": "2026-12-08",
-       "v": 23
-      },
-      {
-       "t": "2026-12-09",
-       "v": 22
-      },
-      {
-       "t": "2026-12-10",
-       "v": 22
-      },
-      {
-       "t": "2026-12-11",
-       "v": 22
-      },
-      {
-       "t": "2026-12-12",
-       "v": 23
-      },
-      {
-       "t": "2026-12-13",
-       "v": 14
-      },
-      {
-       "t": "2026-12-14",
-       "v": 14
-      },
-      {
-       "t": "2026-12-15",
-       "v": 14
-      },
-      {
-       "t": "2026-12-16",
-       "v": 14
-      },
-      {
-       "t": "2026-12-17",
-       "v": 14
-      },
-      {
-       "t": "2026-12-18",
-       "v": 14
-      },
-      {
-       "t": "2026-12-18",
-       "v": 14
-      },
-      {
-       "t": "2026-12-18",
-       "v": 14
-      },
-      {
-       "t": "2026-12-18",
-       "v": 14
-      },
-      {
-       "t": "2026-12-18",
-       "v": 14
-      },
-      {
-       "t": "2026-12-18",
-       "v": 14
-      },
-      {
-       "t": "2026-12-18",
-       "v": 14
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-22",
-      "v": "helped"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-05",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-07",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-08",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-09",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-10",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-11",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-12",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-13",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-14",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-15",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-16",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-17",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-18",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-18",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-18",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-18",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-18",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-18",
-      "v": "no effect"
-     },
-     {
-      "d": "2026-12-18",
-      "v": "no effect"
-     }
-    ],
-    "stage": null
-   },
-   "links": [
-    "need-her-once",
-    "mittens-self-improve"
-   ],
-   "parent": "need-her-once",
-   "parked": false,
-   "children": [
-    {
-     "id": "rg-her-words-reach-goal",
-     "label": "MY WORDS REACH DOTS",
-     "status": "idle",
-     "why": "Everything I say about a project should land on the right dot of the map within a day. A rule became a measurable goal that the system checks by itself.",
-     "statusLine": "nearly met · a few lines waiting",
-     "caption": "Everything I say about a project should land on the right dot of the map within a day.",
-     "stage": "active",
-     "embed": "pages/rg-her-words-reach-goal.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "rg-no-dot-parked-on-her",
-     "label": "NOTHING WAITS ON ME",
-     "status": "idle",
-     "why": "No piece of work should stall while waiting for my taste call. The agents decide by a clear standard and keep moving.",
-     "statusLine": "nearly met · one dot waiting",
-     "caption": "No piece of work should stall while waiting for my taste call.",
-     "stage": "active",
-     "embed": "pages/rg-no-dot-parked-on-her.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "feature-lock-screen",
-   "label": "CALENDAR FIRST SCREEN",
-   "status": "idle",
-   "why": "The first thing I see on my phone, locked or unlocked, should be my own calendar, plus a route when there is one. It replaces the default widgets.",
-   "statusLine": "plan · nothing yet",
-   "caption": "The first thing I see on my phone, locked or unlocked, should be my own calendar, plus a route when there is one.",
-   "stage": "plan",
-   "planned": true,
-   "embed": "pages/feature-lock-screen.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-12-18",
-       "v": 28
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-27",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-28",
-      "v": "helped"
-     }
-    ],
-    "stage": null
-   },
-   "parent": "ux-maxer",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "ux-teaching",
-   "label": "TEACHING UX",
-   "status": "dormant",
-   "why": "What I see and hear in teaching mode should keep me engaged and help lessons stick. Success means I learn as much as possible.",
-   "statusLine": "plan · nothing yet",
-   "caption": "What I see and hear in teaching mode should keep me engaged and help lessons stick.",
-   "stage": "plan",
-   "planned": true,
-   "embed": "pages/ux-teaching.html",
-   "visibility": "public",
-   "parent": "ux-maxer",
-   "parked": true,
-   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -10557,7 +10629,7 @@
       },
       {
        "t": "2026-12-18",
-       "v": 34
+       "v": 33
       }
      ]
     },

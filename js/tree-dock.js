@@ -271,6 +271,11 @@
             render(true);
             return;
         }
+        const no = e.target.closest("[data-needopen]");
+        if (no) {
+            window.open("/item.html?id=" + encodeURIComponent(no.dataset.needopen), "northstar");
+            return;
+        }
         const tr = e.target.closest("[data-trow]");
         if (tr) {
             const k = tr.dataset.trow;
@@ -337,7 +342,7 @@
         };
         const need = v2.need.map(i => {
             const full = i.text || i.title || "";
-            return row("n:" + i.id, "need", S(full), i.addedAt || i.at, `<p class="tr-full">${e2(full)}</p>${i.sub && !/^T\d{3,}\b/.test(i.sub) ? `<p>${e2(i.sub)}</p>` : ""}${i.rank && i.rank.why && !/^no date$/i.test(i.rank.why) ? `<p><span class="tr-k">why you</span> ${e2(i.rank.why)}</p>` : ""}${go(i.dot)}`);
+            return `<div class="tr-row"><button type="button" class="tr-h" data-needopen="${e2(i.item || i.id)}" title="${e2(full + (i.rank && i.rank.why && !/^no date$/i.test(i.rank.why) ? " -- why you: " + i.rank.why : ""))}"><span class="nt-d need"></span><span class="tr-t">${e2(S(full))}</span><span class="tr-a">${e2(age(i.addedAt || i.at))}</span></button></div>`;
         });
         const T = v2.threads.filter(t => t.state !== "needs-you"), working = [], waiting = [], planned = [];
         for (const t of T) {
@@ -505,7 +510,7 @@
         });
     } else mountDock();
     render(true);
-    if (window.nsPulse) nsPulse(PAGE ? [ "map" ] : [], () => render(false), {
+    if (window.nsPulse) nsPulse(PAGE ? [ "map", "inbox", "cards" ] : [ "inbox", "cards" ], () => render(false), {
         minGapMs: 3e4
     }); else setInterval(() => render(false), PAGE ? 3e4 : 1e4);
     addEventListener("ns:map", () => render(false));

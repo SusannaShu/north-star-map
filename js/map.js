@@ -110,6 +110,8 @@ const PUBLIC = true, _qsPublic = QS.get("public") === "1", EMBED = QS.get("embed
 
 const MINI = QS.get("mini") === "1";
 
+const SUB = MINI && QS.get("sub") === "1", SUB_OWNER = SUB ? QS.get("owner") : null;
+
 const WALL = QS.get("wall") === "1";
 
 const BARE = QS.get("bare") === "1";
@@ -414,6 +416,10 @@ function resolveOpen(id) {
     }
     if (e.type === "hub") {
         ROOT = null;
+        return;
+    }
+    if (SUB && canRoot(id)) {
+        ROOT = id;
         return;
     }
     if (MINI) {
@@ -1881,7 +1887,7 @@ function placeLabels(forced, home) {
         if (STILL && t >= 4) t = 99; else if (t === 4 && z < 1.3 && isMobile() && !ROOT) t = 99; else if (t === 5 && z < 1.6) t = 99;
         if (forced && forced.has(n.id)) t = forced.get(n.id);
         return [ t, n ];
-    }).filter(([t]) => t < 99).sort((a, b) => a[0] - b[0] || b[1].r - a[1].r);
+    }).filter(([t, n]) => t < 99 && !bareHides(n)).sort((a, b) => a[0] - b[0] || b[1].r - a[1].r);
     const placed = [], out = new Map;
     const area = (a, b) => Math.max(0, Math.min(a.r, b.r) - Math.max(a.l, b.l)) * Math.max(0, Math.min(a.b, b.b) - Math.max(a.t, b.t));
     for (const [t, n] of want) {
@@ -2192,7 +2198,11 @@ function fitCam() {
         const m = n.r + 9;
         grow(n.hx - m, n.hx + m, n.hy - m, n.hy + m);
     });
-    for (const R of placeLabels(null, true).values()) grow(R.l, R.r, R.t, R.b);
+    for (const [n, R] of placeLabels(null, true)) if (!bareHides(n)) grow(R.l, R.r, R.t, R.b);
+    if (STILL && STILL_LAB) for (const [n, R] of STILL_LAB) if (!bareHides(n)) {
+        const dx = n.hx - n.x, dy = n.hy - n.y;
+        grow(R.l + dx, R.r + dx, R.t + dy, R.b + dy);
+    }
     nodes.forEach(n => {
         if (!isOverlay(n)) return;
         const w = Math.max(n.r, txtOf(n).length * 3.1);
@@ -2243,6 +2253,8 @@ function fitCam() {
 }
 
 const STILL = new URLSearchParams(location.search).get("still") === "1";
+
+let STILL_LAB = null;
 
 const LOCKTOP = (() => {
     const v = parseFloat(new URLSearchParams(location.search).get("locktop"));
@@ -2436,10 +2448,14 @@ function doneGlyph(n) {
     ctx.restore();
 }
 
+function bareHides(n) {
+    return BARE && n.type !== "hub" && !(FULL.e[n.id] && FULL.e[n.id].det && FULL.e[n.id].det.visibility === "public");
+}
+
 function labelText(n, color) {
     const L = n.lab;
     if (!L) return;
-    if (BARE && n.type !== "hub" && !(FULL.e[n.id] && FULL.e[n.id].det && FULL.e[n.id].det.visibility === "public")) return;
+    if (bareHides(n)) return;
     ctx.font = fontOf(n);
     ctx.textAlign = L.al;
     ctx.textBaseline = "top";
@@ -2846,6 +2862,7 @@ function draw() {
         forced.set(focus.id, -2);
     }
     const L = placeLabels(forced, false);
+    if (STILL) STILL_LAB = L;
     nodes.forEach(n => {
         if (isOverlay(n)) return;
         const R = L.get(n);
@@ -2878,10 +2895,28 @@ function draw() {
     });
 }
 
-const OWNERS_ON = () => !!window.nsOwners && !PUBLIC && !BARE && !MINI && !STILL && !WALL;
+const OWNERS_ON = () => !!window.nsOwners && !PUBLIC && !BARE && (!MINI || SUB) && !STILL && !WALL;
+
+if (SUB_OWNER) addEventListener("load", () => window.nsOwners && window.nsOwners.pin(SUB_OWNER));
 
 function openOwnerPage(folder, name) {
     const id = "osg-ow-" + String(folder).toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    if (MINI) {
+        for (let w = window.parent, i = 0; w && w !== window && i < 3; w = w.parent, i++) {
+            try {
+                if (w.nsOpenOwner) return w.nsOpenOwner(folder, name);
+            } catch {
+                break;
+            }
+            if (w === w.parent) break;
+        }
+        try {
+            window.parent.location.href = "/dot-type.html?dot=" + encodeURIComponent(id) + (window.parent !== window ? "&embed=1" : "");
+        } catch {
+            window.open("/dot-type.html?dot=" + encodeURIComponent(id), "_blank", "noopener");
+        }
+        return;
+    }
     const el = document.getElementById("docPane");
     if (!el) return;
     const src = "/dot-type.html?dot=" + encodeURIComponent(id) + "&embed=1", fr = el.querySelector("iframe");
@@ -2999,8 +3034,32 @@ const STATE_WORD = {
 
 let PILLS = [];
 
+let LEG_W = null, LEG_AT = 0;
+
+function legendWorld() {
+    if (performance.now() - LEG_AT < 250) return LEG_W;
+    LEG_AT = performance.now();
+    LEG_W = null;
+    const lg = document.querySelector(".legend");
+    if (!lg || MINI || STILL || saver || getComputedStyle(lg).display === "none") return null;
+    const r = lg.getBoundingClientRect(), cv = canvas.getBoundingClientRect();
+    if (!r.width || !r.height) return null;
+    const a = toWorld(r.left - cv.left - 6, r.top - cv.top - 6), b = toWorld(r.right - cv.left + 6, r.bottom - cv.top + 6);
+    return LEG_W = {
+        l: a.x,
+        t: a.y,
+        r: b.x,
+        b: b.y
+    };
+}
+
 function boxClear(B, count) {
     let hits = 0;
+    const LG = legendWorld();
+    if (LG && B.r > LG.l && B.l < LG.r && B.b > LG.t && B.t < LG.b) {
+        if (!count) return false;
+        hits += 3;
+    }
     for (const q of nodes) {
         if (isOverlay(q) || vaOf(q) < .3) continue;
         if (B.r > q.x - q.r && B.l < q.x + q.r && B.b > q.y - q.r && B.t < q.y + q.r) {
@@ -3038,7 +3097,8 @@ function statePill(n, word, kind, a, k) {
             r: l + w + 2,
             t: t - 2,
             b: t + h + 2
-        };
+        }, LG = legendWorld();
+        if (LG && B.r > LG.l && B.l < LG.r && B.b > LG.t && B.t < LG.b) return false;
         for (const q of nodes) {
             if (isOverlay(q) || vaOf(q) < .3) continue;
             if (q !== n && B.r > q.x - q.r && B.l < q.x + q.r && B.b > q.y - q.r && B.t < q.y + q.r) return false;
