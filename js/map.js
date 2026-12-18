@@ -2598,7 +2598,10 @@ function draw() {
         isOverlay: isOverlay,
         vaOf: vaOf,
         ring: RING(1),
-        cam: cam
+        cam: cam,
+        drawnUp: drawnUp,
+        hub: nodes.find(n => n.type === "hub"),
+        clear: boxClear
     }) : null;
     if (ownLit && !hoverNode) ownLit.forEach(id => near.add(id));
     const dimOn = !!hoverNode || searchOn || !!ownLit;
@@ -2994,6 +2997,30 @@ const STATE_WORD = {
 };
 
 let PILLS = [];
+
+function boxClear(B, count) {
+    let hits = 0;
+    for (const q of nodes) {
+        if (isOverlay(q) || vaOf(q) < .3) continue;
+        if (B.r > q.x - q.r && B.l < q.x + q.r && B.b > q.y - q.r && B.t < q.y + q.r) {
+            if (!count) return false;
+            hits++;
+        }
+        const L = q.lab;
+        if (L && q.lw) {
+            const X = q.x + L.dx, ll = L.al === "left" ? X : L.al === "right" ? X - q.lw : X - q.lw / 2, lh = fontPx(q) * 1.18;
+            if (B.r > ll && B.l < ll + q.lw && B.b > q.y + L.dy && B.t < q.y + L.dy + lh) {
+                if (!count) return false;
+                hits++;
+            }
+        }
+    }
+    for (const P of PILLS) if (B.r > P.l && B.l < P.r && B.b > P.t && B.t < P.b) {
+        if (!count) return false;
+        hits++;
+    }
+    return count ? hits : true;
+}
 
 function statePill(n, word, kind, a, k) {
     const fs = (n.type === "project" && !n.minor ? 8.6 : 7.6) / Math.min(1, Math.max(.55, cam.k)), T = String(word).toUpperCase();

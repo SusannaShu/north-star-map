@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-18T05:04:55.486Z",
+ "generatedAt": "2026-12-18T06:04:55.819Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -770,9 +770,10 @@
      "why": "Hourly, inside a safe window: publishes what is due. Nothing else.",
      "statusLine": "paused",
      "caption": "Hourly, inside a safe window:",
+     "stage": "active",
      "embed": "pages/publish.html",
      "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
+     "_parent": "marketing"
     },
     {
      "id": "weekly-rnd",
@@ -844,6 +845,21 @@
     }
    ],
    "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "publish",
+   "label": "PUBLISH",
+   "status": "idle",
+   "why": "Hourly, inside a safe window: publishes what is due. Nothing else.",
+   "statusLine": "paused",
+   "caption": "Hourly, inside a safe window:",
+   "stage": "active",
+   "embed": "pages/publish.html",
+   "visibility": "public",
+   "parent": "marketing",
+   "parked": false,
+   "children": [],
+   "_parent": "marketing"
   },
   {
    "id": "susu-map",
@@ -1199,10 +1215,6 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-11-18",
-       "v": 0
-      },
-      {
        "t": "2026-11-19",
        "v": 0
       },
@@ -1225,14 +1237,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-18",
-      "v": "hurt"
-     },
      {
       "d": "2026-11-19",
       "v": "unmeasured"
@@ -3663,10 +3667,6 @@
     },
     "tries": [
      {
-      "d": "2026-11-18",
-      "v": "unmeasured"
-     },
-     {
       "d": "2026-11-21",
       "v": "unmeasured"
      }
@@ -5525,10 +5525,6 @@
     },
     "tries": [
      {
-      "d": "2026-11-18",
-      "v": "helped"
-     },
-     {
       "d": "2026-11-19",
       "v": "unmeasured"
      },
@@ -7072,12 +7068,7 @@
       }
      ]
     },
-    "tries": [
-     {
-      "d": "2026-11-18",
-      "v": "helped"
-     }
-    ],
+    "tries": [],
     "stage": null
    },
    "links": [
@@ -8842,12 +8833,7 @@
         }
        ]
       },
-      "tries": [
-       {
-        "d": "2026-11-18",
-        "v": "helped"
-       }
-      ],
+      "tries": [],
       "stage": null
      },
      "links": [
@@ -10707,6 +10693,21 @@
     "robot-skin"
    ],
    "parent": "devhub",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "publish",
+   "label": "PUBLISH",
+   "status": "idle",
+   "why": "Hourly, inside a safe window: publishes what is due. Nothing else.",
+   "statusLine": "paused",
+   "caption": "Hourly, inside a safe window:",
+   "stage": "active",
+   "embed": "pages/publish.html",
+   "visibility": "public",
+   "parent": "marketing",
    "parked": false,
    "children": [],
    "embedCaption": "what it is · how it works · where it sits"
