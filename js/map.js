@@ -697,17 +697,23 @@ const DOT_ONE = !/[?&]dotone=0(&|$)/.test(location.search);
 
 const DOT_ONE_LOAD = DOT_ONE && !/[?&]embed=1(&|$)/.test(location.search);
 
+const typePage = (id, e) => {
+    const k = e && (e.kind || e.det && e.det.kind) || "";
+    return /^osg-ow-/.test(id) && id !== "osg-owners" || /^(about-me|who-[\w-]+|life-[\w-]+)$/.test(id) || /^(person|contact|place)$/.test(k) ? "dot-type" : "dot-one";
+};
+
 function openDotOne(id) {
     const el = document.getElementById("docPane"), e = FULL.e[id];
     if (!el || !e) return;
-    const src = "/dot-one.html?dot=" + encodeURIComponent(id) + "&embed=1", fr = el.querySelector("iframe");
+    const page = typePage(id, e);
+    const src = `/${page}.html?dot=` + encodeURIComponent(id) + "&embed=1", fr = el.querySelector("iframe");
     if (el.dataset.src !== src) {
         el.dataset.src = src;
         fr.src = macUrl(src);
     }
     el.querySelector(".doc-title").textContent = e.label || id;
     el.querySelector(".doc-cap").textContent = "goal, how it is judged, progress, what it stands on";
-    el.querySelector(".doc-full").href = macUrl("/dot-one.html?dot=" + encodeURIComponent(id));
+    el.querySelector(".doc-full").href = macUrl(`/${page}.html?dot=` + encodeURIComponent(id));
     if (panel.classList.contains("open")) setDrawer(false);
     const was = DOC;
     DOC = ROOT || id;
@@ -2586,7 +2592,16 @@ function draw() {
             if (l.t === f) near.add(l.s.id);
         });
     });
-    const dimOn = !!hoverNode || searchOn;
+    const ownLit = OWNERS_ON() ? window.nsOwners.drawUnder(ctx, {
+        nodes: nodes,
+        data: DATA,
+        isOverlay: isOverlay,
+        vaOf: vaOf,
+        ring: RING(1),
+        cam: cam
+    }) : null;
+    if (ownLit && !hoverNode) ownLit.forEach(id => near.add(id));
+    const dimOn = !!hoverNode || searchOn || !!ownLit;
     links.forEach(l => {
         const a = Math.min(vaOf(l.s), vaOf(l.t));
         if (a < .02) return;
@@ -2853,7 +2868,40 @@ function draw() {
         if (!dim && va > .5) agentCaption(n, t);
         if (!dim && va > .5) herMark(n, t);
     });
+    if (OWNERS_ON()) window.nsOwners.drawOver(ctx, {
+        cam: cam,
+        mittensPath: MITTENS_PATH
+    });
 }
+
+const OWNERS_ON = () => !!window.nsOwners && !PUBLIC && !BARE && !MINI && !STILL && !WALL;
+
+function openOwnerPage(folder, name) {
+    const id = "osg-ow-" + String(folder).toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    const el = document.getElementById("docPane");
+    if (!el) return;
+    const src = "/dot-type.html?dot=" + encodeURIComponent(id) + "&embed=1", fr = el.querySelector("iframe");
+    if (el.dataset.src !== src) {
+        el.dataset.src = src;
+        fr.src = macUrl(src);
+    }
+    el.querySelector(".doc-title").textContent = name || folder;
+    el.querySelector(".doc-cap").textContent = "its goal, the dots it covers, its conversation";
+    el.querySelector(".doc-full").href = macUrl("/dot-type.html?dot=" + encodeURIComponent(id));
+    if (panel.classList.contains("open")) setDrawer(false);
+    const was = DOC;
+    DOC = ROOT || id;
+    el.classList.add("open");
+    el.classList.add("dot-one");
+    document.body.classList.add("doc-open");
+    if (was !== DOC) {
+        setGravity();
+        userCam = 0;
+        fitAll();
+    }
+}
+
+window.nsOpenOwner = openOwnerPage;
 
 const underY = n => n.lab && n.lab.pos[0] === "b" ? n.y + n.lab.dy + fontPx(n) * 1.18 + 1 : n.y + n.r + 6;
 
@@ -3272,7 +3320,7 @@ function pointer(e) {
     };
 }
 
-let lastP = null, downP = null;
+let lastP = null, downP = null, downMark = null;
 
 const KMIN = .25, kMax = () => Math.max(2.5, fitK * 4);
 
@@ -3316,7 +3364,8 @@ canvas.addEventListener("pointerdown", e => {
     }
     moved = false;
     downP = p;
-    const n = pick(p.x, p.y);
+    downMark = OWNERS_ON() ? window.nsOwners.hit(toWorld(p.x, p.y)) : null;
+    const n = downMark ? null : pick(p.x, p.y);
     if (n) {
         dragNode = n;
     } else {
@@ -3355,9 +3404,11 @@ canvas.addEventListener("pointermove", e => {
             userCam = Date.now();
         }
     } else if (!WALL) {
-        const n = pick(p.x, p.y);
+        const mk = OWNERS_ON() ? window.nsOwners.hit(toWorld(p.x, p.y)) : null;
+        if (OWNERS_ON()) window.nsOwners.setHover(mk && mk.folder);
+        const n = mk ? null : pick(p.x, p.y);
         hoverNode = n;
-        canvas.style.cursor = n ? "pointer" : "grab";
+        canvas.style.cursor = n || mk ? "pointer" : "grab";
     }
     if (moved || !downP || far) lastP = p;
 });
@@ -3418,6 +3469,10 @@ function pointerEnd(e) {
                 toLabel: t.label
             }
         }));
+    } else if (panning && !moved && downMark) {
+        const m = downMark;
+        if (e.pointerType !== "mouse") window.nsOwners.setHover(m.folder, 4e3);
+        openOwnerPage(m.folder, m.name);
     } else if (panning && !moved) {
         setDrawer(false);
         if (LEAFMAP) closeLeaf();
@@ -3425,6 +3480,7 @@ function pointerEnd(e) {
     dragNode = null;
     panning = false;
     downP = null;
+    downMark = null;
 }
 
 canvas.addEventListener("pointerup", pointerEnd);
@@ -3432,7 +3488,10 @@ canvas.addEventListener("pointerup", pointerEnd);
 canvas.addEventListener("pointercancel", pointerEnd);
 
 canvas.addEventListener("pointerleave", e => {
-    if (e.pointerType === "mouse" && !dragNode) hoverNode = null;
+    if (e.pointerType === "mouse" && !dragNode) {
+        hoverNode = null;
+        if (window.nsOwners) window.nsOwners.setHover(null);
+    }
 });
 
 canvas.addEventListener("wheel", e => {
