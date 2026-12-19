@@ -1,7 +1,7 @@
 {
  "public": true,
  "snapshot": true,
- "generatedAt": "2026-12-19T06:18:54.173Z",
+ "generatedAt": "2026-12-19T09:15:06.475Z",
  "hub": {
   "id": "north-star",
   "label": "NORTH STAR",
@@ -559,7 +559,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 0
       }
      ]
@@ -1015,7 +1015,7 @@
        "label": "measured result",
        "points": [
         {
-         "t": "2026-12-18",
+         "t": "2026-12-19",
          "v": 0.068
         }
        ]
@@ -1597,8 +1597,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
-       "v": 45
+       "t": "2026-12-19",
+       "v": 46
       }
      ]
     },
@@ -1972,7 +1972,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 103
       }
      ]
@@ -2613,8 +2613,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
-       "v": 171
+       "t": "2026-12-19",
+       "v": 183
       }
      ]
     },
@@ -2784,6 +2784,340 @@
      "visibility": "public",
      "links": [
       "devhub"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "man-devices",
+   "label": "DEVICES",
+   "status": "idle",
+   "why": "How agents use the phones, the glasses and recording.",
+   "caption": "How agents use the phones, the glasses and recording.",
+   "stage": "active",
+   "embed": "pages/man-devices.html",
+   "visibility": "public",
+   "parent": "man-g-machines",
+   "parked": false,
+   "children": [
+    {
+     "id": "howto-devices",
+     "label": "ALL DEVICES",
+     "status": "idle",
+     "why": "Agents may use every device; how, and how to leave it as found.",
+     "caption": "Agents may use every device; how, and how to leave it as found.",
+     "stage": "active",
+     "embed": "pages/howto-devices.html",
+     "visibility": "public",
+     "links": [
+      "glasses-mittens",
+      "man-devices"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-phone-iphone",
+     "label": "IPHONE CONTROL",
+     "status": "idle",
+     "why": "How an agent sees and taps the iPhone.",
+     "caption": "How an agent sees and taps the iPhone.",
+     "stage": "active",
+     "embed": "pages/howto-phone-iphone.html",
+     "visibility": "public",
+     "links": [
+      "mittens-app"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-android",
+     "label": "PIXEL CONTROL",
+     "status": "idle",
+     "why": "The always-home Android and the apps that only live there.",
+     "caption": "The always-home Android and the apps that only live there.",
+     "stage": "active",
+     "embed": "pages/howto-android.html",
+     "visibility": "public",
+     "links": [
+      "mittens-hw"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-recording",
+     "label": "RECORDING",
+     "status": "idle",
+     "why": "How a meeting gets recorded and lands on the map.",
+     "caption": "How a meeting gets recorded and lands on the map.",
+     "stage": "active",
+     "embed": "pages/howto-recording.html",
+     "visibility": "public",
+     "links": [
+      "meeting-notes",
+      "glasses-mittens"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "man-builds",
+   "label": "BUILDS + DEPLOYS",
+   "status": "idle",
+   "why": "Shipping app builds and deploys, scheduled routines, testing without touching real accounts.",
+   "statusLine": "manual written",
+   "caption": "Shipping app builds and deploys, scheduled routines, testing without touching real accounts.",
+   "stage": "active",
+   "embed": "pages/man-builds.html",
+   "visibility": "public",
+   "parent": "man-g-ship",
+   "parked": false,
+   "children": [
+    {
+     "id": "howto-builds-ios",
+     "label": "IOS BUILDS",
+     "status": "idle",
+     "why": "Building and installing the phone apps.",
+     "caption": "Building and installing the phone apps.",
+     "stage": "active",
+     "embed": "pages/howto-builds-ios.html",
+     "visibility": "public",
+     "links": [
+      "mittens-app"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-deploys",
+     "label": "DEPLOYS",
+     "status": "idle",
+     "why": "Where each service is hosted, and who must say yes first.",
+     "caption": "Where each service is hosted, and who must say yes first.",
+     "stage": "active",
+     "embed": "pages/howto-deploys.html",
+     "visibility": "public",
+     "links": [
+      "devhub",
+      "fashion",
+      "northstar"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-routines",
+     "label": "ROUTINES HOW-TO",
+     "status": "idle",
+     "why": "How scheduled work runs and reports.",
+     "caption": "How scheduled work runs and reports.",
+     "stage": "active",
+     "embed": "pages/howto-routines.html",
+     "visibility": "public",
+     "links": [
+      "devhub",
+      "northstar",
+      "daily-sync",
+      "daily-content",
+      "watchdog",
+      "mittens-proactive",
+      "nightly-reflection",
+      "what-changed"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-testing",
+     "label": "TESTING",
+     "status": "idle",
+     "why": "Testing with stubs and scratch copies, never real accounts.",
+     "caption": "Testing with stubs and scratch copies, never real accounts.",
+     "stage": "active",
+     "embed": "pages/howto-testing.html",
+     "visibility": "public",
+     "links": [
+      "devhub",
+      "northstar",
+      "ns-talk"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "man-data",
+   "label": "SECRETS + BACKUP",
+   "status": "idle",
+   "why": "Where secrets may live, backup and restore, records, cleanup.",
+   "caption": "Where secrets may live, backup and restore, records, cleanup.",
+   "stage": "active",
+   "embed": "pages/man-data.html",
+   "visibility": "public",
+   "parent": "man-g-ship",
+   "parked": false,
+   "children": [
+    {
+     "id": "howto-secrets",
+     "label": "SECRETS",
+     "status": "idle",
+     "why": "Secrets live only in ignored env files, never in a repo or a page.",
+     "caption": "Secrets live only in ignored env files, never in a repo or a page.",
+     "stage": "active",
+     "embed": "pages/howto-secrets.html",
+     "visibility": "public",
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-restore",
+     "label": "BACKUP + RESTORE",
+     "status": "idle",
+     "why": "What is backed up nightly, and how to bring it back.",
+     "caption": "What is backed up nightly, and how to bring it back.",
+     "stage": "active",
+     "embed": "pages/howto-restore.html",
+     "visibility": "public",
+     "links": [
+      "devhub"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-records",
+     "label": "RECORDS",
+     "status": "idle",
+     "why": "Which tool owns each kind of record, so nothing is hand-edited.",
+     "caption": "Which tool owns each kind of record, so nothing is hand-edited.",
+     "stage": "active",
+     "embed": "pages/howto-records.html",
+     "visibility": "public",
+     "links": [
+      "northstar",
+      "outreach",
+      "context-graph",
+      "mittens-daily"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "howto-cleanup",
+     "label": "CLEANUP",
+     "status": "idle",
+     "why": "Every agent leaves the machine as it found it.",
+     "caption": "Every agent leaves the machine as it found it.",
+     "stage": "active",
+     "embed": "pages/howto-cleanup.html",
+     "visibility": "public",
+     "links": [
+      "devhub",
+      "housekeeping"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "context-graph",
+   "label": "CONTEXT GRAPH",
+   "status": "idle",
+   "why": "Agents get only the context the situation needs: a graph of topics and memories. Memories decay by kind -- rules a year, people three months, tools five weeks, schedules a week.",
+   "statusLine": "phase 3 built",
+   "caption": "Agents get only the context the situation needs:",
+   "stage": "active",
+   "embed": "pages/context-graph.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "values",
+     "label": "measured result",
+     "points": [
+      {
+       "t": "2026-12-19",
+       "v": 29.2
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-21",
+      "v": "unmeasured"
+     }
+    ],
+    "stage": null
+   },
+   "links": [
+    "mittens-daily",
+    "map-upkeep"
+   ],
+   "parent": "manual-map",
+   "parked": false,
+   "children": [
+    {
+     "id": "context-map",
+     "label": "CONTEXT MAP",
+     "status": "idle",
+     "why": "One page for where each kind of context lives, so an agent always knows where to fetch it.",
+     "statusLine": "built",
+     "caption": "One page for where each kind of context lives, so an agent always knows where to fetch it.",
+     "stage": "active",
+     "embed": "pages/context-map.html",
+     "visibility": "public",
+     "links": [
+      "brain-architecture",
+      "mittens-chat-threads",
+      "action-tree"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    },
+    {
+     "id": "shared-fetchable-agent-context",
+     "label": "SHARED AGENT CONTEXT",
+     "status": "done",
+     "why": "Any agent can fetch the same shared context, so swapping agents doesn't lose what they know.",
+     "statusLine": "done · filed with the project",
+     "caption": "Any agent can fetch the same shared context, so swapping agents doesn't lose what they know.",
+     "stage": "done",
+     "embed": "pages/shared-fetchable-agent-context.html",
+     "visibility": "public",
+     "links": [
+      "ns-talk"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "one-mittens-brain",
+   "label": "ONE MITTENS BRAIN",
+   "status": "idle",
+   "why": "Every place I talk to Mittens -- Talk, chat, the pendant -- answers through one session and one memory.",
+   "statusLine": "built · one shared brain",
+   "caption": "Every place I talk to Mittens -- Talk, chat, the pendant -- answers through one session and one memory.",
+   "stage": "active",
+   "embed": "pages/one-mittens-brain.html",
+   "visibility": "public",
+   "links": [
+    "ns-talk",
+    "mittens-digital"
+   ],
+   "parent": "context-graph",
+   "parked": false,
+   "children": [
+    {
+     "id": "agent-swap",
+     "label": "AGENT SWAP",
+     "status": "idle",
+     "why": "The map and my assistant's memory are the real context, so any AI agent can plug in. When one runs out or goes down, the work moves to another automatically.",
+     "statusLine": "router live · fallback tested",
+     "caption": "The map and my assistant's memory are the real context, so any AI agent can plug in.",
+     "stage": "active",
+     "embed": "pages/agent-swap.html",
+     "visibility": "public",
+     "links": [
+      "northstar"
      ],
      "embedCaption": "what it is · how it works · where it sits"
     }
@@ -3282,340 +3616,6 @@
    "embedCaption": "case study"
   },
   {
-   "id": "man-devices",
-   "label": "DEVICES",
-   "status": "idle",
-   "why": "How agents use the phones, the glasses and recording.",
-   "caption": "How agents use the phones, the glasses and recording.",
-   "stage": "active",
-   "embed": "pages/man-devices.html",
-   "visibility": "public",
-   "parent": "man-g-machines",
-   "parked": false,
-   "children": [
-    {
-     "id": "howto-devices",
-     "label": "ALL DEVICES",
-     "status": "idle",
-     "why": "Agents may use every device; how, and how to leave it as found.",
-     "caption": "Agents may use every device; how, and how to leave it as found.",
-     "stage": "active",
-     "embed": "pages/howto-devices.html",
-     "visibility": "public",
-     "links": [
-      "glasses-mittens",
-      "man-devices"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-phone-iphone",
-     "label": "IPHONE CONTROL",
-     "status": "idle",
-     "why": "How an agent sees and taps the iPhone.",
-     "caption": "How an agent sees and taps the iPhone.",
-     "stage": "active",
-     "embed": "pages/howto-phone-iphone.html",
-     "visibility": "public",
-     "links": [
-      "mittens-app"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-android",
-     "label": "PIXEL CONTROL",
-     "status": "idle",
-     "why": "The always-home Android and the apps that only live there.",
-     "caption": "The always-home Android and the apps that only live there.",
-     "stage": "active",
-     "embed": "pages/howto-android.html",
-     "visibility": "public",
-     "links": [
-      "mittens-hw"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-recording",
-     "label": "RECORDING",
-     "status": "idle",
-     "why": "How a meeting gets recorded and lands on the map.",
-     "caption": "How a meeting gets recorded and lands on the map.",
-     "stage": "active",
-     "embed": "pages/howto-recording.html",
-     "visibility": "public",
-     "links": [
-      "meeting-notes",
-      "glasses-mittens"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "man-builds",
-   "label": "BUILDS + DEPLOYS",
-   "status": "idle",
-   "why": "Shipping app builds and deploys, scheduled routines, testing without touching real accounts.",
-   "statusLine": "manual written",
-   "caption": "Shipping app builds and deploys, scheduled routines, testing without touching real accounts.",
-   "stage": "active",
-   "embed": "pages/man-builds.html",
-   "visibility": "public",
-   "parent": "man-g-ship",
-   "parked": false,
-   "children": [
-    {
-     "id": "howto-builds-ios",
-     "label": "IOS BUILDS",
-     "status": "idle",
-     "why": "Building and installing the phone apps.",
-     "caption": "Building and installing the phone apps.",
-     "stage": "active",
-     "embed": "pages/howto-builds-ios.html",
-     "visibility": "public",
-     "links": [
-      "mittens-app"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-deploys",
-     "label": "DEPLOYS",
-     "status": "idle",
-     "why": "Where each service is hosted, and who must say yes first.",
-     "caption": "Where each service is hosted, and who must say yes first.",
-     "stage": "active",
-     "embed": "pages/howto-deploys.html",
-     "visibility": "public",
-     "links": [
-      "devhub",
-      "fashion",
-      "northstar"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-routines",
-     "label": "ROUTINES HOW-TO",
-     "status": "idle",
-     "why": "How scheduled work runs and reports.",
-     "caption": "How scheduled work runs and reports.",
-     "stage": "active",
-     "embed": "pages/howto-routines.html",
-     "visibility": "public",
-     "links": [
-      "devhub",
-      "northstar",
-      "daily-sync",
-      "daily-content",
-      "watchdog",
-      "mittens-proactive",
-      "nightly-reflection",
-      "what-changed"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-testing",
-     "label": "TESTING",
-     "status": "idle",
-     "why": "Testing with stubs and scratch copies, never real accounts.",
-     "caption": "Testing with stubs and scratch copies, never real accounts.",
-     "stage": "active",
-     "embed": "pages/howto-testing.html",
-     "visibility": "public",
-     "links": [
-      "devhub",
-      "northstar",
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "man-data",
-   "label": "SECRETS + BACKUP",
-   "status": "idle",
-   "why": "Where secrets may live, backup and restore, records, cleanup.",
-   "caption": "Where secrets may live, backup and restore, records, cleanup.",
-   "stage": "active",
-   "embed": "pages/man-data.html",
-   "visibility": "public",
-   "parent": "man-g-ship",
-   "parked": false,
-   "children": [
-    {
-     "id": "howto-secrets",
-     "label": "SECRETS",
-     "status": "idle",
-     "why": "Secrets live only in ignored env files, never in a repo or a page.",
-     "caption": "Secrets live only in ignored env files, never in a repo or a page.",
-     "stage": "active",
-     "embed": "pages/howto-secrets.html",
-     "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-restore",
-     "label": "BACKUP + RESTORE",
-     "status": "idle",
-     "why": "What is backed up nightly, and how to bring it back.",
-     "caption": "What is backed up nightly, and how to bring it back.",
-     "stage": "active",
-     "embed": "pages/howto-restore.html",
-     "visibility": "public",
-     "links": [
-      "devhub"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-records",
-     "label": "RECORDS",
-     "status": "idle",
-     "why": "Which tool owns each kind of record, so nothing is hand-edited.",
-     "caption": "Which tool owns each kind of record, so nothing is hand-edited.",
-     "stage": "active",
-     "embed": "pages/howto-records.html",
-     "visibility": "public",
-     "links": [
-      "northstar",
-      "outreach",
-      "context-graph",
-      "mittens-daily"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "howto-cleanup",
-     "label": "CLEANUP",
-     "status": "idle",
-     "why": "Every agent leaves the machine as it found it.",
-     "caption": "Every agent leaves the machine as it found it.",
-     "stage": "active",
-     "embed": "pages/howto-cleanup.html",
-     "visibility": "public",
-     "links": [
-      "devhub",
-      "housekeeping"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "context-graph",
-   "label": "CONTEXT GRAPH",
-   "status": "idle",
-   "why": "Agents get only the context the situation needs: a graph of topics and memories. Memories decay by kind -- rules a year, people three months, tools five weeks, schedules a week.",
-   "statusLine": "phase 3 built",
-   "caption": "Agents get only the context the situation needs:",
-   "stage": "active",
-   "embed": "pages/context-graph.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "values",
-     "label": "measured result",
-     "points": [
-      {
-       "t": "2026-12-18",
-       "v": 29.2
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-21",
-      "v": "unmeasured"
-     }
-    ],
-    "stage": null
-   },
-   "links": [
-    "mittens-daily",
-    "map-upkeep"
-   ],
-   "parent": "manual-map",
-   "parked": false,
-   "children": [
-    {
-     "id": "context-map",
-     "label": "CONTEXT MAP",
-     "status": "idle",
-     "why": "One page for where each kind of context lives, so an agent always knows where to fetch it.",
-     "statusLine": "built",
-     "caption": "One page for where each kind of context lives, so an agent always knows where to fetch it.",
-     "stage": "active",
-     "embed": "pages/context-map.html",
-     "visibility": "public",
-     "links": [
-      "brain-architecture",
-      "mittens-chat-threads",
-      "action-tree"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "shared-fetchable-agent-context",
-     "label": "SHARED AGENT CONTEXT",
-     "status": "done",
-     "why": "Any agent can fetch the same shared context, so swapping agents doesn't lose what they know.",
-     "statusLine": "done · filed with the project",
-     "caption": "Any agent can fetch the same shared context, so swapping agents doesn't lose what they know.",
-     "stage": "done",
-     "embed": "pages/shared-fetchable-agent-context.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "one-mittens-brain",
-   "label": "ONE MITTENS BRAIN",
-   "status": "idle",
-   "why": "Every place I talk to Mittens -- Talk, chat, the pendant -- answers through one session and one memory.",
-   "statusLine": "built · one shared brain",
-   "caption": "Every place I talk to Mittens -- Talk, chat, the pendant -- answers through one session and one memory.",
-   "stage": "active",
-   "embed": "pages/one-mittens-brain.html",
-   "visibility": "public",
-   "links": [
-    "ns-talk",
-    "mittens-digital"
-   ],
-   "parent": "context-graph",
-   "parked": false,
-   "children": [
-    {
-     "id": "agent-swap",
-     "label": "AGENT SWAP",
-     "status": "idle",
-     "why": "The map and my assistant's memory are the real context, so any AI agent can plug in. When one runs out or goes down, the work moves to another automatically.",
-     "statusLine": "router live · fallback tested",
-     "caption": "The map and my assistant's memory are the real context, so any AI agent can plug in.",
-     "stage": "active",
-     "embed": "pages/agent-swap.html",
-     "visibility": "public",
-     "links": [
-      "northstar"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "mittens-knows",
    "label": "ALWAYS KNOWS",
    "status": "idle",
@@ -3932,7 +3932,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 0
       }
      ]
@@ -4131,8 +4131,8 @@
        "label": "measured result",
        "points": [
         {
-         "t": "2026-12-18",
-         "v": 22
+         "t": "2026-12-19",
+         "v": 25
         }
        ]
       },
@@ -4792,10 +4792,6 @@
        "label": "measured result",
        "points": [
         {
-         "t": "2026-11-19",
-         "v": 25
-        },
-        {
          "t": "2026-11-20",
          "v": 4
         },
@@ -5288,10 +5284,6 @@
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-19",
       "v": "unmeasured"
@@ -5941,7 +5933,7 @@
        "label": "measured result",
        "points": [
         {
-         "t": "2026-12-18",
+         "t": "2026-12-19",
          "v": 0
         }
        ]
@@ -6001,20 +5993,12 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 2
       }
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-19",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
      {
       "d": "2026-11-19",
       "v": "helped"
@@ -6181,7 +6165,7 @@
        "label": "measured result",
        "points": [
         {
-         "t": "2026-12-18",
+         "t": "2026-12-19",
          "v": 0
         }
        ]
@@ -6263,219 +6247,6 @@
      "stage": "active",
      "embed": "pages/feature-date-day-mode.html",
      "visibility": "public",
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
-   "id": "ns-talk",
-   "label": "TALK & CALLS",
-   "status": "idle",
-   "why": "The map keeps itself current. Every channel (texts, email, chats, calls), where I am, the photos I take and each agent's work update the right dot and thread the moment they arrive -- talking to it is one way in, not the only one.",
-   "statusLine": "live",
-   "caption": "The map keeps itself current.",
-   "stage": "active",
-   "embed": "pages/ns-talk.html",
-   "visibility": "public",
-   "goalStory": {
-    "metric": {
-     "kind": "score",
-     "label": "improve-loop score",
-     "points": [
-      {
-       "t": "2026-11-20",
-       "v": 61
-      },
-      {
-       "t": "2026-11-21",
-       "v": 62
-      },
-      {
-       "t": "2026-11-22",
-       "v": 62
-      },
-      {
-       "t": "2026-11-23",
-       "v": 61
-      },
-      {
-       "t": "2026-11-24",
-       "v": 63
-      },
-      {
-       "t": "2026-11-25",
-       "v": 64
-      },
-      {
-       "t": "2026-11-26",
-       "v": 65
-      },
-      {
-       "t": "2026-11-27",
-       "v": 66
-      },
-      {
-       "t": "2026-11-28",
-       "v": 64
-      },
-      {
-       "t": "2026-11-29",
-       "v": 60
-      },
-      {
-       "t": "2026-11-30",
-       "v": 58
-      },
-      {
-       "t": "2026-12-01",
-       "v": 58
-      },
-      {
-       "t": "2026-12-02",
-       "v": 53
-      },
-      {
-       "t": "2026-12-03",
-       "v": 54
-      },
-      {
-       "t": "2026-12-04",
-       "v": 63
-      },
-      {
-       "t": "2026-12-05",
-       "v": 57
-      },
-      {
-       "t": "2026-12-06",
-       "v": 57
-      },
-      {
-       "t": "2026-12-07",
-       "v": 57
-      },
-      {
-       "t": "2026-12-08",
-       "v": 57
-      },
-      {
-       "t": "2026-12-09",
-       "v": 55
-      },
-      {
-       "t": "2026-12-10",
-       "v": 53
-      },
-      {
-       "t": "2026-12-11",
-       "v": 52
-      },
-      {
-       "t": "2026-12-12",
-       "v": 50
-      },
-      {
-       "t": "2026-12-13",
-       "v": 48
-      },
-      {
-       "t": "2026-12-14",
-       "v": 46
-      },
-      {
-       "t": "2026-12-15",
-       "v": 44
-      },
-      {
-       "t": "2026-12-16",
-       "v": 57
-      },
-      {
-       "t": "2026-12-17",
-       "v": 57
-      },
-      {
-       "t": "2026-12-18",
-       "v": 57
-      },
-      {
-       "t": "2026-12-19",
-       "v": 57
-      }
-     ]
-    },
-    "tries": [
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-21",
-      "v": "helped"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-24",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-11-25",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-04",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-06",
-      "v": "unmeasured"
-     },
-     {
-      "d": "2026-12-16",
-      "v": "unmeasured"
-     }
-    ],
-    "stage": {
-     "at": 4,
-     "round": 1
-    }
-   },
-   "codeRepos": [
-    {
-     "vis": "private"
-    }
-   ],
-   "links": [
-    "northstar"
-   ],
-   "parent": "mittens",
-   "parked": false,
-   "children": [
-    {
-     "id": "why-is-it-being-overloaded",
-     "label": "WORKER OVERLOAD FIX",
-     "status": "idle",
-     "why": "The main machine was overloaded by our own repeat jobs, not by leftovers. I fixed that and the load came down.",
-     "statusLine": "fixed · still watching memory",
-     "caption": "The main machine was overloaded by our own repeat jobs, not by leftovers.",
-     "stage": "active",
-     "embed": "pages/why-is-it-being-overloaded.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
@@ -6912,8 +6683,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
-       "v": 28
+       "t": "2026-12-19",
+       "v": 29
       }
      ]
     },
@@ -6933,6 +6704,219 @@
    "parent": "brain-running",
    "parked": false,
    "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
+   "id": "ns-talk",
+   "label": "TALK & CALLS",
+   "status": "idle",
+   "why": "The map keeps itself current. Every channel (texts, email, chats, calls), where I am, the photos I take and each agent's work update the right dot and thread the moment they arrive -- talking to it is one way in, not the only one.",
+   "statusLine": "live",
+   "caption": "The map keeps itself current.",
+   "stage": "active",
+   "embed": "pages/ns-talk.html",
+   "visibility": "public",
+   "goalStory": {
+    "metric": {
+     "kind": "score",
+     "label": "improve-loop score",
+     "points": [
+      {
+       "t": "2026-11-20",
+       "v": 61
+      },
+      {
+       "t": "2026-11-21",
+       "v": 62
+      },
+      {
+       "t": "2026-11-22",
+       "v": 62
+      },
+      {
+       "t": "2026-11-23",
+       "v": 61
+      },
+      {
+       "t": "2026-11-24",
+       "v": 63
+      },
+      {
+       "t": "2026-11-25",
+       "v": 64
+      },
+      {
+       "t": "2026-11-26",
+       "v": 65
+      },
+      {
+       "t": "2026-11-27",
+       "v": 66
+      },
+      {
+       "t": "2026-11-28",
+       "v": 64
+      },
+      {
+       "t": "2026-11-29",
+       "v": 60
+      },
+      {
+       "t": "2026-11-30",
+       "v": 58
+      },
+      {
+       "t": "2026-12-01",
+       "v": 58
+      },
+      {
+       "t": "2026-12-02",
+       "v": 53
+      },
+      {
+       "t": "2026-12-03",
+       "v": 54
+      },
+      {
+       "t": "2026-12-04",
+       "v": 63
+      },
+      {
+       "t": "2026-12-05",
+       "v": 57
+      },
+      {
+       "t": "2026-12-06",
+       "v": 57
+      },
+      {
+       "t": "2026-12-07",
+       "v": 57
+      },
+      {
+       "t": "2026-12-08",
+       "v": 57
+      },
+      {
+       "t": "2026-12-09",
+       "v": 55
+      },
+      {
+       "t": "2026-12-10",
+       "v": 53
+      },
+      {
+       "t": "2026-12-11",
+       "v": 52
+      },
+      {
+       "t": "2026-12-12",
+       "v": 50
+      },
+      {
+       "t": "2026-12-13",
+       "v": 48
+      },
+      {
+       "t": "2026-12-14",
+       "v": 46
+      },
+      {
+       "t": "2026-12-15",
+       "v": 44
+      },
+      {
+       "t": "2026-12-16",
+       "v": 57
+      },
+      {
+       "t": "2026-12-17",
+       "v": 57
+      },
+      {
+       "t": "2026-12-18",
+       "v": 57
+      },
+      {
+       "t": "2026-12-19",
+       "v": 57
+      }
+     ]
+    },
+    "tries": [
+     {
+      "d": "2026-11-19",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-19",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-21",
+      "v": "helped"
+     },
+     {
+      "d": "2026-11-24",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-24",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-11-25",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-04",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-06",
+      "v": "unmeasured"
+     },
+     {
+      "d": "2026-12-16",
+      "v": "unmeasured"
+     }
+    ],
+    "stage": {
+     "at": 4,
+     "round": 1
+    }
+   },
+   "codeRepos": [
+    {
+     "vis": "private"
+    }
+   ],
+   "links": [
+    "northstar"
+   ],
+   "parent": "mittens",
+   "parked": false,
+   "children": [
+    {
+     "id": "why-is-it-being-overloaded",
+     "label": "WORKER OVERLOAD FIX",
+     "status": "idle",
+     "why": "The main machine was overloaded by our own repeat jobs, not by leftovers. I fixed that and the load came down.",
+     "statusLine": "fixed · still watching memory",
+     "caption": "The main machine was overloaded by our own repeat jobs, not by leftovers.",
+     "stage": "active",
+     "embed": "pages/why-is-it-being-overloaded.html",
+     "visibility": "public",
+     "links": [
+      "ns-talk"
+     ],
+     "embedCaption": "what it is · how it works · where it sits"
+    }
+   ],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
@@ -7057,7 +7041,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 55
       }
      ]
@@ -7238,12 +7222,7 @@
       }
      ]
     },
-    "tries": [
-     {
-      "d": "2026-11-19",
-      "v": "helped"
-     }
-    ],
+    "tries": [],
     "stage": {
      "at": 2,
      "round": 1
@@ -7552,6 +7531,21 @@
    "embedCaption": "what it is · how it works · where it sits"
   },
   {
+   "id": "wake-report",
+   "label": "WAKE REPORT",
+   "status": "idle",
+   "why": "On waking, every ask from last evening with its status, so nothing I said is lost overnight.",
+   "statusLine": "built · morning audio report in use",
+   "caption": "On waking, every ask from last evening with its status, so nothing I said is lost overnight.",
+   "stage": "active",
+   "embed": "pages/wake-report.html",
+   "visibility": "public",
+   "parent": "ns-talk",
+   "parked": false,
+   "children": [],
+   "embedCaption": "what it is · how it works · where it sits"
+  },
+  {
    "id": "mittens-app",
    "label": "MITTENS APP",
    "status": "idle",
@@ -7757,21 +7751,6 @@
    "embedCaption": "case study"
   },
   {
-   "id": "wake-report",
-   "label": "WAKE REPORT",
-   "status": "idle",
-   "why": "On waking, every ask from last evening with its status, so nothing I said is lost overnight.",
-   "statusLine": "built · morning audio report in use",
-   "caption": "On waking, every ask from last evening with its status, so nothing I said is lost overnight.",
-   "stage": "active",
-   "embed": "pages/wake-report.html",
-   "visibility": "public",
-   "parent": "ns-talk",
-   "parked": false,
-   "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
-  },
-  {
    "id": "mittens-desktop",
    "label": "MITTENS ON DESKTOP",
    "status": "idle",
@@ -7880,8 +7859,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
-       "v": 22
+       "t": "2026-12-19",
+       "v": 25
       }
      ]
     },
@@ -7913,8 +7892,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
-       "v": 22
+       "t": "2026-12-19",
+       "v": 25
       }
      ]
     },
@@ -7998,7 +7977,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 0
       }
      ]
@@ -8030,7 +8009,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 0
       }
      ]
@@ -8313,7 +8292,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 2.9
       }
      ]
@@ -8697,7 +8676,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 0
       }
      ]
@@ -8801,7 +8780,7 @@
        "label": "measured result",
        "points": [
         {
-         "t": "2026-12-18",
+         "t": "2026-12-19",
          "v": 0
         }
        ]
@@ -9003,7 +8982,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 34
       }
      ]
@@ -9053,8 +9032,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
-       "v": 28
+       "t": "2026-12-19",
+       "v": 29
       }
      ]
     },
@@ -9090,10 +9069,6 @@
      "kind": "values",
      "label": "measured result",
      "points": [
-      {
-       "t": "2026-12-05",
-       "v": 23
-      },
       {
        "t": "2026-12-06",
        "v": 23
@@ -9147,27 +9122,31 @@
        "v": 14
       },
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 14
       },
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 14
       },
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 14
       },
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 14
       },
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 14
       },
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
+       "v": 14
+      },
+      {
+       "t": "2026-12-19",
        "v": 14
       }
      ]
@@ -9238,27 +9217,31 @@
       "v": "no effect"
      },
      {
-      "d": "2026-12-18",
+      "d": "2026-12-19",
       "v": "no effect"
      },
      {
-      "d": "2026-12-18",
+      "d": "2026-12-19",
       "v": "no effect"
      },
      {
-      "d": "2026-12-18",
+      "d": "2026-12-19",
       "v": "no effect"
      },
      {
-      "d": "2026-12-18",
+      "d": "2026-12-19",
       "v": "no effect"
      },
      {
-      "d": "2026-12-18",
+      "d": "2026-12-19",
       "v": "no effect"
      },
      {
-      "d": "2026-12-18",
+      "d": "2026-12-19",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-19",
       "v": "no effect"
      }
     ],
@@ -9505,8 +9488,8 @@
        "label": "measured result",
        "points": [
         {
-         "t": "2026-12-18",
-         "v": 28
+         "t": "2026-12-19",
+         "v": 29
         }
        ]
       },
@@ -9935,10 +9918,6 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-05",
-       "v": 0
-      },
-      {
        "t": "2026-12-06",
        "v": 0
       },
@@ -9991,36 +9970,36 @@
        "v": 0
       },
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 0
       },
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 0
       },
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 0
       },
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 0
       },
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 0
       },
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
+       "v": 0
+      },
+      {
+       "t": "2026-12-19",
        "v": 0
       }
      ]
     },
     "tries": [
-     {
-      "d": "2026-11-21",
-      "v": "helped"
-     },
      {
       "d": "2026-11-21",
       "v": "helped"
@@ -10314,27 +10293,31 @@
       "v": "no effect"
      },
      {
-      "d": "2026-12-18",
+      "d": "2026-12-19",
       "v": "no effect"
      },
      {
-      "d": "2026-12-18",
+      "d": "2026-12-19",
       "v": "no effect"
      },
      {
-      "d": "2026-12-18",
+      "d": "2026-12-19",
       "v": "no effect"
      },
      {
-      "d": "2026-12-18",
+      "d": "2026-12-19",
       "v": "no effect"
      },
      {
-      "d": "2026-12-18",
+      "d": "2026-12-19",
       "v": "no effect"
      },
      {
-      "d": "2026-12-18",
+      "d": "2026-12-19",
+      "v": "no effect"
+     },
+     {
+      "d": "2026-12-19",
       "v": "no effect"
      }
     ],
@@ -10382,8 +10365,8 @@
        "label": "measured result",
        "points": [
         {
-         "t": "2026-12-18",
-         "v": 22
+         "t": "2026-12-19",
+         "v": 25
         }
        ]
       },
@@ -10661,10 +10644,6 @@
     },
     "tries": [
      {
-      "d": "2026-11-19",
-      "v": "unmeasured"
-     },
-     {
       "d": "2026-11-20",
       "v": "unmeasured"
      },
@@ -10738,8 +10717,8 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
-       "v": 39
+       "t": "2026-12-19",
+       "v": 42
       }
      ]
     },
@@ -10954,7 +10933,7 @@
      "label": "measured result",
      "points": [
       {
-       "t": "2026-12-18",
+       "t": "2026-12-19",
        "v": 6
       }
      ]
