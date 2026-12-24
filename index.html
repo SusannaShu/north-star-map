@@ -118,6 +118,11 @@ body.framed .agents-ind .who { display:none; }
   body.framed .topbar { padding-left:128px; padding-right:10px; }
   body.framed .agents-ind .lbl { display:none; }
 }
+/* the published map's chip on a phone: "now" beside the face; the whole words do not fit beside search and menu */
+.agents-ind .lbl-s { display:none; color:var(--text); }
+@media (max-width:1000px) { .agents-ind .lbl-s { display:inline; } }
+.topbar.tight .agents-ind .lbl-s { display:inline; }
+.panel-status .dot.on { background:var(--accent); }
 /* The "..." and its menu */
 .morebtn { position:relative; flex-shrink:0; width:33px; height:33px; display:flex; align-items:center; justify-content:center;
   border:1px solid var(--border); border-radius:var(--radius-sm); background:var(--bg); color:var(--text); cursor:pointer; padding:0; }
@@ -512,13 +517,21 @@ html.public .askbar, html.public .panel-chat, html.public #legendNeeds, html.pub
   background:var(--bg-glass); backdrop-filter:blur(10px); border:1px dashed var(--text); border-radius:999px; padding:7px 14px; text-decoration:none; display:flex; gap:8px; align-items:center; }
 .pub-exit[hidden] { display:none; }
 body.embed .pub-exit { display:none; }
+/* PUBLIC PAGE, DAY AND NIGHT. A control without a colour of its own takes the browser's (black, on an iPhone blue), whatever the page's
+   look is: here it takes the page's text colour (:where = any rule of its own still wins) and the page tells the browser its look, so
+   the browser's own parts (scroll bars, fields) follow. Greys: words 4.5:1, signs 3:1. The key keeps the day colours inside and
+   is turned over at night the way the map's canvas is, so its marks look like the marks on the map. */
+html.public { --text-muted:#6E6E6E; --text-dim:#8A8A8A; color-scheme:light; }
+:where(html.public) :where(button, input, select, textarea) { color:var(--text); }
+:where(html.public) .search input::placeholder { color:var(--text-muted); opacity:1; }
+html.public .legend-rows { --bg:#FFFFFF; --text:#000000; --accent:#000000; --text-muted:#6E6E6E; --text-dim:#8A8A8A; --border:#C4C4C4; color:var(--text-muted); }
 /* Dark, for the public page only: the map is ink on paper, so inverting the canvas keeps it exact. */
 @media (prefers-color-scheme: dark) {
-  html.public:not([data-theme="light"]) { --bg:#0A0A0A; --bg-card:#161616; --bg-glass:rgba(10,10,10,0.86); --border:#262626; --text:#F2F2F2; --text-secondary:#B8B8B8; --text-muted:#7C7C7C; --text-dim:#444; --accent:#F2F2F2; }
-  html.public:not([data-theme="light"]) canvas#map { filter:invert(1) hue-rotate(180deg); }
+  html.public:not([data-theme="light"]) { --bg:#0A0A0A; --bg-card:#161616; --bg-glass:rgba(10,10,10,0.86); --border:#262626; --text:#F2F2F2; --text-secondary:#B8B8B8; --text-muted:#8E8E8E; --text-dim:#6A6A6A; --accent:#F2F2F2; color-scheme:dark; }
+  html.public:not([data-theme="light"]) :is(canvas#map, .legend-rows) { filter:invert(1) hue-rotate(180deg); }
 }
-html.public[data-theme="dark"] { --bg:#0A0A0A; --bg-card:#161616; --bg-glass:rgba(10,10,10,0.86); --border:#262626; --text:#F2F2F2; --text-secondary:#B8B8B8; --text-muted:#7C7C7C; --text-dim:#444; --accent:#F2F2F2; }
-html.public[data-theme="dark"] canvas#map { filter:invert(1) hue-rotate(180deg); }
+html.public[data-theme="dark"] { --bg:#0A0A0A; --bg-card:#161616; --bg-glass:rgba(10,10,10,0.86); --border:#262626; --text:#F2F2F2; --text-secondary:#B8B8B8; --text-muted:#8E8E8E; --text-dim:#6A6A6A; --accent:#F2F2F2; color-scheme:dark; }
+html.public[data-theme="dark"] :is(canvas#map, .legend-rows) { filter:invert(1) hue-rotate(180deg); }
 
 .brand-star { width:15px; height:15px; fill:currentColor; vertical-align:-2px; margin-right:6px; }
 /* legend */
@@ -529,12 +542,15 @@ html.public[data-theme="dark"] canvas#map { filter:invert(1) hue-rotate(180deg);
   transition:opacity .4s ease;
 }
 body.saver .legend { opacity:0; }
+/* a phone on its side: the opened key stands beside the buttons, whole, over the timeline (above them it ran under the top bar) */
+@media (max-height:480px) { html.public .legend:has(.legend-rows:not([hidden])) { z-index:17; }
+  html.public .legend .legend-rows { position:fixed; left:122px; top:calc(var(--toph, 57px) + 6px); bottom:auto; max-height:calc(100vh - var(--toph, 57px) - 14px); overflow-y:auto; } }
 .legend div { display:flex; align-items:center; gap:7px; }
 .legend div[hidden] { display:none; }
 /* map-owners-11: the key opens as a popover over the map (out of flow: the map never refits for it), closed by a tap outside or Esc */
 .legend .legend-rows { position:absolute; left:0; bottom:calc(100% + 6px); z-index:16; width:max-content; flex-direction:column; align-items:flex-start; gap:6px; padding:8px 10px; background:#fff; border:1px solid var(--border); border-radius:8px; box-shadow:0 6px 20px rgba(0,0,0,.12); }
-.legend .legend-key { all:unset; cursor:pointer; display:flex; align-items:center; gap:7px; width:max-content; color:#000; font:inherit; letter-spacing:.04em; text-transform:uppercase; }
-.legend .legend-key .lk-q { width:18px; height:18px; border:1.4px solid #000; border-radius:50%; display:grid; place-items:center; font:700 11px/1 Inter, sans-serif; background:#fff; }
+.legend .legend-key { all:unset; cursor:pointer; display:flex; align-items:center; gap:7px; width:max-content; color:var(--text); font:inherit; letter-spacing:.04em; text-transform:uppercase; }
+.legend .legend-key .lk-q { width:18px; height:18px; border:1.4px solid #000; border-radius:50%; display:grid; place-items:center; font:700 11px/1 Inter, sans-serif; background:#fff; color:#000; }
 .legend .legend-key[aria-expanded="true"] .lk-q { background:#000; color:#fff; }
 .legend .legend-key:focus-visible .lk-q { outline:2px solid #000; outline-offset:2px; }
 .legend .show-done { all:unset; cursor:pointer; display:flex; align-items:center; gap:7px; margin-top:4px; padding:4px 8px 4px 6px; border:1px solid #000; border-radius:3px; background:#fff; color:#000; font:inherit; letter-spacing:.04em; text-transform:uppercase; }
@@ -1048,9 +1064,9 @@ body.saver .leaf-cap, body.still .leaf-cap { display:none !important; }
 <script src="js/search-rank.js?v=20261122t9172"></script>
 <script src="js/map-fold.js?v=h1a9525b1"></script>
 <script src="js/public-live.js"></script>
-<script src="js/map.js?v=h5839f785"></script>
+<script src="js/map.js?v=h78b1028a"></script>
 <script src="js/flow.js?v=20261014lazy"></script>
-<script src="js/public-time.js?v=h22ef3996" defer="defer"></script>
+<script src="js/public-time.js?v=h88ed2754" defer="defer"></script>
 <script src="js/live.js?v=h3f7804b9"></script>
 <script src="js/embed-head.js?v=20261022one"></script>
 <script src="js/view.js?v=20261215otl"></script>

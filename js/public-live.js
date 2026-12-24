@@ -71,7 +71,11 @@
             day: dayOf(a.at),
             ids: sent
         };
+        const moved = {};
+        for (const k of Object.keys(H).sort()) for (const id of projects(H[k])) moved[id] = k;
+        for (const id of sent) if (!moved[id] || dayOf(a.at) > moved[id]) moved[id] = dayOf(a.at);
         map.activity = {
+            moved: moved,
             live: a && a.at && age < 6e5 ? "ok" : "off",
             working: now.length,
             queued: 0,

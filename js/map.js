@@ -2105,6 +2105,7 @@ function avail() {
     if (DOC && !saver && !STILL) {
         if (isMobile()) bot = Math.round(H * .58) + 12; else rx = Math.round(W / 2);
     }
+    if (panelRx && !saver && !STILL) rx = Math.max(rx, panelRx);
     if (saverCalOn() && document.body.classList.contains("saver-cal-on")) rx = saverCalW();
     if (STILL) {
         top = H * LOCKTOP;
@@ -2635,7 +2636,7 @@ function satellites(n) {
             ctx.arc(n.x + Math.cos(a) * R, n.y + Math.sin(a) * R, 1.9, 0, 7);
             ctx.fill();
         }
-        ctx.fillStyle = "#8C8C8C";
+        ctx.fillStyle = PUBLIC ? "#6E6E6E" : "#8C8C8C";
         if (!mute) ctx.fillText(String(folded.length), tx, ty);
     }
     if (old && !mute) {
@@ -3952,12 +3953,21 @@ function applyPW() {
     syncPanelW();
 }
 
+var panelRx = 0;
+
 function syncPanelW() {
     const open = panel.classList.contains("open");
     const w = open ? panel.getBoundingClientRect().width + (panel.classList.contains("mini") ? 32 : 0) : 0;
     const mini = panel.classList.contains("mini");
     document.documentElement.style.setProperty("--toph", document.getElementById("topbar").getBoundingClientRect().height + "px");
     document.documentElement.style.setProperty("--pnow", "0px");
+    const rx = PUBLIC && open && !isMobile() && panelNode && panelNode.id === "__agents" ? Math.round(w) : 0;
+    if (rx !== panelRx) {
+        panelRx = rx;
+        setGravity();
+        userCam = 0;
+        fitAll();
+    }
     document.documentElement.style.setProperty("--pfab", (open && !mini && !isMobile() ? Math.round(panel.getBoundingClientRect().width) : 0) + "px");
     const pbtn = document.getElementById("panelBtn");
     if (pbtn) pbtn.setAttribute("aria-pressed", open ? "true" : "false");
@@ -4856,11 +4866,11 @@ function setPublicWorkInd(line, names, on) {
     box.querySelectorAll(".agents-ind:not(.ud-ind)").forEach(el => el.remove());
     if (!line) return;
     const el = document.createElement("button"), said = line + (names ? ": " + names : "");
-    el.className = "agents-ind" + (on ? "" : " off");
+    el.className = "agents-ind said" + (on ? "" : " off");
     el.id = "agentsChip";
     el.title = said;
     el.setAttribute("aria-label", said + ", show");
-    el.innerHTML = `<span class="pulse" aria-hidden="true"></span>${MITTENS_BOT}<span class="lbl">${esc(on ? "worked on now" : line.toLowerCase())}</span>${names ? `<span class="who">${esc(names)}</span>` : ""}`;
+    el.innerHTML = `<span class="pulse" aria-hidden="true"></span>${MITTENS_BOT}<span class="lbl">${esc(on ? "worked on now" : line.toLowerCase())}</span>${on ? '<span class="lbl-s">now</span>' : ""}${names ? `<span class="who">${esc(names)}</span>` : ""}`;
     el.onclick = openPublicAgentsPanel;
     box.appendChild(el);
 }
@@ -4880,6 +4890,7 @@ function renderPublicChrome() {
         setPublicWorkInd(on ? W.line : was || W.line, on, !!on);
         if (panelNode && panelNode.id === "__agents" && panel.classList.contains("open")) openPublicAgentsPanel();
         DATA.ticker = [ `<b>north star</b> · ${PUBLIC_LINE}`, on ? `<b>being worked on now</b> · ${esc(on)}` : was ? `<b>last worked on</b> · ${lastDay(W.last.day)} · ${esc(names(W.last.ids.slice(0, 3)))}` : "", DATA.generatedAt ? `<b>map</b> · rebuilt ${ago(DATA.generatedAt).replace(/ — .*$/, "")}` : "" ].filter(Boolean);
+        DATA.ticker.forEach(tick);
         tick(DATA.ticker[0]);
         const lg = document.getElementById("legendGap");
         if (lg) lg.hidden = true;
@@ -5006,11 +5017,11 @@ function openPublicAgentsPanel() {
     document.getElementById("pTitle").textContent = "What the agents are building";
     const W = publicWork(a, id => (FULL.e[id] || {}).label);
     if (W) {
-        const row = id => `<div class="agent-row" style="cursor:pointer" onclick="jumpTo('${esc(id)}')"><div class="agent-top"><b>${esc(FULL.e[id].label)}</b></div></div>`;
-        const was = W.last ? `<div class="agent-empty">Last worked on ${lastDay(W.last.day)}:</div>` + W.last.ids.map(row).join("") : "";
+        const row = (id, day) => `<div class="agent-row" style="cursor:pointer" onclick="jumpTo('${esc(id)}')"><div class="agent-top"><b>${esc(FULL.e[id].label)}</b></div>${day ? `<div class="agent-now">last moved ${esc(lastDay(day))}</div>` : ""}</div>`;
+        const was = W.last ? `<div class="agent-empty">Last worked on ${lastDay(W.last.day)}:</div>` + W.last.ids.map(id => row(id)).join("") : "";
         pStatus.classList.remove("on-demand");
-        document.getElementById("pStatus").innerHTML = `<span class="dot"></span><span>${W.line || (W.last ? `Last worked on ${lastDay(W.last.day)}` : "")}</span>`;
-        document.getElementById("pBody").innerHTML = (W.ids.length ? W.ids.map(row).join("") : (W.line ? `<div class="agent-empty">${W.line}.</div>` : "") + was) + '<div class="agent-empty" style="margin-top:14px">Tap a project to see it on the map. Private projects stay private.</div>';
+        document.getElementById("pStatus").innerHTML = `<span class="dot${W.ids.length ? " on" : ""}"></span><span>${W.line || (W.last ? `Last worked on ${lastDay(W.last.day)}` : "")}</span>`;
+        document.getElementById("pBody").innerHTML = (W.ids.length ? W.ids.map(id => row(id, (a.moved || {})[id])).join("") : was) + '<div class="agent-empty" style="margin-top:14px">Tap a project to see it on the map. Private projects stay private.</div>';
         return;
     }
     const cnt = s => w.length ? w.filter(x => x.status === s).length : {
@@ -5661,7 +5672,7 @@ async function pollVersion() {
         }
         if (r.status === 404) noVerRoute = true;
     } catch {}
-    if (!CLOUD) {
+    if (!CLOUD && !PUBLIC) {
         try {
             const r = await fetch("map-version.json", {
                 cache: "no-store"
