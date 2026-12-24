@@ -136,6 +136,7 @@
             return `<i data-i="${i}"${G && G[d].n > 1 ? ` style="flex:${Math.min(4, 1 + G[d].n / 6).toFixed(2)}"` : ""}>${n ? `<b title="${niceOf(d)} · ${n} map change${n === 1 ? "" : "s"}"></b>` : ""}</i>`;
         }).join("")}</div>` : ""}<div class="ends"><span>${nice(G ? G[list[0]].from : list[0])}</span><span>TIME${G ? " · alike days merged" : ""} · tap a day${hasCH ? ` · <b style="display:inline-block;width:4px;height:4px;border-radius:50%;background:currentColor;vertical-align:middle"></b> map changed` : ""}</span><span>today</span></div><div class="cap"></div><div class="cap chg"></div>`;
         document.body.appendChild(el);
+        if (!own) dispatchEvent(new Event("resize"));
         if (own) {
             el.classList.add("own");
             let at = "";

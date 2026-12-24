@@ -1632,11 +1632,7 @@
     }
    },
    "codeRepos": [
-    {
-     "vis": "public",
-     "name": "susu-map-display",
-     "url": "https://github.com/SusannaShu/susu-map-display"
-    },
+    
     {
      "vis": "private"
     }

@@ -2089,7 +2089,7 @@ function avail() {
     const clock = document.querySelector(".saver-clock .sub"), cap = document.getElementById("stillCap");
     let top = saver ? (clock ? clock.getBoundingClientRect().bottom : 90) + 16 : (bar ? bar.offsetHeight : 60) + 8;
     let bot = saver ? 24 : (tk ? tk.offsetHeight : 34) + 52;
-    if (!saver && !STILL) for (const ab of document.querySelectorAll(".askbar, #repoChip, .ns-time.own")) {
+    if (!saver && !STILL) for (const ab of document.querySelectorAll(".askbar, #repoChip, .ns-time")) {
         const r = ab.getBoundingClientRect(), cs = getComputedStyle(ab);
         if (r.height > 0 && cs.display !== "none" && +cs.opacity > .05) bot = Math.max(bot, Math.round(canvas.getBoundingClientRect().bottom - r.top) + 8);
     }
@@ -4826,6 +4826,12 @@ function setUdInd(u) {
     el.innerHTML = `${UD_ICO}<span class="lbl">UD mini</span><b>${u.up && u.loggedIn ? `${u.used}/${u.cap}` : "off"}</b>${word ? `<span class="st${u.state === "stalled" ? " st-stalled" : ""}">${esc(word)}</span>` : ""}${names ? `<span class="who">${esc(names)}</span>` : ""}`;
 }
 
+const lastDay = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    timeZone: "UTC"
+});
+
 function renderPublicChrome() {
     const a = DATA.activity || {}, n = a.working || 0, labels = (a.labels || []).join(", ");
     const wt = a.waiting ?? a.asleep ?? (window.NS_PRESENCE || {}).waiting;
@@ -4840,9 +4846,13 @@ function renderPublicChrome() {
         }))
     };
     const pw = a.workers || [];
-    setAgentsInd(n, labels, pw.length > 0 || n > 0 || !!rest, rest);
+    const last = !n && !rest && a.last && a.last.ids.length ? {
+        day: lastDay(a.last.day),
+        names: a.last.ids.map(id => (FULL.e[id] || {}).label).filter(Boolean)
+    } : null;
+    setAgentsInd(n, labels, pw.length > 0 || n > 0 || !!rest || !!last, rest || (last ? `last worked on ${last.day}` : ""));
     if (panelNode && panelNode.id === "__agents" && panel.classList.contains("open")) openPublicAgentsPanel();
-    DATA.ticker = [ `<b>north star</b> · ${PUBLIC_LINE}`, `<b>${n}</b> working${rest ? " · " + rest : ""} right now${labels ? " · " + esc(labels) : ""}`, ...DATA.generatedAt ? [ `<b>map</b> · rebuilt ${ago(DATA.generatedAt).replace(/ — .*$/, "")}` ] : [] ];
+    DATA.ticker = [ `<b>north star</b> · ${PUBLIC_LINE}`, ...n || rest ? [ `<b>${n}</b> working${rest ? " · " + rest : ""} right now${labels ? " · " + esc(labels) : ""}` ] : last ? [ `<b>last worked on</b> · ${last.day} · ${last.names.slice(0, 3).map(esc).join(", ")}${last.names.length > 3 ? ` +${last.names.length - 3}` : ""}` ] : [], ...DATA.generatedAt ? [ `<b>map</b> · rebuilt ${ago(DATA.generatedAt).replace(/ — .*$/, "")}` ] : [] ];
     const talkLine = typeof window.nsTalkLine === "function" ? window.nsTalkLine() : "";
     if (talkLine) DATA.ticker.unshift(`<b>live</b> · ${esc(talkLine)}`);
     if (a.paused) DATA.ticker.unshift(`<b>out of usage</b>${a.paused.until ? " until " + esc(a.paused.until) : ""} · most agents paused, requests wait in the queue`);
@@ -5022,7 +5032,7 @@ function openPublicAgentsPanel() {
     const fl = window.NSFleet && pf ? NSFleet.html(pf, {
         public: true
     }) : "";
-    document.getElementById("pBody").innerHTML = fl + (talk ? `<div class="agent-row agent-talk"><div class="agent-top"><b>${esc(talk)}</b></div></div>` : "") + (order.length ? order.map(row).join("") + '<div class="agent-empty" style="margin-top:14px">Tap a project to see it on the map. Kinds of work only; private projects stay private.</div>' : '<div class="agent-empty">Nothing is running right now.</div>');
+    document.getElementById("pBody").innerHTML = fl + (talk ? `<div class="agent-row agent-talk"><div class="agent-top"><b>${esc(talk)}</b></div></div>` : "") + (order.length ? order.map(row).join("") + '<div class="agent-empty" style="margin-top:14px">Tap a project to see it on the map. Kinds of work only; private projects stay private.</div>' : a.last && a.last.ids.length ? `<div class="agent-empty">Nothing is running right now. Last worked on ${lastDay(a.last.day)}:</div>` + a.last.ids.filter(id => FULL.e[id]).map(id => `<div class="agent-row" style="cursor:pointer" onclick="jumpTo('${esc(id)}')"><div class="agent-top"><b>${esc(FULL.e[id].label)}</b></div></div>`).join("") : '<div class="agent-empty">Nothing is running right now.</div>');
 }
 
 window.jumpToWorker = wid => {
