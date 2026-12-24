@@ -566,7 +566,11 @@
    ],
    "parked": false,
    "children": [],
-   "embedCaption": "case study"
+   "embedCaption": "case study",
+   "now": {
+    "day": "2026-12-23",
+    "line": "being made: lighter pages for the closet and the shop, so they open faster"
+   }
   },
   {
    "id": "content-references",
@@ -1382,18 +1386,6 @@
      "embedCaption": "what it is · how it works · where it sits"
     },
     {
-     "id": "publish",
-     "label": "PUBLISH",
-     "status": "idle",
-     "why": "Hourly, inside a safe window: publishes what is due. Nothing else.",
-     "statusLine": "paused",
-     "caption": "Hourly, inside a safe window:",
-     "stage": "active",
-     "embed": "pages/publish.html",
-     "visibility": "public",
-     "_parent": "marketing"
-    },
-    {
      "id": "weekly-rnd",
      "label": "WEEKLY R&D",
      "status": "idle",
@@ -1457,7 +1449,11 @@
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
-   "embedCaption": "what it is · how it works · where it sits"
+   "embedCaption": "what it is · how it works · where it sits",
+   "now": {
+    "day": "2026-12-23",
+    "line": "a page of case studies to learn from"
+   }
   },
   {
    "id": "publish",
@@ -2546,7 +2542,11 @@
    ],
    "parked": false,
    "children": [],
-   "embedCaption": "what it is · how it works · where it sits"
+   "embedCaption": "what it is · how it works · where it sits",
+   "now": {
+    "day": "2026-12-23",
+    "line": "the desk on the home page shows real things cut from photos, with cleaner edges"
+   }
   },
   {
    "id": "mittens-daily",
@@ -3605,7 +3605,11 @@
    ],
    "parked": false,
    "children": [],
-   "embedCaption": "case study"
+   "embedCaption": "case study",
+   "now": {
+    "day": "2026-12-23",
+    "line": "one page now shows what is stuck, in progress and handled today"
+   }
   },
   {
    "id": "mittens-knows",
@@ -5060,7 +5064,11 @@
      "embedCaption": "what it is · how it works · where it sits"
     }
    ],
-   "embedCaption": "what it is · how it works · where it sits"
+   "embedCaption": "what it is · how it works · where it sits",
+   "now": {
+    "day": "2026-12-23",
+    "line": "the public map shows again which projects are being worked on, readable day and night"
+   }
   },
   {
    "id": "learn-with-mittens",
@@ -6502,98 +6510,7 @@
    "visibility": "public",
    "parent": "ns-talk",
    "parked": false,
-   "children": [
-    {
-     "id": "it-looks-so-weird",
-     "label": "QUICK CHAT",
-     "status": "idle",
-     "why": "This was a short one-off chat with Mittens.",
-     "statusLine": "short chat",
-     "caption": "This was a short one-off chat with Mittens.",
-     "stage": "active",
-     "embed": "pages/it-looks-so-weird.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "finished-task-t2814",
-     "label": "FINISHED TASK CHAT",
-     "status": "idle",
-     "why": "This was a short chat about a task that had finished.",
-     "statusLine": "short chat",
-     "caption": "This was a short chat about a task that had finished.",
-     "stage": "active",
-     "embed": "pages/finished-task-t2814.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "task-t2234-2",
-     "label": "TASK CHAT",
-     "status": "idle",
-     "why": "This was a short chat about a single task.",
-     "statusLine": "short chat",
-     "caption": "This was a short chat about a single task.",
-     "stage": "active",
-     "embed": "pages/task-t2234-2.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "workflow-deck-and-app",
-     "label": "WORKFLOW DECK AND APP",
-     "status": "idle",
-     "why": "This was a short chat about a deck and an app for showing a workflow.",
-     "statusLine": "short chat",
-     "caption": "This was a short chat about a deck and an app for showing a workflow.",
-     "stage": "active",
-     "embed": "pages/workflow-deck-and-app.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "bro",
-     "label": "QUICK CHAT",
-     "status": "idle",
-     "why": "This was a very short one-off chat with Mittens.",
-     "statusLine": "short chat",
-     "caption": "This was a very short one-off chat with Mittens.",
-     "stage": "active",
-     "embed": "pages/bro.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    },
-    {
-     "id": "ai-replacing-humans-ubi",
-     "label": "AI AND BASIC INCOME",
-     "status": "idle",
-     "why": "I am thinking through what happens to work and income as AI takes on more human jobs.",
-     "statusLine": "open conversation",
-     "caption": "I am thinking through what happens to work and income as AI takes on more human jobs.",
-     "stage": "active",
-     "embed": "pages/ai-replacing-humans-ubi.html",
-     "visibility": "public",
-     "links": [
-      "ns-talk"
-     ],
-     "embedCaption": "what it is · how it works · where it sits"
-    }
-   ],
+   "children": [],
    "embedCaption": "what it is · how it works · where it sits"
   },
   {

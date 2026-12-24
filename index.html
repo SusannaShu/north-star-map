@@ -565,6 +565,9 @@ body.saver .legend { opacity:0; }
 .legend .legend-key:focus-visible .lk-q { outline:2px solid #000; outline-offset:2px; }
 .legend .show-done { all:unset; cursor:pointer; display:flex; align-items:center; gap:7px; margin-top:4px; padding:4px 8px 4px 6px; border:1px solid #000; border-radius:3px; background:#fff; color:#000; font:inherit; letter-spacing:.04em; text-transform:uppercase; }
 html.public .legend .show-done[hidden] { display:none; }
+/* the two buttons by night as by day: an outline with an empty box when off, the box filled when on (they stood solid white, as if on) */
+html.public .legend .show-done { background:var(--bg); color:var(--text); border-color:var(--text); }
+html.public .legend .show-done:hover { background:var(--text); color:var(--bg); }
 .legend .show-done:hover { background:#000; color:#fff; }
 .legend .show-done .sd-box { width:9px; height:9px; border:1.4px solid currentColor; box-sizing:border-box; }
 .legend .show-done[aria-pressed="true"] .sd-box { background:currentColor; }
@@ -1078,9 +1081,9 @@ body.saver .leaf-cap, body.still .leaf-cap { display:none !important; }
 <script src="js/search-rank.js?v=20261122t9172"></script>
 <script src="js/map-fold.js?v=h1a9525b1"></script>
 <script src="js/public-live.js"></script>
-<script src="js/map.js?v=hc285a1b1"></script>
+<script src="js/map.js?v=h7a353a4f"></script>
 <script src="js/flow.js?v=20261014lazy"></script>
-<script src="js/public-time.js?v=h94cd01e3" defer="defer"></script>
+<script src="js/public-time.js?v=hf13054a2" defer="defer"></script>
 <script src="js/live.js?v=h3f7804b9"></script>
 <script src="js/embed-head.js?v=20261022one"></script>
 <script src="js/view.js?v=20261223plan"></script>

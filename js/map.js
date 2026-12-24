@@ -4749,7 +4749,8 @@ const tickerEl = document.getElementById("ticker");
 let tickI = 0;
 
 function tickFit(html) {
-    return String(html).split(" · ").map(p => p.replace(/ (?![^<]*>)/g, " ")).join(" · ");
+    const s = String(html).split(" · ").map(p => p.replace(/ (?![^<]*>)/g, " ")).join(" · ");
+    return PUBLIC ? s.replace(/,\u00a0/g, ", ") : s;
 }
 
 let tkMaxH = 0, tkW = 0;
@@ -5056,9 +5057,8 @@ function newestStep(now, today = Date.now()) {
     return now.day >= back ? `${lastDay(now.day)}: ${now.line}` : "";
 }
 
-function publicTitle(W, nowOf) {
-    const ids = W.ids.length ? W.ids : W.last ? W.last.ids : [];
-    return ids.some(id => newestStep(nowOf(id))) ? "What is being built" : W.ids.length ? "Projects being worked on" : "Projects last worked on";
+function publicTitle(W) {
+    return W.ids.length ? "Projects being worked on" : "Projects last worked on";
 }
 
 function publicSentence(why) {
@@ -5229,7 +5229,7 @@ function openPublicAgentsPanel() {
     document.getElementById("pTabs").style.display = "none";
     syncPanelW();
     const W = publicWork(a, id => (FULL.e[id] || {}).label);
-    document.getElementById("pTitle").textContent = W ? publicTitle(W, id => (FULL.e[id].det || {}).now) : "What the agents are building";
+    document.getElementById("pTitle").textContent = W ? publicTitle(W) : "What the agents are building";
     if (W) {
         const says = id => publicSentence((FULL.e[id].det || {}).why), step = id => newestStep((FULL.e[id].det || {}).now), row = (id, day) => `<div class="agent-row" style="cursor:pointer" onclick="jumpTo('${esc(id)}')"><div class="agent-top"><b>${esc(FULL.e[id].label)}</b></div>${says(id) ? `<div class="agent-what">${esc(says(id))}</div>` : ""}${step(id) ? `<div class="agent-now">${esc(step(id))}</div>` : day ? `<div class="agent-now">last moved ${esc(lastDay(day))}</div>` : ""}</div>`;
         const was = W.last ? `<div class="agent-empty">Last worked on ${lastDay(W.last.day)}:</div>` + W.last.ids.map(id => row(id)).join("") : "";
