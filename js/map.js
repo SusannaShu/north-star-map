@@ -4826,14 +4826,65 @@ function setUdInd(u) {
     el.innerHTML = `${UD_ICO}<span class="lbl">UD mini</span><b>${u.up && u.loggedIn ? `${u.used}/${u.cap}` : "off"}</b>${word ? `<span class="st${u.state === "stalled" ? " st-stalled" : ""}">${esc(word)}</span>` : ""}${names ? `<span class="who">${esc(names)}</span>` : ""}`;
 }
 
+function publicWork(a, nameOf) {
+    if (!a || !a.live) return null;
+    const ids = a.live === "ok" ? Object.keys(a.at || {}).filter(nameOf) : [], last = a.last && a.last.ids.filter(nameOf).length ? {
+        day: a.last.day,
+        ids: a.last.ids.filter(nameOf)
+    } : null;
+    return {
+        ids: ids,
+        last: last,
+        line: ids.length ? "Being worked on now" : a.live === "ok" ? "" : "Live state is not available right now"
+    };
+}
+
+window.publicWork = publicWork;
+
 const lastDay = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", {
     month: "short",
     day: "numeric",
     timeZone: "UTC"
 });
 
+function setPublicWorkInd(line, names, on) {
+    const box = document.getElementById("healthChips");
+    if (!box) return;
+    const sig = "w|" + line + "|" + names;
+    if (box.dataset.sig === sig) return;
+    box.dataset.sig = sig;
+    box.querySelectorAll(".agents-ind:not(.ud-ind)").forEach(el => el.remove());
+    if (!line) return;
+    const el = document.createElement("button"), said = line + (names ? ": " + names : "");
+    el.className = "agents-ind" + (on ? "" : " off");
+    el.id = "agentsChip";
+    el.title = said;
+    el.setAttribute("aria-label", said + ", show");
+    el.innerHTML = `<span class="pulse" aria-hidden="true"></span>${MITTENS_BOT}<span class="lbl">${esc(on ? "worked on now" : line.toLowerCase())}</span>${names ? `<span class="who">${esc(names)}</span>` : ""}`;
+    el.onclick = openPublicAgentsPanel;
+    box.appendChild(el);
+}
+
 function renderPublicChrome() {
     const a = DATA.activity || {}, n = a.working || 0, labels = (a.labels || []).join(", ");
+    const W = publicWork(a, id => (FULL.e[id] || {}).label);
+    if (W) {
+        const names = l => l.map(id => FULL.e[id].label).join(", "), on = names(W.ids), was = W.last ? `Last worked on ${lastDay(W.last.day)}` : "";
+        LIVE = {
+            working: W.ids.length,
+            workers: W.ids.map((id, i) => ({
+                id: "agent" + i,
+                label: "agent"
+            }))
+        };
+        setPublicWorkInd(on ? W.line : was || W.line, on, !!on);
+        if (panelNode && panelNode.id === "__agents" && panel.classList.contains("open")) openPublicAgentsPanel();
+        DATA.ticker = [ `<b>north star</b> · ${PUBLIC_LINE}`, on ? `<b>being worked on now</b> · ${esc(on)}` : was ? `<b>last worked on</b> · ${lastDay(W.last.day)} · ${esc(names(W.last.ids.slice(0, 3)))}` : "", DATA.generatedAt ? `<b>map</b> · rebuilt ${ago(DATA.generatedAt).replace(/ — .*$/, "")}` : "" ].filter(Boolean);
+        tick(DATA.ticker[0]);
+        const lg = document.getElementById("legendGap");
+        if (lg) lg.hidden = true;
+        return;
+    }
     const wt = a.waiting ?? a.asleep ?? (window.NS_PRESENCE || {}).waiting;
     const rest = [ wt ? `${wt} waiting` : "", a.queued ? `${a.queued} queued` : "" ].filter(Boolean).join(" · ");
     LIVE = {
@@ -4953,6 +5004,15 @@ function openPublicAgentsPanel() {
     document.getElementById("pTabs").style.display = "none";
     syncPanelW();
     document.getElementById("pTitle").textContent = "What the agents are building";
+    const W = publicWork(a, id => (FULL.e[id] || {}).label);
+    if (W) {
+        const row = id => `<div class="agent-row" style="cursor:pointer" onclick="jumpTo('${esc(id)}')"><div class="agent-top"><b>${esc(FULL.e[id].label)}</b></div></div>`;
+        const was = W.last ? `<div class="agent-empty">Last worked on ${lastDay(W.last.day)}:</div>` + W.last.ids.map(row).join("") : "";
+        pStatus.classList.remove("on-demand");
+        document.getElementById("pStatus").innerHTML = `<span class="dot"></span><span>${W.line || (W.last ? `Last worked on ${lastDay(W.last.day)}` : "")}</span>`;
+        document.getElementById("pBody").innerHTML = (W.ids.length ? W.ids.map(row).join("") : (W.line ? `<div class="agent-empty">${W.line}.</div>` : "") + was) + '<div class="agent-empty" style="margin-top:14px">Tap a project to see it on the map. Private projects stay private.</div>';
+        return;
+    }
     const cnt = s => w.length ? w.filter(x => x.status === s).length : {
         working: a.working || 0,
         waiting: a.waiting || 0,

@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="theme-color" content="#FFFFFF">
 <script>if(/[?&]mini=1(&|$)/.test(location.search))document.documentElement.classList.add("mini");if(/[?&]wall=1(&|$)/.test(location.search))document.documentElement.classList.add("wall")</script>
-<script>document.documentElement.classList.add("public");(function(){const e=document.documentElement,s=n=>e.setAttribute('data-theme',n?'dark':'light'),m=/[?&]theme=(day|night)(&|$)/.exec(location.search);if(m)s(m[1]==='night');addEventListener('message',v=>{const d=v.data;if(d&&d.type==='ns-theme'&&typeof d.night==='boolean')s(d.night)})})();(function(){const f=window.fetch.bind(window);window.fetch=(u,o)=>/^(\/|\.\/)?(api|north-star)\//.test(String(u&&u.url||u))?Promise.resolve(new Response('{"ok":false,"error":"static snapshot"}',{status:404,headers:{"Content-Type":"application/json"}})):f(u,o);window.EventSource=function(){return{close(){},addEventListener(){}}}})()</script>
+<script>document.documentElement.classList.add("public");(function(){const e=document.documentElement,s=n=>e.setAttribute("data-theme",n?"dark":"light"),m=/[?&]theme=(day|night)(&|$)/.exec(location.search);if(m)s(m[1]==="night");addEventListener("message",v=>{const d=v.data;if(d&&d.type==="ns-theme"&&typeof d.night==="boolean")s(d.night)})})();(function(){const f=window.fetch.bind(window);window.fetch=(u,o)=>/^(\/|\.\/)?(api|north-star)\//.test(String(u&&u.url||u))?Promise.resolve(new Response('{"ok":false,"error":"static snapshot"}',{status:404,headers:{"Content-Type":"application/json"}})):f(u,o);window.EventSource=function(){return{close(){},addEventListener(){}}}})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -1048,7 +1048,7 @@ body.saver .leaf-cap, body.still .leaf-cap { display:none !important; }
 <script src="js/search-rank.js?v=20261122t9172"></script>
 <script src="js/map-fold.js?v=h1a9525b1"></script>
 <script src="js/public-live.js"></script>
-<script src="js/map.js?v=h8abb30fc"></script>
+<script src="js/map.js?v=h5839f785"></script>
 <script src="js/flow.js?v=20261014lazy"></script>
 <script src="js/public-time.js?v=h22ef3996" defer="defer"></script>
 <script src="js/live.js?v=h3f7804b9"></script>

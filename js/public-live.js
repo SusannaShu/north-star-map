@@ -72,6 +72,7 @@
             ids: sent
         };
         map.activity = {
+            live: a && a.at && age < 6e5 ? "ok" : "off",
             working: now.length,
             queued: 0,
             waiting: 0,
