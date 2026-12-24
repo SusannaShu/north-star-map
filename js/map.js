@@ -554,6 +554,7 @@ window.nsOpenBig = openBig;
 function openDot(id) {
     const here = byId[id];
     if (here && isOverlay(here)) return openPanel(here);
+    if (PUBLIC && !FULL.e[id] && anyHide() && (DATA.projects || []).some(p => p.id === id || (p.children || []).some(c => c.id === id))) setShowDone(true);
     const e = FULL.e[id];
     if (!e) return;
     if (e.type === "hub") return setRoot(null);
@@ -1153,7 +1154,11 @@ const LSK = {
     life: "nsHideLife"
 };
 
-const HIDE = {
+const HIDE = PUBLIC ? {
+    done: false,
+    idle: false,
+    life: false
+} : {
     done: QS.get("done") !== "1" && lsGet(LSK.done) !== "0",
     idle: QS.get("done") !== "1" && QS.get("quiet") !== "1" && lsGet(LSK.idle) !== "0",
     life: QS.get("done") !== "1" && QS.get("life") !== "1" && lsGet(LSK.life) !== "0"
@@ -1163,9 +1168,67 @@ const anyHide = () => HIDE.done || HIDE.idle || HIDE.life;
 
 let SHOW_DONE = !anyHide();
 
+function publicHide(full) {
+    const P = full.projects || [], recent = new Set((full.activity || {}).recent || []), up = new Map(P.map(p => [ p.id, p.parent ])), stay = new Set([ full.hub && full.hub.id ]);
+    for (let k = ROOT, i = 0; k && i < 16; k = up.get(k), i++) stay.add(k);
+    const isDone = x => x.stage === "done" || x.status === "done", out = x => isDone(x) ? HIDE.done : HIDE.idle && !recent.has(x.id);
+    let list = P.map(p => ({
+        ...p,
+        children: (p.children || []).filter(c => p.id === ROOT || !out(c))
+    })), n = P.reduce((s, p) => s + (p.children || []).length, 0) - list.reduce((s, p) => s + p.children.length, 0);
+    for (let more = true; more; ) {
+        const has = new Set(list.map(p => p.parent)), next = list.filter(p => stay.has(p.id) || p.parent === ROOT && ROOT || p.children.length || has.has(p.id) || !out(p));
+        more = next.length < list.length;
+        n += list.length - next.length;
+        list = next;
+    }
+    if (HIDE.done) for (let gone = new Set(list.filter(p => isDone(p) && !stay.has(p.id) && !(ROOT && p.parent === ROOT)).map(p => p.id)); gone.size; ) {
+        n += list.filter(p => gone.has(p.id)).reduce((s, p) => s + 1 + p.children.length, 0);
+        const next = new Set(list.filter(p => gone.has(p.parent) && !gone.has(p.id)).map(p => p.id));
+        list = list.filter(p => !gone.has(p.id));
+        gone = next;
+    }
+    return {
+        data: {
+            ...full,
+            projects: list
+        },
+        hidden: n,
+        life: 0
+    };
+}
+
+if (PUBLIC && window.matchMedia) matchMedia("(max-width:640px)").addEventListener("change", e => {
+    if (e.matches && anyHide()) setShowDone(true);
+});
+
+let SEEN = null;
+
+const drawnIds = () => nodes.filter(n => !n.minor && !isOverlay(n)).map(n => n.id);
+
+function publicButtons() {
+    const now = drawnIds(), was = HIDE.done || HIDE.idle, changes = k => {
+        const h = {
+            ...HIDE
+        };
+        HIDE[k] = true;
+        const d = publicHide(DATA).data;
+        Object.assign(HIDE, h);
+        const left = new Set(d.projects.flatMap(p => [ p.id, ...p.children.map(c => c.id) ]));
+        return now.some(id => id !== FULL.hub && !left.has(id));
+    };
+    for (const [id, k] of [ [ "fDone", "done" ], [ "fIdle", "idle" ] ]) {
+        const b = document.getElementById(id);
+        if (b) b.hidden = k === "idle" && !(DATA.activity || {}).recent ? true : !HIDE[k] && !changes(k);
+    }
+    const left = was && SEEN ? SEEN.filter(id => !FULL.e[id]).length : 0, n = document.getElementById("fCount");
+    if (n) n.textContent = left ? `${left} hidden` : "";
+}
+
 window.nsFilter = k => {
+    if (PUBLIC && !HIDE.done && !HIDE.idle) SEEN = drawnIds();
     HIDE[k] = !HIDE[k];
-    try {
+    if (!PUBLIC) try {
         localStorage.setItem(LSK[k], HIDE[k] ? "1" : "0");
     } catch {}
     SHOW_DONE = !anyHide();
@@ -1179,7 +1242,7 @@ let DONE_HIDDEN = 0;
 function setShowDone(on) {
     SHOW_DONE = !!on;
     HIDE.done = HIDE.idle = HIDE.life = !SHOW_DONE;
-    try {
+    if (!PUBLIC) try {
         for (const k in LSK) localStorage.setItem(LSK[k], HIDE[k] ? "1" : "0");
     } catch {}
     buildGraph(DATA);
@@ -1189,12 +1252,13 @@ function setShowDone(on) {
 
 function renderDoneToggle() {
     window.NS_SHOW_DONE = SHOW_DONE;
-    for (const [id, k, word] of [ [ "fDone", "done", "Hide done" ], [ "fIdle", "idle", "Hide idle" ], [ "fLife", "life", "Hide life" ] ]) {
+    for (const [id, k, word] of [ [ "fDone", "done", "Hide done" ], [ "fIdle", "idle", PUBLIC ? "Hide quiet for 3 days" : "Hide idle" ], [ "fLife", "life", "Hide life" ] ]) {
         const b = document.getElementById(id);
         if (!b) continue;
         b.setAttribute("aria-pressed", HIDE[k] && !SHOW_DONE ? "true" : "false");
         b.querySelector(".sd-label").textContent = word;
     }
+    if (PUBLIC) return;
     const n = document.getElementById("fCount");
     if (n) n.textContent = DONE_HIDDEN ? `${DONE_HIDDEN} hidden` : "";
 }
@@ -1202,7 +1266,7 @@ function renderDoneToggle() {
 window.nsShowDone = setShowDone;
 
 function buildGraph(full) {
-    const F = window.nsDoneFilter;
+    const F = PUBLIC ? null : window.nsDoneFilter;
     if (F && !SHOW_DONE && !buildGraph.opened && OPEN_WANT && full !== FALLBACK) {
         const id0 = full.aliases && full.aliases[OPEN_WANT] || OPEN_WANT;
         const hit = (full.projects || []).find(p => p.id === id0 || (p.children || []).some(c => c.id === id0));
@@ -1223,7 +1287,14 @@ function buildGraph(full) {
         });
         DONE_HIDDEN = r.hidden + r.life;
         full = r.data;
-    } else if (F) DONE_HIDDEN = 0;
+    } else if (F) DONE_HIDDEN = 0; else if (PUBLIC) {
+        DONE_HIDDEN = 0;
+        if (!SHOW_DONE) {
+            const r = publicHide(full);
+            DONE_HIDDEN = r.hidden;
+            full = r.data;
+        }
+    }
     renderDoneToggle();
     indexFull(full);
     const want = OPEN_WANT && !FULL.e[OPEN_WANT] && full.aliases && full.aliases[OPEN_WANT] ? full.aliases[OPEN_WANT] : OPEN_WANT;
@@ -1492,9 +1563,11 @@ function nameFloorPx(k) {
 }
 
 function layoutHomes() {
+    if (PUBLIC) LABSIG = "-";
     if (STG) STG.before();
     layoutMap();
     if (STG) STG.after();
+    if (PUBLIC && DATA.projects && FULL.e) publicButtons();
 }
 
 function layoutMap() {
@@ -1528,6 +1601,8 @@ function layoutMap() {
         layoutOnce();
     }
 }
+
+window.nsLabelTries = () => LABTRY;
 
 window.nsCrowd = () => ({
     leaves: [ ...CROWD ],
@@ -1723,7 +1798,7 @@ function unfolded() {
     if (hoverGroup && now - hoverGroupT < 700 && !CROWD.has(hoverGroup) && !CROWD_SUBS.has(hoverGroup)) E.add(hoverGroup);
     if (panelNode && byId[panelNode.id] === panelNode) E.add(groupOf(panelNode));
     if (LEAFMAP && byId[LEAF]) E.add(groupOf(byId[LEAF]));
-    SEARCH.hits.forEach(n => {
+    if (!dayLit()) SEARCH.hits.forEach(n => {
         if (byId[n.id] === n) E.add(groupOf(n));
     });
     return E;
@@ -1772,7 +1847,16 @@ function tierOf(n, home) {
 }
 
 function labRect(n, pos, x, y) {
-    const R0 = n.r + (LEAFMAP && n.id === LEAF ? 9 : 0);
+    if (pos[1] > "1" && pos[1] < "5") {
+        const B = labRect(n, pos[0] + (pos[2] || ""), x, y), d = (pos[0] === "b" ? 1 : -1) * (fontPx(n) * 1.18 + 2) * (pos[1] - 1);
+        return {
+            ...B,
+            pos: pos,
+            t: B.t + d,
+            b: B.b + d
+        };
+    }
+    const R0 = n.r + (LEAFMAP && n.id === LEAF ? 9 : 0) + (PUBLIC && (agentsAt()[n.id] || []).length ? 9 : 0);
     const w = n.lw || txtOf(n).length * 6, h = fontPx(n) * 1.18, g = n.type === "hub" ? 8 : 5;
     if (pos === "b") return {
         pos: pos,
@@ -1862,11 +1946,36 @@ let LABSIG = "";
 
 const LAB_KEEP = 60;
 
+const tie = (n, R, x, y) => {
+    if (!(R.pos[1] > "1" && R.pos[1] < "5")) return null;
+    const up = R.pos[0] === "a", t = up ? R.b + 1 : y + n.r + 4, b = up ? y - n.r - 4 : R.t - 2;
+    return b > t ? {
+        l: x - 1.5,
+        r: x + 1.5,
+        t: t,
+        b: b
+    } : null;
+};
+
+const LABFIRST = new Map, LABKEPT = new Map, LABMAX = 400;
+
+let LABTRY = 0, LABKEY = "";
+
 function labMemCheck(vis, z) {
     const sig = (ROOT || "") + "|" + (z < 1.3 ? 0 : z < 1.6 ? 1 : 2) + "|" + vis.map(n => n.id).sort().join(",");
     if (sig !== LABSIG || STG && STG.moving()) {
         LABSIG = sig;
         LABMEM.clear();
+        if (PUBLIC) {
+            LABFIRST.clear();
+            LABTRY = 0;
+            LABKEY = sig + vis.map(n => [ Math.round(n.hx), Math.round(n.hy), Math.round(n.lw || 0) ]).join(";");
+            const k = LABKEPT.get(LABKEY);
+            if (k) {
+                LABTRY = k.n;
+                k.first.forEach((v, id) => LABFIRST.set(id, v));
+            }
+        }
     }
 }
 
@@ -1875,10 +1984,10 @@ function placeLabels(forced, home) {
     const pos = n => home ? [ n.hx, n.hy ] : [ n.x, n.y ];
     const vis = nodes.filter(n => !isOverlay(n) && (home ? !n.minor : vaOf(n) > .5));
     if (!home) labMemCheck(vis, z);
-    const remember = !home && !(forced && forced.size);
+    const remember = !home && !(forced && forced.size) && !(PUBLIC && vis.some(n => Math.abs(n.x - n.hx) + Math.abs(n.y - n.hy) > 1));
     const obst = [];
     vis.forEach(n => {
-        const [x, y] = pos(n), m = n.r + 2;
+        const [x, y] = pos(n), m = n.r + (PUBLIC ? (agentsAt()[n.id] || []).length ? 8 : 4 : 2);
         obst.push({
             l: x - m,
             r: x + m,
@@ -1915,7 +2024,7 @@ function placeLabels(forced, home) {
         if (STILL && t >= 4) t = 99; else if (t === 4 && z < 1.3 && isMobile() && !ROOT) t = 99; else if (t === 5 && z < 1.6) t = 99;
         if (forced && forced.has(n.id)) t = forced.get(n.id);
         return [ t, n ];
-    }).filter(([t, n]) => t < 99 && !bareHides(n)).sort((a, b) => a[0] - b[0] || b[1].r - a[1].r);
+    }).filter(([t, n]) => t < 99 && !bareHides(n)).sort((a, b) => a[0] - b[0] || (PUBLIC ? (LABFIRST.get(b[1].id) || 0) - (LABFIRST.get(a[1].id) || 0) : 0) || b[1].r - a[1].r);
     const placed = [], out = new Map;
     const area = (a, b) => Math.max(0, Math.min(a.r, b.r) - Math.max(a.l, b.l)) * Math.max(0, Math.min(a.b, b.b) - Math.max(a.t, b.t));
     for (const [t, n] of want) {
@@ -1956,6 +2065,29 @@ function placeLabels(forced, home) {
             }
             if (!A || side === prev && A <= LAB_KEEP) break;
         }
+        if (PUBLIC && t !== -2) {
+            const strays = Q => {
+                if (Q.pos === "L" || Q.pos === "R") return false;
+                const mx = (Q.l + Q.r) / 2, my = (Q.t + Q.b) / 2, me = Math.hypot(x - mx, y - my) - n.r;
+                return vis.some(q => {
+                    if (q === n) return false;
+                    const [qx, qy] = pos(q);
+                    return Math.hypot(qx - mx, qy - my) - q.r < me;
+                });
+            };
+            if (bestA > 3 || tierOf(n, home) > 1 && strays(best)) {
+                let low = 1e12;
+                [ ...sides, "b2", "a2", "b2>", "b2<", "a2>", "a2<", "b3", "a3", "b3>", "b3<", "a3>", "a3<", ...LABTRY > 200 ? [ "b4", "a4", "b4>", "b4<", "a4>", "a4<" ] : [] ].forEach((side, i) => {
+                    const R = rect(side), T = LABTRY >= LABMAX ? null : tie(n, R, x, y), A = placed.reduce((u, p) => u + 2 * area(p, R) + (T ? 2 * area(p, T) : 0), 0) + obst.reduce((u, o) => u + (o.id !== n.id ? area(o, R) : 0), 0);
+                    const c = A * 4 + (A > 3 ? 500 : 0) + (side[1] > "1" && side[1] < "5" ? 60 : strays(R) ? 90 : 0) + i * 3 - (side === prev ? 25 : 0);
+                    if (c < low) {
+                        low = c;
+                        best = R;
+                        bestA = A;
+                    }
+                });
+            }
+        }
         if (STG && !home && t !== -2 && bestA > 3 && tierOf(n, home) < 2) {
             const cost = Q => STG.stray(n, Q) + (Q.cap ? [ Q, Q.cap ] : [ Q ]).reduce((s, B) => s + placed.reduce((u, p) => u + 2 * area(p, B), 0) + obst.reduce((u, o) => u + (o.id !== n.id ? area(o, B) : 0), 0), 0);
             const q = STG.nudge(sides, rect, cost) || (STG.atWork(n) ? STG.nudge(sides.filter(v => v[0] !== "b"), v => {
@@ -1971,13 +2103,37 @@ function placeLabels(forced, home) {
                 continue;
             }
         }
-        if (bestA > (prev && best && best.pos === prev ? LAB_KEEP : 3) && !(t === -2 || tierOf(n, home) <= 1 || n.status === "needs-you")) best = null;
+        if (bestA > (prev && best && best.pos === prev ? LAB_KEEP : PUBLIC && LABTRY >= LABMAX ? 20 : 3) && !(t === -2 || tierOf(n, home) <= 1 || n.status === "needs-you")) best = null;
         if (best) {
             placed.push(best);
             if (best.cap) placed.push(best.cap);
+            const T = PUBLIC && tie(n, best, x, y);
+            if (T) placed.push(T);
             out.set(n, best);
         }
         if (remember) LABMEM.set(n.id, best ? best.pos : null);
+    }
+    if (PUBLIC && remember) {
+        const miss = want.filter(([, n]) => !n.minor && !out.has(n));
+        if (miss.length && LABTRY < LABMAX) {
+            LABTRY++;
+            LABMEM.clear();
+            if (LABTRY < 20) miss.forEach(([, n]) => LABFIRST.set(n.id, (LABFIRST.get(n.id) || 0) + 1)); else {
+                let r = LABTRY * 7919;
+                for (const [, n] of want) {
+                    r = r * 1103515245 + 12345 & 2147483647;
+                    LABFIRST.set(n.id, r / 2147483647);
+                }
+            }
+            return placeLabels(forced, home);
+        }
+        if (LABTRY && !LABKEPT.has(LABKEY)) {
+            if (LABKEPT.size > 40) LABKEPT.clear();
+            LABKEPT.set(LABKEY, {
+                n: LABTRY,
+                first: new Map(LABFIRST)
+            });
+        }
     }
     return out;
 }
@@ -2103,7 +2259,7 @@ function avail() {
     if (LEAFMAP && lc && !lc.hidden && !saver && !STILL) bot = Math.max(bot, lc.offsetHeight + 28);
     let rx = 0;
     if (DOC && !saver && !STILL) {
-        if (isMobile()) bot = Math.round(H * .58) + 12; else rx = Math.round(W / 2);
+        if (PUBLIC ? W <= 640 : isMobile()) bot = Math.round(H * .58) + 12; else rx = Math.round(W / 2);
     }
     if (panelRx && !saver && !STILL) rx = Math.max(rx, panelRx);
     if (saverCalOn() && document.body.classList.contains("saver-cal-on")) rx = saverCalW();
@@ -2157,7 +2313,26 @@ window.nsBorn = (created, day) => {
     } : null;
 };
 
+let DAYHITS = null;
+
+const dayLit = () => !!DAYHITS && SEARCH.hits === DAYHITS && DAYHITS.length > 0;
+
+const drawnFor = id => {
+    let k = id;
+    for (let i = 0; k && i < 16; i++) {
+        const n = byId[k];
+        if (n && !n.minor) return n;
+        k = upOf(k);
+    }
+    return null;
+};
+
 window.nsLight = ids => {
+    if (PUBLIC) {
+        SEARCH.q = "";
+        SEARCH.hits = DAYHITS = [ ...new Set((ids || []).map(drawnFor).filter(Boolean)) ];
+        return;
+    }
     const s = new Set(ids || []);
     SEARCH.q = "";
     SEARCH.hits = Object.values(FULL.e).filter(e => s.has(e.id)).map(e => byId[e.id] || e);
@@ -2680,6 +2855,14 @@ function draw() {
             if (l.t === f) near.add(l.s.id);
         });
     });
+    const day = searchOn && dayLit();
+    if (day) {
+        near.clear();
+        lit.forEach(f => {
+            for (let k = f.id, i = 0; k && i < 16; k = upOf(k), i++) near.add(k);
+        });
+        near.add(FULL.hub);
+    }
     const ownLit = OWNERS_ON() ? window.nsOwners.drawUnder(ctx, {
         calm: !!STG,
         noMarks: !!STG && STG.noMarks(),
@@ -2902,7 +3085,7 @@ function draw() {
             const hov = hoverNode === n, dormant = n.status === "dormant";
             if (rc) resultBadge(n, rc, t, a);
             if (lw) statePill(n, lw, lw === "research" ? "research" : "dark", a); else if (st === "needs-you" && !dormant) statePill(n, "needs you", "red", a); else if (rc) statePill(n, "new", "dark", a); else if (hov) {
-                const w = n.stage === "plan" && !dormant && ![ "needs-you", "waiting" ].includes(st) ? "plan" : n.done ? "done" : STATE_WORD[st] || "idle";
+                const w = n.stage === "plan" && !dormant && ![ "needs-you", "waiting" ].includes(st) ? PUBLIC ? "written plan" : "plan" : n.done ? "done" : PUBLIC && st === "idle" ? "no work shown now" : STATE_WORD[st] || "idle";
                 statePill(n, w, w === "waiting" ? "amber" : "light", a);
             }
         }
@@ -2934,7 +3117,7 @@ function draw() {
         ctx.restore();
     }
     const pick0 = SEARCH.hits[SEARCH.sel];
-    if (pick0 && byId[pick0.id] === pick0 && !hoverNode && vaOf(pick0) > .3) {
+    if (!day && pick0 && byId[pick0.id] === pick0 && !hoverNode && vaOf(pick0) > .3) {
         ctx.save();
         ctx.strokeStyle = "#000";
         ctx.lineWidth = 1.6 / Math.max(.6, cam.k);
@@ -2947,12 +3130,26 @@ function draw() {
     const forced = new Map;
     if (dimOn || focus) near.forEach(id => forced.set(id, -1));
     lit.forEach(f => forced.set(f.id, -2));
+    if (day) forced.clear();
     if (!dimOn && focus) {
         forced.clear();
         forced.set(focus.id, -2);
     }
     const L = placeLabels(forced, false);
     if (STILL) STILL_LAB = L;
+    if (PUBLIC) for (const [n, R] of L) if (R.pos[1] > "1" && R.pos[1] < "5") {
+        const T = tie(n, R, n.x, n.y);
+        if (!T) continue;
+        const y1 = T.t, y2 = T.b;
+        ctx.globalAlpha = (dimOn && !near.has(n.id) ? .22 : 1) * vaOf(n);
+        ctx.strokeStyle = "#8A8A8A";
+        ctx.lineWidth = .9;
+        ctx.beginPath();
+        ctx.moveTo(n.x, y1);
+        ctx.lineTo(n.x, y2);
+        ctx.stroke();
+        ctx.globalAlpha = 1;
+    }
     nodes.forEach(n => {
         if (isOverlay(n)) return;
         const R = L.get(n);
@@ -2971,8 +3168,8 @@ function draw() {
         if (n.lab) {
             const dormant = n.status === "dormant", plan = n.stage === "plan" && !dormant, planned = !plan && (n.planned || n.status === "planned");
             const box = n.type === "project" || n.owned;
-            ctx.globalAlpha = (dim ? .22 : 1) * va * (box ? dormant ? .32 : n.done ? .75 : 1 : n.done ? .75 : 1);
-            const col = n.type === "hub" ? dim ? "#CCC" : "#000" : n.done && !dim ? "#9A9A9A" : box ? dim || dormant ? "#BBB" : planned ? "#8A8A8A" : plan ? "#2A2A2A" : "#000" : dim ? "#DDD" : "#666";
+            ctx.globalAlpha = (dim ? .22 : 1) * va * (box ? dormant ? .32 : n.done && !PUBLIC ? .75 : 1 : n.done && !PUBLIC ? .75 : 1);
+            const col = n.type === "hub" ? dim ? "#CCC" : "#000" : n.done && !dim ? PUBLIC ? "#757575" : "#9A9A9A" : box ? dim || dormant ? "#BBB" : planned ? "#8A8A8A" : plan ? "#2A2A2A" : "#000" : dim ? "#DDD" : "#666";
             if (STG) {
                 ctx.globalAlpha = (dim ? .3 : 1) * va;
                 labelText(n, STG.ink(n, dim));
@@ -4851,6 +5048,23 @@ function publicWork(a, nameOf) {
 
 window.publicWork = publicWork;
 
+function newestStep(now, today = Date.now()) {
+    if (!now || !now.line || !/^20\d\d-\d\d-\d\d$/.test(now.day || "")) return "";
+    const back = new Date(today - 2 * 864e5).toLocaleDateString("en-CA", {
+        timeZone: "America/New_York"
+    });
+    return now.day >= back ? `${lastDay(now.day)}: ${now.line}` : "";
+}
+
+function publicTitle(W, nowOf) {
+    const ids = W.ids.length ? W.ids : W.last ? W.last.ids : [];
+    return ids.some(id => newestStep(nowOf(id))) ? "What is being built" : W.ids.length ? "Projects being worked on" : "Projects last worked on";
+}
+
+function publicSentence(why) {
+    return String(why || "").replace(/<[^>]+>/g, "").trim().split(/(?<=[.!?])\s+/)[0].replace(/ -- /g, " – ");
+}
+
 const lastDay = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", {
     month: "short",
     day: "numeric",
@@ -5014,10 +5228,10 @@ function openPublicAgentsPanel() {
     panel.classList.add("open");
     document.getElementById("pTabs").style.display = "none";
     syncPanelW();
-    document.getElementById("pTitle").textContent = "What the agents are building";
     const W = publicWork(a, id => (FULL.e[id] || {}).label);
+    document.getElementById("pTitle").textContent = W ? publicTitle(W, id => (FULL.e[id].det || {}).now) : "What the agents are building";
     if (W) {
-        const row = (id, day) => `<div class="agent-row" style="cursor:pointer" onclick="jumpTo('${esc(id)}')"><div class="agent-top"><b>${esc(FULL.e[id].label)}</b></div>${day ? `<div class="agent-now">last moved ${esc(lastDay(day))}</div>` : ""}</div>`;
+        const says = id => publicSentence((FULL.e[id].det || {}).why), step = id => newestStep((FULL.e[id].det || {}).now), row = (id, day) => `<div class="agent-row" style="cursor:pointer" onclick="jumpTo('${esc(id)}')"><div class="agent-top"><b>${esc(FULL.e[id].label)}</b></div>${says(id) ? `<div class="agent-what">${esc(says(id))}</div>` : ""}${step(id) ? `<div class="agent-now">${esc(step(id))}</div>` : day ? `<div class="agent-now">last moved ${esc(lastDay(day))}</div>` : ""}</div>`;
         const was = W.last ? `<div class="agent-empty">Last worked on ${lastDay(W.last.day)}:</div>` + W.last.ids.map(id => row(id)).join("") : "";
         pStatus.classList.remove("on-demand");
         document.getElementById("pStatus").innerHTML = `<span class="dot${W.ids.length ? " on" : ""}"></span><span>${W.line || (W.last ? `Last worked on ${lastDay(W.last.day)}` : "")}</span>`;
@@ -5470,7 +5684,7 @@ if (PUBLIC) {
     document.getElementById("pTabs").style.display = "none";
     const ex = document.getElementById("pubExit");
     if (ex && PREVIEW && !EMBED) ex.hidden = false;
-    addEventListener("load", () => [ "inboxBtn", "reviewBtn", "syncBtn", "talkBtn", "pubBtn", "legendNeeds", "inboxOverlay", "overlay", "voiceOv", "askBox" ].forEach(id => {
+    addEventListener("load", () => [ "inboxBtn", "reviewBtn", "syncBtn", "talkBtn", "pubBtn", "legendNeeds", "legendHer", "inboxOverlay", "overlay", "voiceOv", "askBox" ].forEach(id => {
         const el = document.getElementById(id);
         if (el) (id === "askBox" ? el.parentNode : el).remove();
     }));
@@ -5834,4 +6048,53 @@ loop();
         setTimeout(check, next);
     }
     setTimeout(check, 5e3);
+})();
+
+if (PUBLIC) (() => {
+    const box = document.getElementById("legendRows");
+    if (!box) return;
+    const ring = (w, c) => `<circle cx="11" cy="11" r="6.2" fill="#FFF" stroke="${c || "#000"}" stroke-width="${w}"/>`, spot = c => `<circle cx="15.5" cy="6.5" r="2.7" fill="${c}" stroke="#FFF" stroke-width="1"/>`;
+    const rows = [ [ "project being worked on now", ring(1.7) + `<circle cx="11" cy="11" r="9.4" fill="none" stroke="#999" stroke-width=".8"/><g class="k-turn"><path d="M11 1.6A9.4 9.4 0 0 1 20.2 9.2" fill="none" stroke="#000" stroke-width="1.8"/></g>` + spot("#000") ], [ "no work shown right now", ring(1.7) + spot("#CCC") ], [ "has a written plan", `<path d="M7.6 6v10M11 4.8v12.4M14.4 6v10M6 7.6h10M4.8 11h12.4M6 14.4h10" stroke="#BBB" stroke-width=".7"/><circle cx="11" cy="11" r="6.2" fill="none" stroke="#000" stroke-width="1.1"/><circle cx="11" cy="11" r="8.4" fill="none" stroke="#000" stroke-width=".7"/><path d="M13.4 2.8h3.6l1.8 1.8v5h-5.4z" fill="#FFF" stroke="#000" stroke-width=".9"/>` ], [ "done", `<g opacity=".42">${ring(1.7, "#9A9A9A")}</g><circle cx="15.6" cy="6.4" r="4.4" fill="#FFF"/><path d="M12.6 6.6l2 2.1 3.8-4.4" fill="none" stroke="#8C8C8C" stroke-width="1.5"/>` ], [ "parked for now", `<g opacity=".5">${ring(1.7, "#8A8A8A")}</g>` ], [ "a group of people, counted only", ring(1.3) + '<circle cx="11" cy="8.3" r="1.2"/><circle cx="8.6" cy="12.4" r="1.2"/><circle cx="13.4" cy="12.4" r="1.2"/>' ], [ "more dots inside", ring(1.7) + '<g fill="#8C8C8C"><circle cx="19" cy="7.4" r="1.2"/><circle cx="20.2" cy="11" r="1.2"/><circle cx="19" cy="14.6" r="1.2"/></g>' ], [ "related to", '<path d="M1 15Q11 3 21 15" fill="none" stroke="#8A8A8A" stroke-width="1.2" stroke-dasharray="3 2.6"/>' ] ];
+    box.innerHTML = rows.map(([w, g]) => `<div><svg class="k-mark" viewBox="0 0 22 22" aria-hidden="true">${g}</svg> ${w}</div>`).join("");
+    const html = document.documentElement, night = () => getComputedStyle(html).colorScheme === "dark";
+    const look = fr => {
+        let d;
+        try {
+            d = fr.contentDocument;
+        } catch {
+            return;
+        }
+        if (!d || !d.documentElement) return;
+        const n = night();
+        d.documentElement.setAttribute("data-theme", n ? "dark" : "light");
+        for (const s of d.styleSheets) {
+            let R;
+            try {
+                R = s.cssRules;
+            } catch {
+                continue;
+            }
+            for (const r of R) {
+                if (!r.media) continue;
+                if (!r.nsLook) r.nsLook = (/prefers-color-scheme:\s*(light|dark)/.exec(r.media.mediaText) || [])[1] || "no";
+                if (r.nsLook !== "no") r.media.mediaText = r.nsLook === "dark" === n ? "all" : "not all";
+            }
+        }
+        if (!d.nsLook) {
+            d.nsLook = true;
+            d.addEventListener("load", e => {
+                if (e.target.tagName === "IFRAME") look(e.target);
+            }, true);
+        }
+        d.querySelectorAll("iframe").forEach(look);
+    };
+    document.addEventListener("load", e => {
+        if (e.target.tagName === "IFRAME") look(e.target);
+    }, true);
+    const all = () => document.querySelectorAll("iframe").forEach(look);
+    new MutationObserver(all).observe(html, {
+        attributes: true,
+        attributeFilter: [ "data-theme" ]
+    });
+    if (window.matchMedia) matchMedia("(prefers-color-scheme: dark)").addEventListener("change", all);
 })();

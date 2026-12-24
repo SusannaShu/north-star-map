@@ -74,8 +74,10 @@
         const moved = {};
         for (const k of Object.keys(H).sort()) for (const id of projects(H[k])) moved[id] = k;
         for (const id of sent) if (!moved[id] || dayOf(a.at) > moved[id]) moved[id] = dayOf(a.at);
+        const back = n => dayOf(Date.now() - n * 864e5), recent = Object.keys(H).some(k => k >= back(1)) ? [ ...new Set([ ...Object.keys(H).filter(k => k >= back(2)).flatMap(k => H[k]), ...sent ]) ] : null;
         map.activity = {
             moved: moved,
+            recent: recent,
             live: a && a.at && age < 6e5 ? "ok" : "off",
             working: now.length,
             queued: 0,

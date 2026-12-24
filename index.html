@@ -123,6 +123,16 @@ body.framed .agents-ind .who { display:none; }
 @media (max-width:1000px) { .agents-ind .lbl-s { display:inline; } }
 .topbar.tight .agents-ind .lbl-s { display:inline; }
 .panel-status .dot.on { background:var(--accent); }
+.agent-what { font-size:13px; line-height:1.45; color:var(--text-secondary); margin-top:4px; }
+/* the published map: a closed pane throws no shadow into the page; a frame waits in the page's colour, not in white */
+html.public :is(.doc-pane, .code-pane):not(.open), html.public .panel { box-shadow:none; }
+html.public :is(.doc-pane, .code-pane) iframe { background:var(--bg); }
+/* its key: the marks the map draws (map.js), and on a phone the "?" alone above the timeline; no life dots there, so no button for them */
+html.public #fLife { display:none; }
+html.public .sd-count { color:var(--text-muted) !important; }
+.k-mark { width:22px; height:22px; flex-shrink:0; margin:-3px 0; }
+.k-turn { transform-origin:11px 11px; animation:kturn 2.9s linear infinite; } @keyframes kturn { to { transform:rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .k-turn { animation:none; } }
 /* The "..." and its menu */
 .morebtn { position:relative; flex-shrink:0; width:33px; height:33px; display:flex; align-items:center; justify-content:center;
   border:1px solid var(--border); border-radius:var(--radius-sm); background:var(--bg); color:var(--text); cursor:pointer; padding:0; }
@@ -512,7 +522,7 @@ html.wall .panel-close, html.wall .crumbs a, html.wall .crumbs button { min-widt
 html.wall .crumbs { top:16px; font-size:18px; }
 /* ── Public view (?public=1, 2026-10-10): only public nodes; no questions, no CEO, no Talk ── */
 html.public #myProjectsBtn, html.public #myProjectsMi, html.public #inboxBtn, html.public #reviewBtn, html.public #syncBtn, html.public #talkBtn, html.public #pubBtn,
-html.public .askbar, html.public .panel-chat, html.public #legendNeeds, html.public #pTabs, html.public .voice { display:none !important; }
+html.public .askbar, html.public .panel-chat, html.public #legendNeeds, html.public #legendHer, html.public #pTabs, html.public .voice { display:none !important; }
 .pub-exit { position:fixed; left:50%; transform:translateX(-50%); bottom:46px; z-index:16; font-family:var(--mono); font-size:11px; color:var(--text);
   background:var(--bg-glass); backdrop-filter:blur(10px); border:1px dashed var(--text); border-radius:999px; padding:7px 14px; text-decoration:none; display:flex; gap:8px; align-items:center; }
 .pub-exit[hidden] { display:none; }
@@ -544,16 +554,17 @@ html.public[data-theme="dark"] :is(canvas#map, .legend-rows) { filter:invert(1) 
 body.saver .legend { opacity:0; }
 /* a phone on its side: the opened key stands beside the buttons, whole, over the timeline (above them it ran under the top bar) */
 @media (max-height:480px) { html.public .legend:has(.legend-rows:not([hidden])) { z-index:17; }
-  html.public .legend .legend-rows { position:fixed; left:122px; top:calc(var(--toph, 57px) + 6px); bottom:auto; max-height:calc(100vh - var(--toph, 57px) - 14px); overflow-y:auto; } }
+  html.public .legend .legend-rows { position:fixed; left:212px; top:calc(var(--toph, 57px) + 6px); bottom:auto; max-height:calc(100vh - var(--toph, 57px) - 14px); overflow-y:auto; } }
 .legend div { display:flex; align-items:center; gap:7px; }
 .legend div[hidden] { display:none; }
 /* map-owners-11: the key opens as a popover over the map (out of flow: the map never refits for it), closed by a tap outside or Esc */
 .legend .legend-rows { position:absolute; left:0; bottom:calc(100% + 6px); z-index:16; width:max-content; flex-direction:column; align-items:flex-start; gap:6px; padding:8px 10px; background:#fff; border:1px solid var(--border); border-radius:8px; box-shadow:0 6px 20px rgba(0,0,0,.12); }
 .legend .legend-key { all:unset; cursor:pointer; display:flex; align-items:center; gap:7px; width:max-content; color:var(--text); font:inherit; letter-spacing:.04em; text-transform:uppercase; }
-.legend .legend-key .lk-q { width:18px; height:18px; border:1.4px solid #000; border-radius:50%; display:grid; place-items:center; font:700 11px/1 Inter, sans-serif; background:#fff; color:#000; }
-.legend .legend-key[aria-expanded="true"] .lk-q { background:#000; color:#fff; }
+.legend .legend-key .lk-q { width:18px; height:18px; border:1.4px solid var(--text); border-radius:50%; display:grid; place-items:center; font:700 11px/1 Inter, sans-serif; background:var(--bg); color:var(--text); }
+.legend .legend-key[aria-expanded="true"] .lk-q { background:var(--text); color:var(--bg); }
 .legend .legend-key:focus-visible .lk-q { outline:2px solid #000; outline-offset:2px; }
 .legend .show-done { all:unset; cursor:pointer; display:flex; align-items:center; gap:7px; margin-top:4px; padding:4px 8px 4px 6px; border:1px solid #000; border-radius:3px; background:#fff; color:#000; font:inherit; letter-spacing:.04em; text-transform:uppercase; }
+html.public .legend .show-done[hidden] { display:none; }
 .legend .show-done:hover { background:#000; color:#fff; }
 .legend .show-done .sd-box { width:9px; height:9px; border:1.4px solid currentColor; box-sizing:border-box; }
 .legend .show-done[aria-pressed="true"] .sd-box { background:currentColor; }
@@ -751,6 +762,12 @@ body.saver .askbar, body:has(.panel.open) .askbar { opacity:0; pointer-events:no
   .nsmenu { right:12px; }
   .saver-clock .time { font-size:44px; }
   .legend { display:none; }
+}
+@media (max-width:640px) {
+  html.public .legend { display:flex; left:16px; bottom:calc(var(--time-top, var(--tk-h, 34px)) + 8px); }
+  html.public .legend :is(.show-done, .sd-count, .lk-l) { display:none; }
+  html.public .legend .legend-key { position:relative; } html.public .legend .legend-key::after { content:''; position:absolute; inset:-10px; }
+  html.public .legend .legend-key .lk-q { width:24px; height:24px; font-size:13px; }
 }
 
 /* ── Search (2026-10-10): matches light up like hover; the list shows where each one lives ── */
@@ -973,7 +990,6 @@ body.saver .leaf-cap, body.still .leaf-cap { display:none !important; }
   <div><span class="dot working"></span> agent working</div>
   <div><span class="dot research"></span> researching · finding out</div>
   <div><span class="dot newres">1</span> new result · not opened yet</div>
-  <div id="legendNeeds"><span class="dot needs-you"></span> needs you</div>
   <div><span class="dot done"></span> shipped / idle</div>
   <div><span class="dot planned"></span> planned (where it is going)</div>
   <div><span class="dot plan"></span> plan made · not acted on</div>
@@ -981,9 +997,8 @@ body.saver .leaf-cap, body.still .leaf-cap { display:none !important; }
   <div id="legendWaiting"><span class="dot waiting"></span> waiting on them</div>
   <div><span class="dot finished"></span> done (hidden unless shown)</div>
   </div>
-  <button type="button" id="fDone" class="show-done" aria-pressed="true" onclick='window.nsFilter&&nsFilter("done")' title="done, archived and merged dots"><span class="sd-box"></span><span class="sd-label">Hide done</span></button>
-  <button type="button" id="fIdle" class="show-done" aria-pressed="true" onclick='window.nsFilter&&nsFilter("idle")' title="nothing running, nothing open, nothing waiting, untouched 3 days"><span class="sd-box"></span><span class="sd-label">Hide idle</span></button>
-  <button type="button" id="fLife" class="show-done" aria-pressed="true" onclick='window.nsFilter&&nsFilter("life")' title="your life: health, day and calendar, home, people, messages, money -- on the Life and Today tabs"><span class="sd-box"></span><span class="sd-label">Hide life</span></button>
+  <button type="button" id="fDone" class="show-done" aria-pressed="true" onclick='window.nsFilter&&nsFilter("done")' title="finished dots"><span class="sd-box"></span><span class="sd-label">Hide done</span></button>
+  <button type="button" id="fIdle" class="show-done" aria-pressed="true" onclick='window.nsFilter&&nsFilter("idle")' title="dots nobody worked on in the last 3 days"><span class="sd-box"></span><span class="sd-label">Hide quiet for 3 days</span></button>
   <span id="fCount" class="sd-count" style="font-size:10px;color:#777;margin:2px 0 0 4px"></span>
 </div>
 
@@ -1063,12 +1078,12 @@ body.saver .leaf-cap, body.still .leaf-cap { display:none !important; }
 <script src="js/search-rank.js?v=20261122t9172"></script>
 <script src="js/map-fold.js?v=h1a9525b1"></script>
 <script src="js/public-live.js"></script>
-<script src="js/map.js?v=h78b1028a"></script>
+<script src="js/map.js?v=hc285a1b1"></script>
 <script src="js/flow.js?v=20261014lazy"></script>
-<script src="js/public-time.js?v=h88ed2754" defer="defer"></script>
+<script src="js/public-time.js?v=h94cd01e3" defer="defer"></script>
 <script src="js/live.js?v=h3f7804b9"></script>
 <script src="js/embed-head.js?v=20261022one"></script>
-<script src="js/view.js?v=20261215otl"></script>
+<script src="js/view.js?v=20261223plan"></script>
 
 <style>
   #usageChip .ico { width:13px; height:13px; fill:none; stroke:currentColor; stroke-width:1.4; color:var(--text-muted, #999); vertical-align:-2px; }
