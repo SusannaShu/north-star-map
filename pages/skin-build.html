@@ -4,7 +4,54 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Warm Skin v1 — build plans</title>
-<link rel="stylesheet" href="/ns.css">
+<style>
+:root {
+  --bg: #FFFFFF;
+  --bg-card: #F5F5F5;
+  --bg-glass: rgba(255,255,255,0.88);
+  --border: #E5E5E5;
+  --text: #000000;
+  --text-secondary: #555555;
+  --text-muted: #999999;
+  --text-dim: #CCCCCC;
+  --accent: #000000;
+  --red: #D32F2F;
+  --wait: #B7791F;
+  --done: #8C8C8C;
+  --font-heading: 'Archivo Black', sans-serif;
+  --font: 'Inter', -apple-system, sans-serif;
+  --mono: 'JetBrains Mono', 'SF Mono', monospace;
+  --radius: 12px;
+  --radius-sm: 8px;
+  accent-color: #000000;
+}
+:root[data-theme="dark"] {
+  --bg: #0A0A0A; --bg-card: #161616; --bg-glass: rgba(10,10,10,0.86); --border: #262626;
+  --text: #F2F2F2; --text-secondary: #B8B8B8; --text-muted: #7C7C7C; --text-dim: #444444; --accent: #F2F2F2;
+  accent-color: #F2F2F2;
+}
+html, body { background: var(--bg); color: var(--text); font-family: var(--font); }
+h1, h2, h3, .ns-head { font-family: var(--font-heading); letter-spacing: -0.5px; line-height: 1.1; }
+code, pre, .ns-mono { font-family: var(--mono); }
+a { color: inherit; text-decoration-color: var(--text-muted); text-underline-offset: 2px; }
+a:hover { text-decoration-color: var(--text); }
+::selection { background: var(--text); color: var(--bg); }
+.ns-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; }
+.ns-btn { padding: 8px 14px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text);
+  font: 600 12px var(--font); cursor: pointer; }
+.ns-btn:hover { border-color: var(--accent); }
+.ns-btn.primary { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+.ns-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px;
+  background: var(--bg-card); font-size: 12px; color: var(--text-secondary); }
+.ns-label { font-family: var(--mono); font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: .08em; }
+.ns-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--text-dim); flex-shrink: 0; }
+.ns-dot.working { background: var(--accent); }
+.ns-dot.needs-you { background: var(--red); }
+.ns-dot.waiting { background: var(--wait); }
+.ns-dot.done { background: var(--done); }
+.ns-dot.ring { background: transparent; border: 1.6px solid var(--accent); width: 9px; height: 9px; }
+[data-ns-embed-hidden], html[data-ns-embed] .ns-head { display: none !important; }
+</style>
 <style>
 :root{
   /* North Star look: everything maps onto /ns.css */
@@ -129,7 +176,6 @@ a{color:inherit}
 </style>
 </head>
 <body>
-<!-- built-line --><div class="meta" style="border:1px solid var(--border);border-radius:var(--radius);padding:8px 12px;margin:0 0 14px">Built -- the code and DEV.md are the truth now. This page is the plan as it was; it is kept for history. (marked built 2026-10-31: Build with Mittens Day 1: voice steps, bench reader + s, 2026-10-31)</div><!-- /built-line -->
 <div class="wrap">
 <header>
   <h1>Warm Skin v1 — build plans
